@@ -1,0 +1,26 @@
+{
+  "time": "2026-11-29T04:41:16.337392+00:00",
+  "reason": "VP-08 agent site-packages tests shadows project namespace; subprocess UTF-8 mismatch. Prior predecessor suite used base; targeted 18 tests pass in base with PYTHONUTF8=1 and PYTHONIOENCODING=utf-8.",
+  "scope": "environment-only rerun; original failed L2 retained; no checks removed, no product change or checker modification. Evaluator must review runtime substitution.",
+  "before": [
+    "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/FULL_REGRESSION.py"
+  ],
+  "after": [
+    "D:/SoftWare/Anaconda/install/python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/FULL_REGRESSION.py"
+  ],
+  "env": {
+    "PYTHONUTF8": "1",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "original_plan_sha256": "fe1ded122a97c65485eba7af771a87048d72629d0920c13bc1e4804ad00f69ae",
+  "rerun_plan_sha256": "3cc019aa0acf48b4599a82b44cd5791c37b1dd4b15d88d10e2377c00fc967bac"
+}

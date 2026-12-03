@@ -1,0 +1,198 @@
+{
+  "schema": "evaluator-executor-validation-plan/v1",
+  "task_id": "PRINTER-GUIDED-DIALOGUE-20261129",
+  "checks": [
+    {
+      "id": "VP-01",
+      "ac": [
+        "AC-01",
+        "AC-02"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_GUIDED.py",
+        "dialogue"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-02",
+      "ac": [
+        "AC-03",
+        "AC-04"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_GUIDED.py",
+        "research"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-03",
+      "ac": [
+        "AC-05"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/guided_gui.py",
+        "--smoke"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-04",
+      "ac": [
+        "AC-06",
+        "AC-01",
+        "AC-02",
+        "AC-03",
+        "AC-04"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_PAIRED.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-05",
+      "ac": [
+        "AC-07"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/VERIFY_SCOPE.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-06",
+      "ac": [
+        "AC-04",
+        "AC-07"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/install/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/FULL_REGRESSION.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-07",
+      "ac": [
+        "AC-03",
+        "AC-06"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_GUIDED.py",
+        "paired"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-08",
+      "ac": [
+        "AC-05"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_WINDOW_ARTIFACTS.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-09",
+      "ac": [
+        "AC-07"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_EXECUTION.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_EXECUTION.py",
+        "audit"
+      ]
+    },
+    {
+      "id": "VP-10",
+      "ac": [
+        "AC-01",
+        "AC-02",
+        "AC-03",
+        "AC-04",
+        "AC-06"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_EXECUTION.py",
+        "audit"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_HOLDOUT.py"
+      ]
+    }
+  ]
+}

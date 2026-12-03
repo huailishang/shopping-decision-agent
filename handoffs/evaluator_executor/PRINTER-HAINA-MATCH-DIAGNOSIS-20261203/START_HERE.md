@@ -1,0 +1,2 @@
+# 接手入口｜PRINTER-HAINA-MATCH-DIAGNOSIS-20261203
+角色 Executor；先读 CURRENT.md 本次追加导航、CONTRACT.md、VALIDATION_PLAN.md、FREEZE.json、上一包 REVIEW.md。条件冻结仅允许合同内工作，前次例外耗尽，真实请求需满足既有条件授权，不默认新授权。验证哈希和HEAD后连续完成P01–P05，统一报告。不得提交推送。

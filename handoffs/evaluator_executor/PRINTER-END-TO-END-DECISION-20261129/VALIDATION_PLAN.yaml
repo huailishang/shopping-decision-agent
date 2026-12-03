@@ -1,0 +1,249 @@
+{
+  "schema": "evaluator-executor-validation-plan/v1",
+  "task_id": "PRINTER-END-TO-END-DECISION-20261129",
+  "checks": [
+    {
+      "id": "VP-01",
+      "ac": [
+        "AC-02",
+        "AC-05"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "journeys"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-02",
+      "ac": [
+        "AC-04",
+        "AC-05"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_DECISION.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-03",
+      "ac": [
+        "AC-03"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/e2e_session.py",
+        "--live",
+        "--role",
+        "executor"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/e2e_session.py",
+        "--live",
+        "--role",
+        "evaluator"
+      ]
+    },
+    {
+      "id": "VP-04",
+      "ac": [
+        "AC-03"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "identity",
+        "executor"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "identity",
+        "evaluator"
+      ]
+    },
+    {
+      "id": "VP-09",
+      "ac": [
+        "AC-03",
+        "AC-04"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "live",
+        "executor"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "live",
+        "evaluator"
+      ]
+    },
+    {
+      "id": "VP-05",
+      "ac": [
+        "AC-01",
+        "AC-02",
+        "AC-04"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/e2e_gui.py",
+        "--smoke",
+        "--role",
+        "executor"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/e2e_gui.py",
+        "--smoke",
+        "--role",
+        "evaluator"
+      ]
+    },
+    {
+      "id": "VP-06",
+      "ac": [
+        "AC-01"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "gui",
+        "executor"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "gui",
+        "evaluator"
+      ]
+    },
+    {
+      "id": "VP-07",
+      "ac": [
+        "AC-05"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/install/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/FULL_REGRESSION.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-10",
+      "ac": [
+        "AC-02",
+        "AC-05"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py",
+        "journeys"
+      ],
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_HOLDOUT.py"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    },
+    {
+      "id": "VP-08",
+      "ac": [
+        "AC-05"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_SCOPE.py",
+        "close"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true,
+      "evaluator_command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_SCOPE.py",
+        "audit"
+      ]
+    }
+  ]
+}

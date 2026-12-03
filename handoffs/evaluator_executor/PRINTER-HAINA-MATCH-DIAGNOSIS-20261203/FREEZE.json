@@ -1,0 +1,33 @@
+{
+  "task_id": "PRINTER-HAINA-MATCH-DIAGNOSIS-20261203",
+  "status": "FROZEN_CONDITIONAL_EXECUTOR",
+  "date": "2026-12-03",
+  "baseline_head": "d114bff88f94ad3541ed35e29b1c94d15143c80d",
+  "map_revision": "r48",
+  "bottleneck": "B07",
+  "hypothesis": "H-B07-MATCH-DIAGNOSIS-01",
+  "authorization": "No new external authorization; prior one-shot exception exhausted; conditional read-only authorization only",
+  "limits": {
+    "wall_hours": 4,
+    "repair_rounds": 2,
+    "executor_business_calls": 4,
+    "evaluator_business_calls": 2,
+    "executor_transport_requests": 8,
+    "evaluator_transport_requests": 4,
+    "executor_public_requests": 4,
+    "evaluator_public_requests": 2,
+    "cost_cny": 0,
+    "new_model_calls": 0
+  },
+  "sha256": {
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/CONTRACT.md": "e97979bea5745452113eb841300e2f15a7e9a0b879feb8152b81335625ebe7ea",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/VALIDATION_PLAN.md": "fd460c70da2ebb874c995d113f30c70bbac4781eed7b0c93b08517f045605bf5",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/START_HERE.md": "0f41c4e617c768d78f817287801e0d88602a4b64d2bb61262c5930693894a1ab",
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/REVIEW.md": "2983db35d9d5252b73541b75c8cc53284dce2baecf2212fe6b9943e01c644dc6",
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/haina_live.py": "7e5737e7e96e3ef89f3b3fb3d3c7f83ec20f58d94f6677e3dc71a607ebf3f95c",
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/REPORT.md": "0ec7b6a4c26e310649568ba571d87d7cbeef1bdda0a8ec1f6fa36bc4c0176041",
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/FREEZE.json": "70404dd4992579d587b806a550c6bf16f1340b38c37ca55449fafae73202196a",
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/evidence/executor/owner-one-shot-20261202/result.json": "d94d0955bba535e09178a980166e674ceddc8a203c534bb704ece12218e78bea",
+    "docs/PROJECT_BOTTLENECK_MAP_CURRENT.md": "007902e42c838b62b90ff2f4e5f7955084a2b73c3f5c6547e324fc3d970ebf5c"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "OWNER_OVERRIDE_EXECUTION",
+  "authorization": "负责人2026-11-29 12:29:37 +08:00 明确授权继续执行及代冻结（承接上轮明确请求）",
+  "frozen_at": "2026-11-29T04:32:02.959725+00:00",
+  "head": "d114bff88f94ad3541ed35e29b1c94d15143c80d",
+  "index": "e7fbcdbf09b613060fe63c8cf32eafe31acc0d874e3aad64320d321e557de93f",
+  "files": {
+    "CONTRACT.md": "fae9ff621c7cb657cf2ec125de54443092b23c907e51259e9b817c07078ff010",
+    "VALIDATION_PLAN.yaml": "edfa87bd8a1f001c02a2dfc2583e6de7c168821a748614f41747d63cbb82339c",
+    "FROZEN_VALIDATION_PLAN.json": "fe1ded122a97c65485eba7af771a87048d72629d0920c13bc1e4804ad00f69ae",
+    "FULL_REGRESSION.py": "38987de5e079df75ba89c31a13beb9d4cf8ef1c9981384e8aa594935317d0c00",
+    "CHECK_EXTENDED.py": "4ebbdb21532d4687172c51391b65ac1b5339fe250c152ab999419947dfb6c31c",
+    "CHECK_CLOSURE.py": "3ba5a2f80672897aae518c7dc1199ad7d98cc7b35e0489745efc50d2f961571d",
+    "VERIFY_SCOPE.py": "21d6cd404418ceee8cf0c98624f87b8339efaca31ccf20bdab16a7e9d77c0ed4",
+    "BASELINE.json": "942de7fa5fa600bedfca8f16d9e891c2b73925b68adc36c27c5ef3825e9c0d76"
+  },
+  "hours": 6,
+  "repair_rounds": 1,
+  "model_calls": 0,
+  "runner": "C:/Users/HuailiShang/.codex/skills/evaluator-executor-workflow/scripts/run_validation.py",
+  "runner_sha256": "eaffa062ad6594b061cde63f5934c1ceb99e463b738fb5d42ab14d9f290e723c",
+  "limitations": "旧索引指纹差异原因未明；当前HEAD与索引稳定且无暂存diff。独立隐藏留出未由评估者预冻结，执行者不冒充独立冻结；正式独立验收仍受限。原合同不改，Windows命令适配及公开补测另表。"
+}

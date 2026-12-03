@@ -1,0 +1,54 @@
+schema: evaluator-executor-validation-plan/v1
+task_id: PRINTER-RESEARCH-CLOSURE-20261129
+runtime: existing Windows native Conda Python and Tk; standard workflow runner path verified before freeze
+# 草案：先验证CHECK_CLOSURE.py baseline；补齐冻结前独立留出/保护/窗口命令后才冻结。
+checks:
+  - id: VP-01
+    ac: ["AC-01"]
+    cwd: .
+    command: ["python3", "-B", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/CHECK_CLOSURE.py", "draft"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-02
+    ac: ["AC-02"]
+    cwd: .
+    command: ["python3", "-B", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/CHECK_CLOSURE.py", "region"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-03
+    ac: ["AC-03"]
+    cwd: .
+    command: ["python3", "-B", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/CHECK_CLOSURE.py", "closure"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-04
+    ac: ["AC-04"]
+    cwd: .
+    command: ["python3", "-B", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/CHECK_CLOSURE.py", "routing"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-05
+    ac: ["AC-05"]
+    cwd: .
+    command: ["python3", "-B", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/CHECK_CLOSURE.py", "safety"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-06
+    ac: ["AC-06"]
+    cwd: .
+    command: ["python", "-B", "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/research_gui.py", "--smoke"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-07
+    ac: ["AC-07"]
+    cwd: .
+    command: ["python3", "-B", "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/VERIFY_SCOPE.py"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-08
+    ac: ["AC-05","AC-07"]
+    cwd: .
+    command: ["env", "PYTHONPATH=.:tests", "python3", "-B", "-X", "utf8", "-m", "unittest", "discover", "-s", "tests", "-q"]
+    expected_exit_code: 0
+    mandatory: true
+

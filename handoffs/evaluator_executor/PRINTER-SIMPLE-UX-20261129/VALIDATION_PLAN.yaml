@@ -1,0 +1,54 @@
+schema: evaluator-executor-validation-plan/v1
+task_id: PRINTER-SIMPLE-UX-20261129
+runtime: existing Windows Conda agent Python/Tk; local Python3 for runner; exact native invocation verified before freeze
+# DRAFT: VERIFY_UX.py is an evaluator-owned checker to be fixed and verified before freeze.
+checks:
+  - id: VP-01
+    ac: ["AC-01"]
+    cwd: .
+    command: ["python3", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-SIMPLE-UX-20261129/VERIFY_UX.py", "entry"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-02
+    ac: ["AC-02"]
+    cwd: .
+    command: ["python3", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-SIMPLE-UX-20261129/VERIFY_UX.py", "dialogue"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-03
+    ac: ["AC-03"]
+    cwd: .
+    command: ["python3", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-SIMPLE-UX-20261129/VERIFY_UX.py", "negative"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-04
+    ac: ["AC-04"]
+    cwd: .
+    command: ["python3", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-SIMPLE-UX-20261129/VERIFY_UX.py", "render"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-05
+    ac: ["AC-05"]
+    cwd: .
+    command: ["python3", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-SIMPLE-UX-20261129/VERIFY_UX.py", "safety"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-06
+    ac: ["AC-06"]
+    cwd: .
+    command: ["python3", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-SIMPLE-UX-20261129/VERIFY_UX.py", "readiness"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-07
+    ac: ["AC-07"]
+    cwd: .
+    command: ["python3", "-X", "utf8", "handoffs/evaluator_executor/PRINTER-SIMPLE-UX-20261129/VERIFY_UX.py", "scope"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-08
+    ac: ["AC-05"]
+    cwd: .
+    command: ["env", "PYTHONPATH=.:tests", "python3", "-X", "utf8", "-m", "unittest", "discover", "-s", "tests", "-q"]
+    expected_exit_code: 0
+    mandatory: true
+

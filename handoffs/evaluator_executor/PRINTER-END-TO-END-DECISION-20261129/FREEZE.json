@@ -1,0 +1,32 @@
+{
+  "status": "CONTRACT_FROZEN",
+  "task_id": "PRINTER-END-TO-END-DECISION-20261129",
+  "frozen_at": "2026-11-29T09:31:41.772165+00:00",
+  "head": "d114bff88f94ad3541ed35e29b1c94d15143c80d",
+  "index": "e7fbcdbf09b613060fe63c8cf32eafe31acc0d874e3aad64320d321e557de93f",
+  "protected_count": 7403,
+  "files": {
+    "BASELINE.json": "943afae8a1d457b193e940ab9b923042a268d64a95459441ac66a402e6a0deb7",
+    "BASELINE_JOURNEYS.json": "e1122a1cee865758ede5f073a3f40d6c87d5c9f248f2de3394c22681abd6a43c",
+    "CASES.json": "833cf829934aafc1ba5c810d2bddc441e9bca8a04e4a92ab30eed29b620f542d",
+    "CHECK_DECISION.py": "44573cafc64b54c9d648210f818b22ecd404dffd9121b94da42b73e36a53255b",
+    "CHECK_E2E.py": "c38652f45cd01252bad2ef7661b0d49f92f42294e2023a4e206fd4d9b6c20d62",
+    "CHECK_HOLDOUT.py": "5b170b4f375d32c7c69614e487d5f5f5ed82c0b185c1a01370d9e0095fccfaa7",
+    "CHECK_SCOPE.py": "0805c6c60a2f0d94d7eba6edf6c7017405a695e84ecf5dc3bd4a12796018a563",
+    "CONTRACT.md": "b6664b254cb2d5203079b4ea972dda8db8fab5cea4371cbc74415fc2ae4ba7e0",
+    "CURRENT-before.md": "2b3145506cb118d0b2f3cd82f406991f20179410763a88fee5970bd98ea0e751",
+    "FULL_REGRESSION.py": "729bfb35b4b84d2ca9c72f78f2603f71c4fd352849e3e91cc8eadc7699976e93",
+    "OWNER_FEEDBACK.md": "1a965bf2aa228fee6c2f57493fe9ccd8156a4b576e2590853ec8ca9051413366",
+    "START_HERE.md": "5c225cff9d8a00358942ca1989b7f979eeb3feec299b1affb787539ff9dcf21f",
+    "VALIDATION_PLAN.yaml": "351a0c2f004fbb73009683c0c1c8d6f8c0ef51b7cef3424640a3ac319e49d9e0",
+    "evidence/evaluator/HOLDOUTS.json": "c916a3315b14bcb3300261b78bb115bf1c1a4c0afbe9f6d4cea8a5d8fd955b1d",
+    "map-r47-before.md": "e53cfc623c1aab82dec302b288a19a2706a4005115b5ae594a3cae170ef1bd07"
+  },
+  "wall_clock_hours": 12,
+  "repair_rounds": 2,
+  "public_read_requests_per_role": 24,
+  "model_calls": 0,
+  "cost_cny": 0,
+  "holdout": "role-isolated not technical secrecy",
+  "preflight": "native previous L3 and 692 regression; new native baseline six journeys, scope capture, syntax and structural validation; live source feasibility unproven until execution"
+}

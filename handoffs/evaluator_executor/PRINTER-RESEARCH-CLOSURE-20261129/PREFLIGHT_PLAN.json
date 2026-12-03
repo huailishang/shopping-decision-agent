@@ -1,0 +1,23 @@
+{
+  "schema": "evaluator-executor-validation-plan/v1",
+  "task_id": "PREFLIGHT-ONLY-PRINTER-RESEARCH-CLOSURE-20261129",
+  "checks": [
+    {
+      "id": "VP-01",
+      "ac": [
+        "AC-01"
+      ],
+      "cwd": ".",
+      "command": [
+        "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/CHECK_CLOSURE.py",
+        "baseline"
+      ],
+      "expected_exit_code": 0,
+      "mandatory": true
+    }
+  ]
+}

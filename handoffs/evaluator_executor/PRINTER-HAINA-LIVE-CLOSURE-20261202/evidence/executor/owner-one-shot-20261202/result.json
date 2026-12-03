@@ -1,0 +1,53 @@
+{
+  "authorization_basis": "owner_directed_assumption_not_verified_account",
+  "account_verified": false,
+  "zero_charge_verified": false,
+  "status": "NO_EXACT_CANDIDATE",
+  "business_calls": 2,
+  "transport_requests": 4,
+  "call_summaries": [
+    {
+      "model_id": "HL-L1238W",
+      "status": "no_exact_whole_printer_candidate",
+      "returned_count": 2,
+      "inspected_count": 2,
+      "not_inspected_count": 0,
+      "accepted_count": 0,
+      "rejected_count": 2,
+      "response_sha256": "f6b13a89822b251c2614a6ccf854be70f525f6a1a0d6ef73073a71a4b6ca0af8"
+    },
+    {
+      "model_id": "M232dw",
+      "status": "no_exact_whole_printer_candidate",
+      "returned_count": 15,
+      "inspected_count": 5,
+      "not_inspected_count": 10,
+      "accepted_count": 0,
+      "rejected_count": 5,
+      "response_sha256": "f088638031979ce31231f5ef4390575e4707d64977b032bd483fe13c1e679787"
+    }
+  ],
+  "baseline_candidates": 0,
+  "eligible_candidates": 0,
+  "rendered_candidates": 0,
+  "decision_status": "research_only",
+  "next_actions_count": 2,
+  "same_version": true,
+  "product_details_persisted": false,
+  "real_user_input_saved": false,
+  "controls": [
+    {
+      "size": "860x690",
+      "entry_visible": true,
+      "body_visible": true,
+      "next_step_visible": true
+    },
+    {
+      "size": "580x500",
+      "entry_visible": true,
+      "body_visible": true,
+      "next_step_visible": true
+    }
+  ],
+  "demand_change_clears_candidates": true
+}

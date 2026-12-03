@@ -1,0 +1,4 @@
+# 下一执行包：主动引导式购物对话
+读取 CONTRACT.md、VALIDATION_PLAN.yaml、PAIRED_CASES.json、CHECK_GUIDED.py、CHECK_PAIRED.py、FREEZE.json。冻结后执行者先以 Windows 原生 agent Python 执行 `handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/CHECK_EXECUTION.py start`，成功后再动产品；严格遵守6小时保守墙钟、最多1轮集中修复。保持已冻结文件与旧代码。独立留出 evidence/evaluator/ 为评估者专用，执行者不得读取或运行。
+运行标准runner：Windows原生 agent Python 调用 C:/Users/HuailiShang/.codex/skills/evaluator-executor-workflow/scripts/run_validation.py --repo D:/SoftWare/VScode/install/Project/shopping-decision-agent --plan handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/VALIDATION_PLAN.yaml --out handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/evidence/executor-l2 --mode executor。
+失败须留原始日志，允许的修复后重跑使用新输出目录；通过后写 REPORT.md，运行标准validator并交评估者，勿自行PASS。旧失败不追认、不重置历史时间，不招募、不联网、不交易、不提交推送。

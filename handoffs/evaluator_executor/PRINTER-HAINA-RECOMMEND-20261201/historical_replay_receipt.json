@@ -1,0 +1,61 @@
+{
+  "mode": "internal_historical_audit_only",
+  "budget_max_cny": 1000,
+  "source_permission": "pending",
+  "account_free_quota": "unverified",
+  "rows": [
+    {
+      "model": "HL-L1238W",
+      "source": "reports/haina_mcp_probe_20261114_brother_sku_detail.json",
+      "observed_at": "2026-11-14T02:58:01.525901+00:00",
+      "raw_response_retained": false,
+      "historical_records": 2,
+      "reported_group_rows": 2,
+      "unavailable_excerpt_count": 0,
+      "classification_counts": {
+        "exact_title_lead": 2
+      },
+      "unknown_supplier_id": 2,
+      "usable_price_hint_count": 2,
+      "historical_hint_at_or_below_budget_count": 0,
+      "platform_sku_verified": false,
+      "live_delivered_price_verified": false,
+      "manufacturer_fact_count": 14,
+      "model_research_present": true,
+      "status": "historical_candidate_lead_only"
+    },
+    {
+      "model": "M232dw",
+      "source": "reports/haina_mcp_probe_20261114_hp_sku_detail.json",
+      "observed_at": "2026-11-14T02:57:37.118252+00:00",
+      "raw_response_retained": false,
+      "historical_records": 6,
+      "reported_group_rows": 7,
+      "unavailable_excerpt_count": 1,
+      "classification_counts": {
+        "exact_title_lead": 1,
+        "mixed_or_conflicting_model": 1,
+        "other_or_unknown_model": 4
+      },
+      "unknown_supplier_id": 0,
+      "usable_price_hint_count": 1,
+      "historical_hint_at_or_below_budget_count": 1,
+      "platform_sku_verified": false,
+      "live_delivered_price_verified": false,
+      "manufacturer_fact_count": 14,
+      "model_research_present": true,
+      "status": "historical_candidate_lead_only"
+    }
+  ],
+  "recheck_priority": [
+    "M232dw"
+  ],
+  "current_purchase_recommendation": null,
+  "transactions_enabled": false,
+  "new_api_calls": 0,
+  "limitations": [
+    "历史供应商摘要不是今日可用商品或原始响应",
+    "价格只是历史参考，不能确认地区到手价",
+    "未核准真实数据展示和实时调用，不生成购买链接"
+  ]
+}

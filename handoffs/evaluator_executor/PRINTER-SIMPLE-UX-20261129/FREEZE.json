@@ -1,0 +1,22 @@
+{
+  "status": "CONTRACT_FROZEN_OWNER_OVERRIDE",
+  "owner_authorization": "2026-11-29 11:23:09 +08:00: owner authorizes executor to freeze and execute",
+  "frozen_at": "2026-11-29T03:26:33.296320+00:00",
+  "head": "d114bff88f94ad3541ed35e29b1c94d15143c80d",
+  "files": {
+    "CONTRACT.md": "5c594e2032e5c0ef7492e1b26b654553ed45fdd8a192ad6e92d57854c565b2d0",
+    "VALIDATION_PLAN.yaml": "71c85323a7cd5efae92e7fffd72a96071bbf5f3e53423f3c55a5f2a8e5c41034",
+    "VERIFY_UX.py": "d4f514ca33083c4b0ba7f6c26328ecd1a830951c0c9fc9537f829ec334df0491",
+    "RUN_L2.py": "e8fc911a02a173155fbc823899d4feb2d79033c2532a0875125cf825073da5d3",
+    "SNAPSHOT.py": "4a5a0ea2fc1f2de7f613e002cbe5b865176b9246d31a4105587c988e3e0749e2",
+    "BASELINE.json": "07f9e68f7aefbe949629f0c322cb108e76ea57dbf7d1b9afc7ba3487bfbc6802"
+  },
+  "budget": {
+    "hours": 4,
+    "repair_rounds": 1,
+    "model_calls": 0
+  },
+  "runner": "RUN_L2.py using native Windows Python; full native scope scan separately",
+  "independence": "executor froze checker under explicit owner override; evaluator independent review pending",
+  "limits": "git status full timeout previously; baseline enumerated tracked/nonignored and old private run files; no product outside package; no commit/push"
+}

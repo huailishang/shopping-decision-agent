@@ -1,0 +1,143 @@
+{
+  "mode": "historical_summary_only",
+  "new_api_calls": 0,
+  "live_candidates": 0,
+  "current_recommendation": null,
+  "rows": [
+    {
+      "model": "HL-L1238W",
+      "source": "reports/haina_mcp_probe_20261114_brother_sku_detail.json",
+      "sha256": "132bc4a3ac655928ad6030937abe31152383d7e0f72e5f1495910e9aee59a791",
+      "observed_at": "2026-11-14T02:58:01.525901+00:00",
+      "reported_count": 2,
+      "excerpt_count": 2,
+      "category_fields_observed": [],
+      "field_paths_observed": [
+        "final_price",
+        "id",
+        "image_url",
+        "index",
+        "mall_name",
+        "shop_name",
+        "shop_type",
+        "sku_prop",
+        "title",
+        "url"
+      ],
+      "rows": [
+        {
+          "ordinal": 1,
+          "exact_under_excerpt": true,
+          "model_reason": "exact_title_model",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": true,
+          "host_class": "trusted"
+        },
+        {
+          "ordinal": 2,
+          "exact_under_excerpt": true,
+          "model_reason": "exact_title_model",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": true,
+          "host_class": "trusted"
+        }
+      ]
+    },
+    {
+      "model": "M232dw",
+      "source": "reports/haina_mcp_probe_20261114_hp_sku_detail.json",
+      "sha256": "104be3767e4629fd19fa0c23e94b4b95a0a7abdddd498490d8061a73fae7a7be",
+      "observed_at": "2026-11-14T02:57:37.118252+00:00",
+      "reported_count": 7,
+      "excerpt_count": 6,
+      "category_fields_observed": [],
+      "field_paths_observed": [
+        "final_price",
+        "good_review_rate",
+        "id",
+        "image_url",
+        "index",
+        "mall_name",
+        "month_sale",
+        "shop_name",
+        "shop_type",
+        "sku_prop",
+        "spec_detail",
+        "title",
+        "union_spec",
+        "url"
+      ],
+      "rows": [
+        {
+          "ordinal": 1,
+          "exact_under_excerpt": true,
+          "model_reason": "exact_title_model",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": true,
+          "host_class": "missing"
+        },
+        {
+          "ordinal": 2,
+          "exact_under_excerpt": false,
+          "model_reason": "title_or_spec_model_conflict",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": true,
+          "host_class": "missing"
+        },
+        {
+          "ordinal": 3,
+          "exact_under_excerpt": false,
+          "model_reason": "title_model_not_exact",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": false,
+          "host_class": "missing"
+        },
+        {
+          "ordinal": 4,
+          "exact_under_excerpt": false,
+          "model_reason": "title_model_not_exact",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": true,
+          "host_class": "missing"
+        },
+        {
+          "ordinal": 5,
+          "exact_under_excerpt": false,
+          "model_reason": "title_model_not_exact",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": true,
+          "host_class": "missing"
+        },
+        {
+          "ordinal": 6,
+          "exact_under_excerpt": false,
+          "model_reason": "title_model_not_exact",
+          "accessory_hint": false,
+          "used_hint": false,
+          "bundle_hint": false,
+          "printer_word_in_title": false,
+          "host_class": "missing"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "summary excerpts are truncated and lack full URL/spec/axes values",
+    "not the December response; cannot prove its reject causes",
+    "historical records not eligible for current display or quote"
+  ]
+}
