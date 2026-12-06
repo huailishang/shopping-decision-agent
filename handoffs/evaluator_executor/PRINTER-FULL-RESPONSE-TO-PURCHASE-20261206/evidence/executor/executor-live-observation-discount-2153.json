@@ -1,0 +1,119 @@
+{
+  "task": "PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206",
+  "attempt": "discount-2153",
+  "mode": "owner_authorized_executor_only",
+  "owner_authorized_at": "2026-12-06T21:53:21+08:00",
+  "independent_witness": false,
+  "independent_acceptance": false,
+  "raw_retained": false,
+  "business_calls": 1,
+  "transport_requests": 1,
+  "product_browser_actions": 2,
+  "page_verified_by_executor": 0,
+  "provisional_window_items": 0,
+  "formal_recommendations": 0,
+  "user_clicks": 0,
+  "transactions": 0,
+  "new_model_calls": 0,
+  "account": {
+    "observed_at": "2026-12-06T17:12:06+08:00",
+    "settled_as_of": "17:02",
+    "used": 8,
+    "free": 8,
+    "billed": 0,
+    "remaining_calculated": 29992,
+    "worst_transport_units_assumed": 4,
+    "shared_reserve_assumed": 1000,
+    "settlement_delayed": true,
+    "observation_stale": true,
+    "known_later_business_calls": 4,
+    "known_later_transport_requests": 12,
+    "current_quota_verified": false,
+    "owner_assumption_not_billing_guarantee": true
+  },
+  "source_tool": "haina_discount_search_pro",
+  "same_original_sku_response": false,
+  "status": "DIAGNOSIS_COMPLETE_NO_VERIFIED_PAGE",
+  "reason": "no_page_verified",
+  "freeze": {
+    "head_match": true,
+    "passed": 13,
+    "total": 13
+  },
+  "browser_ready": true,
+  "normal_chrome_authorized": true,
+  "normal_chrome_ready": true,
+  "alternative_source_only": true,
+  "comparison": {
+    "source": "haina_discount_search_pro",
+    "status": "PENDING_PAGE_VERIFICATION",
+    "returned_count": 2,
+    "inspected_count": 2,
+    "rejected_count": 1,
+    "pending_count": 1,
+    "reasons": {
+      "pending_page_verification": 1,
+      "wrong_model_or_not_whole_printer": 1
+    },
+    "verified_sales_pages": 0,
+    "quote_verified": false,
+    "native_detail_pending_count": 1,
+    "intermediary_pending_count": 0,
+    "not_inspected_count": 0
+  },
+  "eligible_links": 1,
+  "page_observations": [
+    {
+      "state": "not_verified_sales_detail",
+      "signals": {
+        "final_is_detail": false,
+        "chain_public_and_trusted": false,
+        "document_responses": 1,
+        "document_hops": 1,
+        "unsafe_navigation_blocks": 1,
+        "model_in_visible_product_title": false,
+        "purchase_cta_visible": false,
+        "login_or_captcha_page": false,
+        "explicit_new": false,
+        "single_unit": false
+      },
+      "error_type": null,
+      "route_summary": {
+        "document_route_classes": [
+          "jd_product_detail"
+        ],
+        "document_http_statuses": [
+          200
+        ],
+        "trusted_chain": false,
+        "final_detail": false,
+        "model_title": false
+      },
+      "landing_result": "untrusted_or_challenged_landing",
+      "ordinary_chrome": {
+        "state": "normal_chrome_unverified",
+        "attempted": true,
+        "method": "owner_authorized_opencli_normal_chrome",
+        "per_hop_verified": false,
+        "final_route_class": "jd_product_detail",
+        "final_is_detail": true,
+        "signals": {
+          "model_title": false,
+          "purchase_cta_visible": true,
+          "access_challenge": false,
+          "explicit_new": true,
+          "single_unit": true
+        }
+      }
+    }
+  ],
+  "source_strategy": {
+    "next": "research_and_manual_marketplace_search_only",
+    "pro_history_has_native_ids": false,
+    "jd_union_permission": "not_established",
+    "repeat_same_query": false,
+    "formal_recommendation": false
+  },
+  "temporary_profile_removed": true,
+  "finished_at": "2026-12-06T13:57:21.134225+00:00"
+}

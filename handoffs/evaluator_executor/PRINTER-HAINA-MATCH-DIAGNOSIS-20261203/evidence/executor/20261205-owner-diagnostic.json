@@ -1,0 +1,768 @@
+{
+  "authorization": {
+    "mode": "owner_directed_20261205",
+    "scope": [
+      "HL-L1238W",
+      "M232dw"
+    ],
+    "authorized_at": "2026-12-05T08:31:55+00:00",
+    "owner_statement": "monthly_30000_account_ok_continue_without_rechecking",
+    "account_verified": false,
+    "zero_charge_verified": false
+  },
+  "head": "b5993170301ce4faaa89bf6613c4a739c5548134",
+  "frozen_checks": {
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/CONTRACT.md": true,
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/VALIDATION_PLAN.md": true,
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/START_HERE.md": true,
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/REVIEW.md": true,
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/haina_live.py": true,
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/REPORT.md": true,
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/FREEZE.json": true,
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/evidence/executor/owner-one-shot-20261202/result.json": true,
+    "docs/PROJECT_BOTTLENECK_MAP_CURRENT.md": true
+  },
+  "status": "INTERNAL_ONLY",
+  "gate": {
+    "status": "INTERNAL_ONLY",
+    "allow_query": true,
+    "allow_parse": true,
+    "allow_display": false,
+    "allow_links": false,
+    "allow_audit_retention": false,
+    "account_verified": false,
+    "no_charge_proven": false,
+    "authorization_basis": "owner_directed_20261205_quota_assumption",
+    "reasons": [
+      "new_owner_authorization_for_two_readonly_queries",
+      "provider_terms_and_actual_balance_not_verified"
+    ],
+    "planned_http_requests": 4,
+    "api_key_read": false,
+    "network_requests": 0
+  },
+  "business_calls": 2,
+  "transport_requests": 4,
+  "summaries": [
+    {
+      "model_id": "HL-L1238W",
+      "status": "no_exact_whole_printer_candidate",
+      "returned_count": 2,
+      "inspected_count": 2,
+      "not_inspected_count": 0,
+      "accepted_count": 0,
+      "rejected_count": 2,
+      "row_classifications": [
+        {
+          "ordinal": 1,
+          "reason": "source_host_missing_or_untrusted"
+        },
+        {
+          "ordinal": 2,
+          "reason": "source_host_missing_or_untrusted"
+        }
+      ],
+      "response_sha256": "55ffaf2956dd92d392bc799258e751239c48d1b1c986e7798e54a68603b6cd2c"
+    },
+    {
+      "model_id": "M232dw",
+      "status": "no_exact_whole_printer_candidate",
+      "returned_count": 15,
+      "inspected_count": 15,
+      "not_inspected_count": 0,
+      "accepted_count": 0,
+      "rejected_count": 15,
+      "row_classifications": [
+        {
+          "ordinal": 1,
+          "reason": "source_host_missing_or_untrusted"
+        },
+        {
+          "ordinal": 2,
+          "reason": "source_host_missing_or_untrusted"
+        },
+        {
+          "ordinal": 3,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 4,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 5,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 6,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 7,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 8,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 9,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 10,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 11,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 12,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 13,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 14,
+          "reason": "title_model_not_exact"
+        },
+        {
+          "ordinal": 15,
+          "reason": "title_model_not_exact"
+        }
+      ],
+      "response_sha256": "a50e5445d7573ecd1a772f46edf8306fcb7e87f3b5584b3f29b7c691844ff02e"
+    }
+  ],
+  "diagnostics": [
+    {
+      "model_id": "HL-L1238W",
+      "diagnosis": {
+        "old": {
+          "status": "no_exact_whole_printer_candidate",
+          "returned_count": 2,
+          "inspected_count": 2,
+          "not_inspected_count": 0,
+          "accepted_count": 0,
+          "rejected_count": 2,
+          "reason_counts": {
+            "source_host_missing_or_untrusted": 2
+          }
+        },
+        "full": {
+          "status": "no_exact_whole_printer_candidate",
+          "returned_count": 2,
+          "inspected_count": 2,
+          "not_inspected_count": 0,
+          "accepted_count": 0,
+          "rejected_count": 2,
+          "reason_counts": {
+            "source_host_missing_or_untrusted": 2
+          }
+        },
+        "rows": [
+          {
+            "ordinal": 1,
+            "reason": "source_host_missing_or_untrusted",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "missing",
+              "spec_detail": "missing",
+              "sku_prop": "str",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": true,
+            "model_reason": "exact_title_model",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 2,
+            "reason": "source_host_missing_or_untrusted",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "missing",
+              "spec_detail": "missing",
+              "sku_prop": "str",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": true,
+            "model_reason": "exact_title_model",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          }
+        ],
+        "shape_audits": [
+          {
+            "kind": "sku_count",
+            "reported": 2,
+            "observed": 2,
+            "matches": true
+          },
+          {
+            "kind": "sku_products_count",
+            "reported": 1,
+            "observed": 1,
+            "matches": true
+          },
+          {
+            "kind": "sku_products_count",
+            "reported": 1,
+            "observed": 1,
+            "matches": true
+          }
+        ],
+        "additional_accepted": 0,
+        "rule_changes": false
+      },
+      "response_sha256": "55ffaf2956dd92d392bc799258e751239c48d1b1c986e7798e54a68603b6cd2c"
+    },
+    {
+      "model_id": "M232dw",
+      "diagnosis": {
+        "old": {
+          "status": "no_exact_whole_printer_candidate",
+          "returned_count": 15,
+          "inspected_count": 5,
+          "not_inspected_count": 10,
+          "accepted_count": 0,
+          "rejected_count": 5,
+          "reason_counts": {
+            "source_host_missing_or_untrusted": 2,
+            "title_model_not_exact": 3
+          }
+        },
+        "full": {
+          "status": "no_exact_whole_printer_candidate",
+          "returned_count": 15,
+          "inspected_count": 15,
+          "not_inspected_count": 0,
+          "accepted_count": 0,
+          "rejected_count": 15,
+          "reason_counts": {
+            "source_host_missing_or_untrusted": 2,
+            "title_model_not_exact": 13
+          }
+        },
+        "rows": [
+          {
+            "ordinal": 1,
+            "reason": "source_host_missing_or_untrusted",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": true,
+            "model_reason": "exact_title_model",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 2,
+            "reason": "source_host_missing_or_untrusted",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": true,
+            "model_reason": "exact_title_model",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 3,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 4,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "NoneType",
+              "spec_detail": "NoneType",
+              "sku_prop": "str",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": false,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 5,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 6,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": false,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 7,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 8,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 9,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": false,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 10,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "NoneType",
+              "spec_detail": "NoneType",
+              "sku_prop": "str",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": false,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 11,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 12,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 13,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": false,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 14,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": true,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          },
+          {
+            "ordinal": 15,
+            "reason": "title_model_not_exact",
+            "fields": {
+              "title": "str",
+              "url": "str",
+              "union_spec": "str",
+              "spec_detail": "NoneType",
+              "sku_prop": "NoneType",
+              "cate3_name": "missing",
+              "category": "missing",
+              "final_price": "str",
+              "id": "str",
+              "mall_name": "str",
+              "shop_name": "str",
+              "observed_at": "missing",
+              "updated_at": "missing",
+              "timestamp": "missing"
+            },
+            "model_match": false,
+            "model_reason": "title_model_not_exact",
+            "accessory": true,
+            "used": false,
+            "bundle": false,
+            "printer_kind": true,
+            "duplicate": false,
+            "source": "untrusted",
+            "sku_axes_type": "dict"
+          }
+        ],
+        "shape_audits": [
+          {
+            "kind": "sku_count",
+            "reported": 1,
+            "observed": 1,
+            "matches": true
+          },
+          {
+            "kind": "sku_products_count",
+            "reported": 5,
+            "observed": 5,
+            "matches": true
+          },
+          {
+            "kind": "sku_count",
+            "reported": 1,
+            "observed": 1,
+            "matches": true
+          },
+          {
+            "kind": "sku_products_count",
+            "reported": 5,
+            "observed": 5,
+            "matches": true
+          },
+          {
+            "kind": "sku_count",
+            "reported": 1,
+            "observed": 1,
+            "matches": true
+          },
+          {
+            "kind": "sku_products_count",
+            "reported": 5,
+            "observed": 5,
+            "matches": true
+          },
+          {
+            "kind": "sku_list",
+            "index": 4,
+            "status": "invalid"
+          }
+        ],
+        "additional_accepted": 0,
+        "rule_changes": false
+      },
+      "response_sha256": "a50e5445d7573ecd1a772f46edf8306fcb7e87f3b5584b3f29b7c691844ff02e"
+    }
+  ],
+  "error_type": null,
+  "raw_response_saved": false,
+  "product_data_saved": false,
+  "real_display_permitted": false
+}

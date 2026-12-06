@@ -1,0 +1,91 @@
+{
+  "task": "PRINTER-NATIVE-IDENTITY-CLOSURE-20261205",
+  "date": "2026-12-05",
+  "role": "executor",
+  "result": "partial",
+  "head": "b5993170301ce4faaa89bf6613c4a739c5548134",
+  "freeze": {
+    "verified": 13,
+    "total": 13,
+    "exit_code": 0
+  },
+  "interpreter_agent": "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe",
+  "interpreter_base": "D:/SoftWare/Anaconda/install/python.exe",
+  "checks": [
+    {
+      "command": "agent -B -X utf8 -m unittest discover -s handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205 -p test_native_identity.py -v",
+      "passed": 6,
+      "total": 6,
+      "exit_code": 0
+    },
+    {
+      "command": "agent -B -X utf8 -m unittest discover -s handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203 -p test_*.py -v",
+      "passed": 10,
+      "total": 10,
+      "exit_code": 0,
+      "duration_ms": 667
+    },
+    {
+      "command": "agent -B -X utf8 -m unittest discover -s handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202 -p test_live_closure.py -v",
+      "passed": 27,
+      "total": 27,
+      "exit_code": 0,
+      "duration_ms": 385
+    },
+    {
+      "command": "agent -B -X utf8 -m unittest discover -s handoffs/evaluator_executor/PRINTER-LIVE-CANDIDATE-20261201 -p test_live_candidate.py -v",
+      "passed": 8,
+      "total": 8,
+      "exit_code": 0,
+      "duration_ms": 50868
+    },
+    {
+      "command": "agent -B -X utf8 handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_DECISION.py",
+      "passed": 12,
+      "total": 12,
+      "exit_code": 0,
+      "duration_ms": 497,
+      "kind": "synthetic_existing_contract"
+    },
+    {
+      "command": "agent -B -X utf8 handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/CHECK_E2E.py journeys",
+      "passed": 6,
+      "total": 6,
+      "exit_code": 0,
+      "duration_ms": 8107
+    },
+    {
+      "command": "base -B -X utf8 handoffs/evaluator_executor/PRINTER-END-TO-END-DECISION-20261129/FULL_REGRESSION.py",
+      "passed": 692,
+      "total": 692,
+      "exit_code": 0,
+      "duration_ms": 83638,
+      "unittest_seconds": 82.451
+    },
+    {
+      "command": "agent -B -X utf8 handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/native_window.py --smoke",
+      "exit_code": 0,
+      "duration_ms": 5519,
+      "evidence": "evidence/executor/window-smoke.json",
+      "kind": "actual_public_observation_replay",
+      "native_verified": 0,
+      "live_network_calls": 0
+    }
+  ],
+  "public_actions": {
+    "logical": 6,
+    "web_search_queries": 2,
+    "web_open_attempts": 3,
+    "local_direct_http": 1,
+    "web_internal_http_count": "unknown"
+  },
+  "business_requests": 0,
+  "verified_native_identities": 0,
+  "public_page_leads": 1,
+  "verified_regional_quotes": 0,
+  "manual_trial": "not_run",
+  "independent_review": "not_run",
+  "commit": false,
+  "push": false,
+  "notes": "Summary transcribed from actual tool execution outputs; not raw command logs. No live positive candidate or quote acceptance."
+}

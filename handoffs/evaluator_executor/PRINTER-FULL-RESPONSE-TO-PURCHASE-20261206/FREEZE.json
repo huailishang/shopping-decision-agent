@@ -1,0 +1,37 @@
+{
+  "task_id": "PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206",
+  "status": "FROZEN_CONDITIONAL_EXECUTOR",
+  "baseline_head": "b5993170301ce4faaa89bf6613c4a739c5548134",
+  "date": "2026-12-06",
+  "map_revision": "r48",
+  "bottleneck": "B07",
+  "hypothesis": "H-B07-FULL-RESPONSE-01",
+  "authorization_api_call": false,
+  "authorization_commit": false,
+  "authorization_push": false,
+  "limits": {
+    "wall_hours": 4,
+    "repair_rounds": 2,
+    "business_queries_if_newly_authorized": 1,
+    "transport_requests": 4,
+    "browser_product_actions": 4,
+    "evaluator_business_calls": 0,
+    "cost_cny": 0,
+    "new_model_calls": 0
+  },
+  "sha256": {
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/REVIEW.md": "86f82629472b339cf5f1b871256eb19b47275d502da2cfbb74bca969b03b1893",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/REPORT.md": "1fa4485f9d80b7f220190449c18f92d6ca46e63edadce649b04e7284bb084205",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/FREEZE.json": "88fe69e741f69afb1a4accf2ec6b218df327870a4a648ad8086500b933feb709",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/owner_live_observation.py": "8415c827f38a9fcc17b025adc149495337432b39a5d8ca90e000bed44d1653de",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/purchase_link.py": "2ef001cec81a012b250a52c72366075fbae20694f640ec0faeb570039f19a6b7",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/purchase_window.py": "1ad65b15f08ece7321ee2622c202cb7cac5cc793f99b88dfa3c2cf660d6883a8",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/evidence/executor/owner-live-observation-20261206-retest.json": "5070a4792fb58dd3840ae0255c954687f7f0c49795dbd55357f0161d8da75f9f",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/evidence/evaluator/coverage-probe.json": "f7e4b7dddc839814e806e79dca86f8d9c6a92a5bc9b64ecf31004503b3961222",
+    "handoffs/evaluator_executor/PRINTER-HAINA-LIVE-CLOSURE-20261202/haina_live.py": "7e5737e7e96e3ef89f3b3fb3d3c7f83ec20f58d94f6677e3dc71a607ebf3f95c",
+    "docs/PROJECT_BOTTLENECK_MAP_CURRENT.md": "007902e42c838b62b90ff2f4e5f7955084a2b73c3f5c6547e324fc3d970ebf5c",
+    "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/CONTRACT.md": "68578b0511980cb41d8d17c6ef545a59f6a16b0a3df585643542a7ec7c4cd5a5",
+    "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/START_HERE.md": "ec61db53dabb9fcbdefae0da82ab80d9a0ed6c0cd27a4af1cf2d1a244eabfeca",
+    "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/VALIDATION_PLAN.yaml": "1b1b418e5478bcaa792d5887391253ae939ab67813fecb6941c4587d04a5e144"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "observed_at": "2026-12-06T12:51:00+08:00",
+  "actual_live_result": "evidence/executor/owner-live-observation-20261206.json",
+  "real_business_attempts": 1,
+  "transport_requests": 3,
+  "root_cause": "capture_time_missing_invalid_or_naive",
+  "reason_basis": "At original call site captured was timezone-aware datetime, but haina_live._parse_time only accepts str. normalize_sku_payload rejects before accessing actual provider payload. Offline reproduction verified.",
+  "offline_control": {
+    "input": "local empty control payload (not actual response)",
+    "before": "invalid_payload",
+    "after": "no_rows",
+    "passed": true
+  },
+  "fix": "pass captured.isoformat() and capture parser reason enum",
+  "actual_raw_recoverable": false,
+  "actual_returned_row_count": "unknown; normalized 0 was pre-parse default",
+  "provider_business_success": "unknown; HTTP success does not establish business success",
+  "additional_business_calls": 0,
+  "product_page_actions": 0,
+  "fee_observation": "Latest account view at 12:50:28 still settled as of 12:02; actual attempt not reflected; actual fee not yet verifiable.",
+  "next": "Fresh explicit authorization for one new call; refresh quota, use new unique attempt id, preserve prior one-shot reservation and output. No reuse of expired auth. If a real link reaches a matching page, satisfy no-retention independent witness requirement, then connect recommendation."
+}

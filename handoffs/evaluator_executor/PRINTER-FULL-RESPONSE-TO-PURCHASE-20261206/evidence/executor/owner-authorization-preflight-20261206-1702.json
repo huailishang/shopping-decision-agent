@@ -1,0 +1,48 @@
+{
+  "task": "PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206",
+  "owner_authorization": {
+    "authorized_at": "2026-12-06T17:02:42+08:00",
+    "statement": "没事，我给你授权，你继续往后执行吧。",
+    "context": "explicit approval following the stated new single-query requirement",
+    "model": "M232dw",
+    "business_query_limit": 1,
+    "transport_limit": 4,
+    "normal_product_page_action_limit": 4,
+    "free_only": true,
+    "raw_retention": false,
+    "new_model_calls": 0,
+    "transactions": false,
+    "commit": false,
+    "push": false
+  },
+  "account_observed_at": "2026-12-06T17:03:42+08:00",
+  "account": {
+    "source": "https://ai.zhidemai.com/haina-platform",
+    "settlement_display": "2026-12-06 17:02",
+    "monthly_free_limit": 30000,
+    "used": 8,
+    "free_deducted": 8,
+    "billed": 0,
+    "remaining_calculated": 29992,
+    "balance_cny": 0,
+    "next_settlement_display": "17:05",
+    "statistics_delayed": true,
+    "previous_real_attempt_reflected_in_aggregate": true,
+    "note": "Aggregate settlement, not item-level billing attribution; refresh before execution and verify worst-case metering, shared reserve and applicable permissions."
+  },
+  "browser": {
+    "opencli_doctor": "PASS",
+    "extension_connected": true
+  },
+  "independent_witness": {
+    "actual_attendance_verified": false,
+    "reason": "No separate authorized observer connected or present in session; executor cannot self-witness."
+  },
+  "new_business_calls": 0,
+  "new_transport_requests": 0,
+  "new_product_browser_actions": 0,
+  "credential_access": false,
+  "raw_product_data_saved": false,
+  "authorization_consumed": false,
+  "status": "BLOCKED_INDEPENDENT_WITNESS_AND_FINAL_PREFLIGHT"
+}

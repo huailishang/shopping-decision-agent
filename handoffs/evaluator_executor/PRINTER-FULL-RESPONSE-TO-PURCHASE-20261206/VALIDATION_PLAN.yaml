@@ -1,0 +1,27 @@
+task_id: PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206
+mode: conditional_incremental
+working_directory: repository_root
+python: D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe
+checks:
+  - id: V01
+    ac: [AC01, AC04]
+    argv: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/test_full_response.py"]
+    expected_exit: 0
+    note: executor delivers focused test entry; independent evaluator reruns same command
+  - id: V02
+    ac: [AC02, AC03, AC04]
+    argv: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/check_session_evidence.py"]
+    expected_exit: 0
+    note: executor delivers verifier; only actual permitted evidence or witnessed observation may pass; missing evidence nonzero, no network on verifier
+  - id: V03
+    ac: [AC04, AC05]
+    argv: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "-m", "unittest", "discover", "-s", "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205", "-p", "test_purchase_link.py"]
+    expected_exit: 0
+  - id: V04
+    ac: [AC04]
+    argv: ["D:/SoftWare/Anaconda/install/python.exe", "-m", "unittest", "discover", "-s", "tests"]
+    expected_exit: 0
+    note: if product behavior changes; record actual counts, no invented 692 expectation
+  - id: V05
+    ac: [AC05]
+    note: independent reviewer verifies frozen hashes, REPORT, authorization, actual ledger, evidence/limitations; no new restricted calls

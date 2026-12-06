@@ -1,0 +1,66 @@
+{
+  "task": "PRINTER-PURCHASE-LINK-CLOSURE-20261205",
+  "observed_at": "2026-12-06T12:37:06+08:00",
+  "role": "executor",
+  "head": "b5993170301ce4faaa89bf6613c4a739c5548134",
+  "frozen_hashes": {
+    "passed": 11,
+    "total": 11
+  },
+  "browser": {
+    "opencli_version": "1.7.18",
+    "extension_version": "1.0.27",
+    "connectivity": "PASS",
+    "initial_bind": "no_debuggable_tab",
+    "owned_session": "purchase_link",
+    "authenticated_workbench_opened": true,
+    "automated_login": false
+  },
+  "account": {
+    "source": "https://ai.zhidemai.com/haina-platform",
+    "pricing_source": "https://ai.zhidemai.com/haina-platform/pricing",
+    "period": "2026-12",
+    "scope": "全部Key，API与MCP共享",
+    "settlement_display": "2026-12-06 12:02",
+    "next_settlement_display": "12:35",
+    "monthly_free_limit": 30000,
+    "used": 6,
+    "free_deducted": 6,
+    "billed_calls": 0,
+    "remaining": 29994,
+    "balance_cny": 0,
+    "sku_calls": 6,
+    "sku_billed_cny": 0,
+    "metering": "每次实际底层接口调用抵扣1次",
+    "settlement_delay": true,
+    "account_identifier_saved": false,
+    "credential_read": false,
+    "note": "账户页面实际观察的已结算数值；不能保证未结算共享调用为零；真正调用前刷新。余额为0不保证没有欠费，因为平台明确有结算延迟。"
+  },
+  "developer_agreement": {
+    "source": "https://ai.zhidemai.com/legal/developer",
+    "effective_date": "2026-12-01",
+    "query_and_consumer_information_display": "supported by scope of agreement for application service to end users",
+    "source_link_display": "allowed for source information and links to SMZDM website pages; ordinary subsequent external destination remains subject to third-party terms",
+    "brand_attribution_required": true,
+    "off_scope_data_analysis_and_third_party_provision_prohibited": true,
+    "provider_log_retention_clause_is_not_user_retention_permission": true,
+    "raw_response_or_audit_excerpt_retention": "not expressly established",
+    "terms_accepted_or_changed_by_executor": false,
+    "decision": "Use normal consumer-facing flow with source attribution and transient local processing only; do not persist raw response/product links or send product data to third-party models; if evidence cannot be retained lawfully, authorized independent witness is required by contract."
+  },
+  "budget": {
+    "account_and_permission_preflight_navigation_actions": 4,
+    "prior_reported_public_research_actions": 4,
+    "prior_public_action_limit": 4,
+    "public_budget_reset": false,
+    "additional_product_link_clicks": 0,
+    "new_business_queries": 0,
+    "new_provider_business_transport": 0,
+    "paid_requests": 0,
+    "model_calls": 0,
+    "transactions": 0
+  },
+  "result": "ACCOUNT_AND_CONSUMER_DISPLAY_SCOPE_EVIDENCED / BLOCKED_REMAINING_PUBLIC_PAGE_BUDGET_AND_AUDIT_MODE",
+  "remaining": "One model-specific query and same-session normal-browser product-page verification; public validation action allowance or explicit amended freeze required because previous reported public budget exhausted. No raw-retention assumption. Independent witness or permitted minimal evidence, then actual recommendation and click."
+}

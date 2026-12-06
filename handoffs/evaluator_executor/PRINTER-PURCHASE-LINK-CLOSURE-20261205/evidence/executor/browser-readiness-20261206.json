@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "observed_at": "2026-12-06T12:26:51+08:00",
+  "task": "PRINTER-PURCHASE-LINK-CLOSURE-20261205",
+  "head": "b5993170301ce4faaa89bf6613c4a739c5548134",
+  "freeze_verified": 11,
+  "freeze_total": 11,
+  "browser_probe": {
+    "tool": "OpenCLI 1.7.18",
+    "daemon": "running",
+    "extension": "not connected",
+    "connectivity": "failed",
+    "chrome_processes_present": true,
+    "normal_browser_connection": "unavailable",
+    "account_page_opened": false,
+    "login_attempts": 0,
+    "daemon_restart": false
+  },
+  "account_and_usage_permission": "unverified",
+  "new_public_actions": 0,
+  "new_business_calls": 0,
+  "product_link_visits": 0,
+  "api_key_read": false,
+  "code_modified": false,
+  "tests_repeated": false,
+  "verdict": "BLOCKED_REAL_PURCHASE_LINK",
+  "next": "Restore existing authorized browser bridge or provide masked account usage and applicable permission evidence; then one allowed model-specific query if conditions met."
+}

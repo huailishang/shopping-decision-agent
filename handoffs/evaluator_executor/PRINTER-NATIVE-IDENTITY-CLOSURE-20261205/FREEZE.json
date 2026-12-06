@@ -1,0 +1,37 @@
+{
+  "task_id": "PRINTER-NATIVE-IDENTITY-CLOSURE-20261205",
+  "status": "FROZEN_CONDITIONAL_EXECUTOR",
+  "date": "2026-12-05",
+  "baseline_head": "b5993170301ce4faaa89bf6613c4a739c5548134",
+  "map_revision": "r48",
+  "bottleneck": "B07",
+  "hypothesis": "H-B07-NATIVE-IDENTITY-01",
+  "authorization": "No automatic renewal of exhausted one-shot exception; conditional read-only only, no paid calls",
+  "limits": {
+    "wall_hours": 4,
+    "repair_rounds": 2,
+    "executor_business_calls": 4,
+    "evaluator_business_calls": 2,
+    "executor_transport_requests": 8,
+    "evaluator_transport_requests": 4,
+    "executor_public_requests": 6,
+    "evaluator_public_requests": 3,
+    "cost_cny": 0,
+    "new_model_calls": 0
+  },
+  "sha256": {
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/CONTRACT.md": "633997bf2525c3094af05b043c2cc2d720752dc0de000cb52bcf6210486c705c",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/VALIDATION_PLAN.md": "ef2053fab9755bb5b8966340a6c215cc1b4c9cebd70b61730f5b7a0b8aa027dd",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/START_HERE.md": "c16ade3b86b2172ee27dd426919129a0a880071c0d587e8bc90f0fdd044e593c",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/REVIEW.md": "e49b8e9cd0e9979297a02322fd8e923bf83ed3a30ad6960f4805917a20549895",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/REPORT.md": "f052e930e3b661a5883e7f7606e77958ed3a7f25d36d7b2f4eb66af12b1ca61f",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/FREEZE.json": "0113e2de0fb7f903d1fdaaea5cf4c183833b928080a58168d9b519f9cbea1c2d",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/evidence/executor/20261205-owner-diagnostic.json": "0eb23dd92d288a3f07b637bb1d260c762e0e511017b34b3151fb5e9d375e65a7",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/source-followup-20261205/evidence/executor/diagnostic.json": "c3d7067f516c1c25feb7470a6205efd207636f17ff80f2a28ad5aaeaae91fbc1",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/evidence/executor/diagnostic-window-replay-20261205/result.json": "a56b9717f8a437364bb6ca6dc66c7bfa5d237ce626bf864bbe9049a2e4d2abdf",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/evidence/executor/live-call-ledger.jsonl": "668eef528990f74b48771efe9c0ac7190f0c5655af4533e0ad9369cb74ddd0c6",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/source-followup-20261205/evidence/executor/live-call-ledger.jsonl": "9d07f19e72aa68e761ce2b4cbecf1172b87c3bdaba893e5f819c4832bc2d9eeb",
+    "handoffs/evaluator_executor/PRINTER-HAINA-MATCH-DIAGNOSIS-20261203/source_tier_window.py": "17d69fdcafdae5f0f6e810860b12062ac94bb03aa5a6818ae1cf57b3cc53e00f",
+    "docs/PROJECT_BOTTLENECK_MAP_CURRENT.md": "007902e42c838b62b90ff2f4e5f7955084a2b73c3f5c6547e324fc3d970ebf5c"
+  }
+}

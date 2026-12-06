@@ -1,0 +1,48 @@
+{
+  "task": "PRINTER-PURCHASE-LINK-CLOSURE-20261205",
+  "owner_authorization": "2026-12-06T12:45:59+08:00 one real query and up to 4 browser product actions",
+  "model_requested": "M232dw",
+  "raw_response_saved": false,
+  "raw_page_saved": false,
+  "raw_links_saved": false,
+  "product_data_sent_to_external_model": false,
+  "independent_witness_present": false,
+  "transactions": 0,
+  "business_calls": 1,
+  "transport_requests": 3,
+  "product_browser_actions": 0,
+  "recommendations": 0,
+  "account_preflight": {
+    "observed_at": "2026-12-06T12:47:13+08:00",
+    "remaining_reported": 29994,
+    "used": 6,
+    "billed": 0,
+    "settlement_display": "12:02",
+    "statistics_delayed": true,
+    "worst_case_units": 4,
+    "shared_reserve_assumed": 1000,
+    "terms_effective": "2026-12-01",
+    "retention_permission": "not established"
+  },
+  "freeze": {
+    "head_match": true,
+    "passed": 11,
+    "total": 11
+  },
+  "research_eligible": true,
+  "browser_started": true,
+  "transport_statuses": [
+    200,
+    202,
+    200
+  ],
+  "returned_count": 0,
+  "inspected_count": 0,
+  "exact_leads": 0,
+  "provider_status": "invalid_payload",
+  "trusted_eligible_links": 0,
+  "status": "no_eligible_https_link",
+  "temporary_browser_profile_removed": true,
+  "finished_at": "2026-12-06T04:49:58.608840+00:00",
+  "purchase_closure_pass": false
+}

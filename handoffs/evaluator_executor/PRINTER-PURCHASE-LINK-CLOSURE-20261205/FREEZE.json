@@ -1,0 +1,35 @@
+{
+  "task_id": "PRINTER-PURCHASE-LINK-CLOSURE-20261205",
+  "status": "FROZEN_CONDITIONAL_EXECUTOR",
+  "date": "2026-12-05",
+  "baseline_head": "b5993170301ce4faaa89bf6613c4a739c5548134",
+  "map_revision": "r48",
+  "bottleneck": "B07",
+  "hypothesis": "H-B07-PURCHASE-LINK-01",
+  "authorization": "Conditional read-only; no renewed exception; no paid requests",
+  "limits": {
+    "wall_hours": 4,
+    "repair_rounds": 2,
+    "executor_business_calls": 2,
+    "executor_search_calls": 1,
+    "executor_transport_requests": 4,
+    "executor_public_requests": 4,
+    "evaluator_business_calls": 0,
+    "evaluator_public_requests": 2,
+    "cost_cny": 0,
+    "new_model_calls": 0
+  },
+  "sha256": {
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/REVIEW.md": "0e433c5bb8aba06b82cd29303b3165eb329a291472210d959a3b8eee5c9972b2",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/CONTRACT.md": "475edefa8a505ac633afed23bcfa55e51ab813ef8cd9c2c6a89acef0d5121b39",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/VALIDATION_PLAN.md": "952b79a15d70b95c8f65d82329df392a381ab5dd12af57d46332054c4e36c323",
+    "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205/START_HERE.md": "a031e590aa7e9c040aeec54bb8f0f078f2b817634aaa428d0cc1c20c276322fc",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/REPORT.md": "74606311c64cfde7b8be04ebb02057d4dc5d3f58442887637c71cf2fea2d41eb",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/CONTRACT.md": "633997bf2525c3094af05b043c2cc2d720752dc0de000cb52bcf6210486c705c",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/evidence/executor/public-detail-result.json": "6252cbd1cef76d0b9a404bbaaaacaaa17c366fbf6fa27c7b4dcbcb5df1f9ad4b",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/evidence/executor/validation-summary.json": "86462a1fb81fb6b08cee06321d3a8602756fdf6da357aca079ce708bca269c98",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/native_identity.py": "682d54473ea0e8d8ef96e34801192ff82d757eab33ea8b0e5ce02231f88a3633",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/native_decision.py": "c2343c5740e9f603e2baaf64e15f1ee588f63a3c3131187e5557cf7c5d7d571d",
+    "handoffs/evaluator_executor/PRINTER-NATIVE-IDENTITY-CLOSURE-20261205/FREEZE.json": "b4d78b0811ed4c0e95d03a628fc8c99b32d856ab3fe11f7f89ad9d19f2bb16bd"
+  }
+}

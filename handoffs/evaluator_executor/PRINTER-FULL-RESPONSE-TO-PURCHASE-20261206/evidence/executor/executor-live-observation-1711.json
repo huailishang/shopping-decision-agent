@@ -1,0 +1,70 @@
+{
+  "task": "PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206",
+  "mode": "owner_authorized_executor_only",
+  "owner_authorized_at": "2026-12-06T17:11:17+08:00",
+  "independent_witness": false,
+  "independent_acceptance": false,
+  "raw_retained": false,
+  "business_calls": 1,
+  "transport_requests": 3,
+  "product_browser_actions": 0,
+  "page_verified_by_executor": 0,
+  "provisional_window_items": 0,
+  "formal_recommendations": 0,
+  "user_clicks": 0,
+  "transactions": 0,
+  "new_model_calls": 0,
+  "account": {
+    "observed_at": "2026-12-06T17:12:06+08:00",
+    "settled_as_of": "17:02",
+    "used": 8,
+    "free": 8,
+    "billed": 0,
+    "remaining_calculated": 29992,
+    "worst_transport_units_assumed": 4,
+    "shared_reserve_assumed": 1000,
+    "settlement_delayed": true
+  },
+  "status": "BLOCKED",
+  "reason": "no_eligible_link_or_partial_scan",
+  "freeze": {
+    "head_match": true,
+    "passed": 13,
+    "total": 13
+  },
+  "browser_ready": true,
+  "comparison": {
+    "status": "PARTIAL",
+    "baseline": {
+      "returned_count": 15,
+      "inspected_count": 5,
+      "not_inspected_count": 10,
+      "accepted_count": 0,
+      "rejected_count": 5,
+      "status": "no_exact_whole_printer_candidate",
+      "reason_counts": {
+        "source_host_missing_or_untrusted": 2,
+        "title_model_not_exact": 3
+      }
+    },
+    "full": {
+      "returned_count": 15,
+      "inspected_count": 15,
+      "not_inspected_count": 0,
+      "accepted_count": 2,
+      "rejected_count": 13,
+      "status": "PARTIAL",
+      "reason_counts": {
+        "eligible_link_pending_page_verification": 2,
+        "title_model_not_exact": 13
+      }
+    },
+    "missing_fields": {},
+    "structure_gap_count": 1,
+    "raw_retained": false,
+    "verified_sales_pages": 0
+  },
+  "eligible_links": 0,
+  "temporary_profile_removed": true,
+  "finished_at": "2026-12-06T09:13:48.645972+00:00"
+}
