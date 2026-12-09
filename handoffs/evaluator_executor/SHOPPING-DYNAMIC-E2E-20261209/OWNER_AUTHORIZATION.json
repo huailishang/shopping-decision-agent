@@ -1,0 +1,74 @@
+{
+  "task_id": "SHOPPING-DYNAMIC-E2E-20261209",
+  "owner_decision": {
+    "date": "2026-12-09",
+    "verbatim": "冻结",
+    "context": "负责人确认上一轮集中执行包及建议授权上限；有条件批准，不替代实际账户、来源及数据许可核验"
+  },
+  "status": "CONDITIONAL_AUTHORIZATION",
+  "limits": {
+    "model_inference": {
+      "executor": 24,
+      "evaluator": 12,
+      "total": 36,
+      "includes_retries": true
+    },
+    "business_query": {
+      "executor_printer": 2,
+      "executor_transfer": 1,
+      "evaluator": 1,
+      "total": 4,
+      "includes_retries": true,
+      "transport_total_max": 12
+    },
+    "product_detail_navigation": {
+      "executor": 4,
+      "evaluator": 2,
+      "total": 6,
+      "includes_retries": true
+    },
+    "new_cost_cny": 0,
+    "repair_rounds": 2,
+    "effective_work_hours": 12
+  },
+  "model": {
+    "priority": [
+      "现有已获准零额外费用自动GPT/Codex/DSH通道",
+      "魔搭既有免费白名单（优先千问）"
+    ],
+    "conditions": [
+      "核实具体模型和自动通道、现有凭证、当期免费额度及实际计量、供应商用途和数据条款",
+      "先非个人公开或合成测试；真人文本外传须另取本人明确同意及具体供应商、最小数据与留存许可",
+      "不挪用其他包额度；不付费、不使用未获准模型"
+    ]
+  },
+  "business": {
+    "priority": "海纳好价Pro等已准入适配器",
+    "conditions": [
+      "每次实际查询前记录新预约及具体接口、用途许可、当前免费余量、最坏计量、共用额度、展示/核验/留存条款",
+      "遵守合同中的同次独立见证及证据留存条件；无条件即0次",
+      "旧预约不复用；不绕登录、反爬或权限"
+    ]
+  },
+  "navigation": {
+    "conditions": [
+      "只读且具体合法详情来源获准后才导航，普通Chrome本人自行点击优先",
+      "无额外账号操作或持久化"
+    ]
+  },
+  "write_scope": "新包及P01明确的购物源文件；不得改旧候选锁、历史冻结或无关未提交工作。意图/Hub/支付/OS原仓只读，跨仓写入另批限定路径。",
+  "prohibited": [
+    "付费",
+    "加购",
+    "填单",
+    "下单",
+    "支付",
+    "退款",
+    "账号自动化及持久化",
+    "提交",
+    "推送",
+    "秘密入日志或Git"
+  ],
+  "real_user": "自愿、另行明确同意试用和日志；未经同意不外传、不留个人原文",
+  "note": "负责人冻结确认总体任务及上限，具体模型/来源/数据及每次预约许可未核实；不得凭此直接请求。条件未成立标BLOCKED并继续本地工作。"
+}

@@ -1,0 +1,48 @@
+task_id: PRINTER-USER-DECISION-TRIAL-20261208
+mode: conditional_incremental
+working_directory: repository_root
+python: D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe
+acceptance:
+  - id: AC01
+    pass: 真人以自己的话提出需求并确认。记录同一任务的手工对照、执行先后和用户实际卡点，注明手工对照来自实际操作或本人自述。
+  - id: AC02
+    pass: 真人说出至少一条适用依据、一项有意义的取舍或未知和一个可执行下一步；记录相比自行搜索的至少一项具体决策帮助。
+  - id: AC03
+    pass: 真人在会话窗口主动查看并确实抵达同一正确商品与配置；修改硬条件后旧候选与旧入口即时失效。仅程序显示或浏览器指令计数不足。
+  - id: AC04
+    pass: 经许可的同条来源记录与需求、合法逐跳链、京东原页、新机整机、配置及真人实际到达有可独立复核的同会话证据；查询如发生，授权、免费控制、一次性预约、台账和会话清理齐全。
+  - id: AC05
+    pass: 独立核验同一商品在指定地区的当前完整报价和适用条件；缺证、过期或地区不同时按未知处理，没有预算符合结论。
+  - id: AC06
+    pass: 负例无误放，冻结完整，提供统一报告和可复核入口；相关专项通过，新增代码或正式工程验收时全量回归通过。
+decision_rules:
+  trial: AC01 至 AC03 均通过才确认这一个真实案例的选购试用通过。无合适候选可以记录诚实降级，保留查看验收缺口。一次试用不外推成功率。
+  verified_source: AC04 单列。账户、许可、见证或合法证据不足为 BLOCKED；明确观测到不符则 FAIL。未通过时只显示真正证实的研究与查看结果。
+  quote: AC05 单列。预算是硬条件且报价未通过时，保持待核；只有满足全部硬条件才可形成正式购买建议。
+  package: 逐项记 PASS、FAIL、BLOCKED 或 NOT_RUN。任何正式结果均需独立评估，只读试用通过不得代替正式来源、报价或全量工程回归。
+checks:
+  - id: V00
+    ac: [AC06]
+    method: 在仓库根目录运行 START_HERE.md 中的 PowerShell 核验，开工和交付各一次。
+  - id: V01
+    ac: [AC06]
+    argv: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/test_full_response.py"]
+    expected_exit: 0
+  - id: V02
+    ac: [AC06]
+    argv: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "-m", "unittest", "discover", "-s", "handoffs/evaluator_executor/PRINTER-PURCHASE-LINK-CLOSURE-20261205", "-p", "test_purchase_link.py"]
+    expected_exit: 0
+  - id: V03
+    ac: [AC01, AC02, AC03]
+    method: 按 P01 至 P03 现场试用与改条件复测。记录脱敏需求、手工对照、用户行为、点击与到达分开的计数。缺真人或缺真实合适页面时记实际缺口。
+  - id: V04
+    ac: [AC04, AC05]
+    method: 按 P04 条件现场复核；评估者复查来源、会话链路、授权、台账、见证和报价。有条件阻塞时提供具体原因，禁止模拟见证。
+  - id: V05
+    ac: [AC03, AC04, AC05, AC06]
+    method: 复用专项与可见窗口做负例。分别验证缺来源或授权、带诱导内容的评测不能覆盖硬条件、过期或错地区报价、改硬条件或错型号配件、误触发购买动作。真实交易类负例只在离线验证拦截。对新增接线仅补现有测试未覆盖的具体回归。
+  - id: V06
+    ac: [AC06]
+    argv: ["D:/SoftWare/Anaconda/install/python.exe", "-m", "unittest", "discover", "-s", "tests", "-q"]
+    expected_exit: 0
+    note: 新增可执行代码或申报正式工程通过时运行。历史全量 692 项有 1 项在 Git 历史文件读取处出错，相关文件单独 13/13；记录本轮实际数量与退出码，单项通过不代替全量通过。

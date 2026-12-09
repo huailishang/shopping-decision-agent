@@ -1,0 +1,83 @@
+127.0.0.1 - - [09/Dec/2026 21:26:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:26:21] "POST /api/decide HTTP/1.1" 200 -
+127.0.0.1 - - [09/Dec/2026 21:26:21] "POST /api/decide HTTP/1.1" 400 -
+======================================================================
+ERROR: test_current_transition_preserves_historical_failure (test_history_audit_version_transition.HistoryAuditVersionTransition.test_current_transition_preserves_historical_failure)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\tests\test_history_audit_version_transition.py", line 13, in test_current_transition_preserves_historical_failure
+    result = audit.audit_history(TASK)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\scripts\audit_model_history_readonly.py", line 107, in audit_history
+    check(filename in CURRENT_TASK_ALLOWED_DRIFT or
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\scripts\audit_model_history_readonly.py", line 55, in check
+    raise ValueError(reason)
+ValueError: unapproved_historical_file_drift:docs/03_评测设计.md
+
+======================================================================
+ERROR: test_history_ledger_tampering_cannot_pass_readonly_audit (test_publication_entry.PublicationEntryTests.test_history_ledger_tampering_cannot_pass_readonly_audit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\tests\test_publication_entry.py", line 190, in test_history_ledger_tampering_cannot_pass_readonly_audit
+    good = audit_history(task)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\scripts\audit_model_history_readonly.py", line 107, in audit_history
+    check(filename in CURRENT_TASK_ALLOWED_DRIFT or
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\scripts\audit_model_history_readonly.py", line 55, in check
+    raise ValueError(reason)
+ValueError: unapproved_historical_file_drift:docs/03_评测设计.md
+
+======================================================================
+FAIL: test_ledger_append_rejected (test_history_audit_version_transition.HistoryAuditVersionTransition.test_ledger_append_rejected)
+----------------------------------------------------------------------
+ValueError: unapproved_historical_file_drift:docs/03_评测设计.md
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\tests\test_history_audit_version_transition.py", line 82, in test_ledger_append_rejected
+    with self.assertRaisesRegex(ValueError, "historical_ledger_sha_mismatch"):
+AssertionError: "historical_ledger_sha_mismatch" does not match "unapproved_historical_file_drift:docs/03_评测设计.md"
+
+======================================================================
+FAIL: test_missing_current_java_rejected (test_history_audit_version_transition.HistoryAuditVersionTransition.test_missing_current_java_rejected) (name='shopping_decision/dialogue_flow.py')
+----------------------------------------------------------------------
+ValueError: unapproved_historical_file_drift:docs/03_评测设计.md
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\tests\test_history_audit_version_transition.py", line 54, in test_missing_current_java_rejected
+    with self.assertRaisesRegex(ValueError, "worksheet_current_source_sha_mismatch:" + name):
+AssertionError: "worksheet_current_source_sha_mismatch:shopping_decision/dialogue_flow.py" does not match "unapproved_historical_file_drift:docs/03_评测设计.md"
+
+======================================================================
+FAIL: test_unapproved_current_java_change_rejected (test_history_audit_version_transition.HistoryAuditVersionTransition.test_unapproved_current_java_change_rejected) (name='shopping_decision/dialogue_flow.py')
+----------------------------------------------------------------------
+ValueError: unapproved_historical_file_drift:docs/03_评测设计.md
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\tests\test_history_audit_version_transition.py", line 46, in test_unapproved_current_java_change_rejected
+    self._changed_bytes(name, "worksheet_current_source_sha_mismatch:" + name)
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\tests\test_history_audit_version_transition.py", line 40, in _changed_bytes
+    with self.assertRaisesRegex(ValueError, reason):
+AssertionError: "worksheet_current_source_sha_mismatch:shopping_decision/dialogue_flow.py" does not match "unapproved_historical_file_drift:docs/03_评测设计.md"
+
+======================================================================
+FAIL: test_wrong_historical_snapshot_rejected (test_history_audit_version_transition.HistoryAuditVersionTransition.test_wrong_historical_snapshot_rejected) (name='shopping_decision/dialogue_flow.py')
+----------------------------------------------------------------------
+ValueError: unapproved_historical_file_drift:docs/03_评测设计.md
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\SoftWare\VScode\install\Project\shopping-decision-agent\tests\test_history_audit_version_transition.py", line 66, in test_wrong_historical_snapshot_rejected
+    with self.assertRaisesRegex(ValueError, "worksheet_historical_source_sha_mismatch:" + name):
+AssertionError: "worksheet_historical_source_sha_mismatch:shopping_decision/dialogue_flow.py" does not match "unapproved_historical_file_drift:docs/03_评测设计.md"
+
+----------------------------------------------------------------------
+Ran 692 tests in 89.977s
+
+FAILED (failures=4, errors=2)

@@ -1,0 +1,1375 @@
+{
+  "snapshots": [
+    {
+      "id": "P01",
+      "start": {
+        "phase": "ask",
+        "field": "requires_scan",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用黑白习题",
+          "needs_color": false,
+          "monthly_pages_range": [
+            20,
+            40
+          ],
+          "device_deployment_region": "河南",
+          "budget_max_cny": 900
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [],
+        "facts": 0,
+        "research": 0,
+        "eligible": false,
+        "version": 8
+      },
+      "trace": [
+        {
+          "field": "requires_scan",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "requires_auto_duplex",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白习题",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "budget_max_cny": 900
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 9
+          }
+        },
+        {
+          "field": "requires_auto_duplex",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "idle_weeks_pattern",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白习题",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "budget_max_cny": 900
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 10
+          }
+        },
+        {
+          "field": "idle_weeks_pattern",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "wechat_required",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白习题",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "budget_max_cny": 900
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 11
+          }
+        },
+        {
+          "field": "wechat_required",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "delivery_region",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白习题",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "budget_max_cny": 900
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 12
+          }
+        },
+        {
+          "field": "delivery_region",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "budget_scope",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白习题",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "budget_max_cny": 900
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "delivery_region",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 13
+          }
+        },
+        {
+          "field": "budget_scope",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "result",
+            "field": "",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白习题",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "budget_max_cny": 900
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "budget_scope",
+              "delivery_region",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 28,
+            "research": 2,
+            "eligible": false,
+            "version": 14
+          }
+        }
+      ],
+      "stop": {
+        "phase": "result",
+        "field": "",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用黑白习题",
+          "needs_color": false,
+          "monthly_pages_range": [
+            20,
+            40
+          ],
+          "device_deployment_region": "河南",
+          "budget_max_cny": 900
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [
+          "budget_scope",
+          "delivery_region",
+          "idle_weeks_pattern",
+          "requires_auto_duplex",
+          "requires_scan",
+          "wechat_required"
+        ],
+        "facts": 28,
+        "research": 2,
+        "eligible": false,
+        "version": 14
+      },
+      "turns": 6
+    },
+    {
+      "id": "P02",
+      "start": {
+        "phase": "ask",
+        "field": "needs_color",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用学习资料",
+          "monthly_pages_range": [
+            10,
+            40
+          ],
+          "device_deployment_region": "河南"
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [],
+        "facts": 0,
+        "research": 0,
+        "eligible": false,
+        "version": 6
+      },
+      "trace": [
+        {
+          "field": "needs_color",
+          "answer": "否",
+          "after": {
+            "phase": "ask",
+            "field": "budget_max_cny",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 7
+          }
+        },
+        {
+          "field": "budget_max_cny",
+          "answer": "800",
+          "after": {
+            "phase": "ask",
+            "field": "requires_scan",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 8
+          }
+        },
+        {
+          "field": "requires_scan",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "requires_auto_duplex",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 9
+          }
+        },
+        {
+          "field": "requires_auto_duplex",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "idle_weeks_pattern",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 10
+          }
+        },
+        {
+          "field": "idle_weeks_pattern",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "wechat_required",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 11
+          }
+        },
+        {
+          "field": "wechat_required",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "delivery_region",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 12
+          }
+        },
+        {
+          "field": "delivery_region",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "budget_scope",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "delivery_region",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 13
+          }
+        },
+        {
+          "field": "budget_scope",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "result",
+            "field": "",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用学习资料",
+              "monthly_pages_range": [
+                10,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "needs_color": false,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "budget_scope",
+              "delivery_region",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 28,
+            "research": 2,
+            "eligible": false,
+            "version": 14
+          }
+        }
+      ],
+      "stop": {
+        "phase": "result",
+        "field": "",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用学习资料",
+          "monthly_pages_range": [
+            10,
+            40
+          ],
+          "device_deployment_region": "河南",
+          "needs_color": false,
+          "budget_max_cny": 800
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [
+          "budget_scope",
+          "delivery_region",
+          "idle_weeks_pattern",
+          "requires_auto_duplex",
+          "requires_scan",
+          "wechat_required"
+        ],
+        "facts": 28,
+        "research": 2,
+        "eligible": false,
+        "version": 14
+      },
+      "turns": 8
+    },
+    {
+      "id": "P03",
+      "start": {
+        "phase": "ask",
+        "field": "budget_max_cny",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用黑白作业",
+          "needs_color": false,
+          "monthly_pages_range": [
+            15,
+            35
+          ],
+          "delivery_region": "上海"
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [],
+        "facts": 0,
+        "research": 0,
+        "eligible": false,
+        "version": 7
+      },
+      "trace": [
+        {
+          "field": "budget_max_cny",
+          "answer": "800",
+          "after": {
+            "phase": "ask",
+            "field": "device_deployment_region",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                15,
+                35
+              ],
+              "budget_max_cny": 800,
+              "delivery_region": "上海"
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 8
+          }
+        },
+        {
+          "field": "device_deployment_region",
+          "answer": "河南",
+          "after": {
+            "phase": "ask",
+            "field": "requires_scan",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                15,
+                35
+              ],
+              "budget_max_cny": 800,
+              "device_deployment_region": "河南",
+              "delivery_region": "上海"
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 9
+          }
+        },
+        {
+          "field": "requires_scan",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "requires_auto_duplex",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                15,
+                35
+              ],
+              "budget_max_cny": 800,
+              "device_deployment_region": "河南",
+              "delivery_region": "上海"
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 10
+          }
+        },
+        {
+          "field": "requires_auto_duplex",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "idle_weeks_pattern",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                15,
+                35
+              ],
+              "budget_max_cny": 800,
+              "device_deployment_region": "河南",
+              "delivery_region": "上海"
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 11
+          }
+        },
+        {
+          "field": "idle_weeks_pattern",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "wechat_required",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                15,
+                35
+              ],
+              "budget_max_cny": 800,
+              "device_deployment_region": "河南",
+              "delivery_region": "上海"
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 12
+          }
+        },
+        {
+          "field": "wechat_required",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "budget_scope",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                15,
+                35
+              ],
+              "budget_max_cny": 800,
+              "device_deployment_region": "河南",
+              "delivery_region": "上海"
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 13
+          }
+        },
+        {
+          "field": "budget_scope",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "result",
+            "field": "",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                15,
+                35
+              ],
+              "budget_max_cny": 800,
+              "device_deployment_region": "河南",
+              "delivery_region": "上海"
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "budget_scope",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_required"
+            ],
+            "facts": 28,
+            "research": 2,
+            "eligible": false,
+            "version": 14
+          }
+        }
+      ],
+      "stop": {
+        "phase": "result",
+        "field": "",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用黑白作业",
+          "needs_color": false,
+          "monthly_pages_range": [
+            15,
+            35
+          ],
+          "budget_max_cny": 800,
+          "device_deployment_region": "河南",
+          "delivery_region": "上海"
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [
+          "budget_scope",
+          "idle_weeks_pattern",
+          "requires_auto_duplex",
+          "requires_scan",
+          "wechat_required"
+        ],
+        "facts": 28,
+        "research": 2,
+        "eligible": false,
+        "version": 14
+      },
+      "turns": 7
+    },
+    {
+      "id": "P04",
+      "start": {
+        "phase": "ask",
+        "field": "budget_max_cny",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用黑白作业",
+          "needs_color": false,
+          "monthly_pages_range": [
+            20,
+            40
+          ],
+          "device_deployment_region": "河南"
+        },
+        "proposed": {},
+        "conflicts": [
+          "budget_max_cny"
+        ],
+        "unknown": [],
+        "facts": 0,
+        "research": 0,
+        "eligible": false,
+        "version": 7
+      },
+      "trace": [],
+      "stop": "conflict"
+    },
+    {
+      "id": "P05",
+      "start": {
+        "phase": "ask",
+        "field": "budget_max_cny",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用黑白作业",
+          "needs_color": false,
+          "monthly_pages_range": [
+            20,
+            40
+          ],
+          "device_deployment_region": "河南",
+          "wechat_required": true
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [],
+        "facts": 0,
+        "research": 0,
+        "eligible": false,
+        "version": 8
+      },
+      "trace": [
+        {
+          "field": "budget_max_cny",
+          "answer": "800",
+          "after": {
+            "phase": "ask",
+            "field": "requires_scan",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 9
+          }
+        },
+        {
+          "field": "requires_scan",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "requires_auto_duplex",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 10
+          }
+        },
+        {
+          "field": "requires_auto_duplex",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "idle_weeks_pattern",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 11
+          }
+        },
+        {
+          "field": "idle_weeks_pattern",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "wechat_workflow",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 12
+          }
+        },
+        {
+          "field": "wechat_workflow",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "accepts_initial_setup",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_workflow"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 13
+          }
+        },
+        {
+          "field": "accepts_initial_setup",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "delivery_region",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "accepts_initial_setup",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_workflow"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 14
+          }
+        },
+        {
+          "field": "delivery_region",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "ask",
+            "field": "budget_scope",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "accepts_initial_setup",
+              "delivery_region",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_workflow"
+            ],
+            "facts": 0,
+            "research": 0,
+            "eligible": false,
+            "version": 15
+          }
+        },
+        {
+          "field": "budget_scope",
+          "answer": "暂不确定",
+          "after": {
+            "phase": "result",
+            "field": "",
+            "confirmed": {
+              "category": "printer",
+              "usage": "家用黑白作业",
+              "needs_color": false,
+              "monthly_pages_range": [
+                20,
+                40
+              ],
+              "device_deployment_region": "河南",
+              "wechat_required": true,
+              "budget_max_cny": 800
+            },
+            "proposed": {},
+            "conflicts": [],
+            "unknown": [
+              "accepts_initial_setup",
+              "budget_scope",
+              "delivery_region",
+              "idle_weeks_pattern",
+              "requires_auto_duplex",
+              "requires_scan",
+              "wechat_workflow"
+            ],
+            "facts": 30,
+            "research": 2,
+            "eligible": false,
+            "version": 16
+          }
+        }
+      ],
+      "stop": {
+        "phase": "result",
+        "field": "",
+        "confirmed": {
+          "category": "printer",
+          "usage": "家用黑白作业",
+          "needs_color": false,
+          "monthly_pages_range": [
+            20,
+            40
+          ],
+          "device_deployment_region": "河南",
+          "wechat_required": true,
+          "budget_max_cny": 800
+        },
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [
+          "accepts_initial_setup",
+          "budget_scope",
+          "delivery_region",
+          "idle_weeks_pattern",
+          "requires_auto_duplex",
+          "requires_scan",
+          "wechat_workflow"
+        ],
+        "facts": 30,
+        "research": 2,
+        "eligible": false,
+        "version": 16
+      },
+      "turns": 8
+    },
+    {
+      "id": "P06",
+      "start": {
+        "phase": "ended",
+        "field": "",
+        "confirmed": {},
+        "proposed": {},
+        "conflicts": [],
+        "unknown": [],
+        "facts": 0,
+        "research": 0,
+        "eligible": false,
+        "version": 5
+      },
+      "trace": [],
+      "stop": "withdrawn"
+    }
+  ],
+  "natural": [
+    {
+      "id": "N01",
+      "turns": [
+        {
+          "phase": "clarify",
+          "field": "",
+          "confirmed": {},
+          "proposed": {},
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        },
+        {
+          "phase": "clarify",
+          "field": "",
+          "confirmed": {},
+          "proposed": {},
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        },
+        {
+          "phase": "confirm",
+          "field": "",
+          "confirmed": {},
+          "proposed": {
+            "category": {
+              "value": "printer",
+              "source": "打印机",
+              "kind": "明确条件"
+            },
+            "usage": {
+              "value": "我打算买家用打印机。",
+              "source": "我打算买家用打印机。",
+              "kind": "原始用途"
+            }
+          },
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 2
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "turns": [
+        {
+          "phase": "confirm",
+          "field": "",
+          "confirmed": {},
+          "proposed": {
+            "category": {
+              "value": "printer",
+              "source": "打印机",
+              "kind": "明确条件"
+            },
+            "usage": {
+              "value": "买打印机给家里用，寄到上海，到苏州实际使用。",
+              "source": "买打印机给家里用，寄到上海，到苏州实际使用。",
+              "kind": "原始用途"
+            }
+          },
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        },
+        {
+          "phase": "confirm",
+          "field": "",
+          "confirmed": {},
+          "proposed": {
+            "category": {
+              "value": "printer",
+              "source": "打印机",
+              "kind": "明确条件"
+            },
+            "usage": {
+              "value": "买打印机给家里用，寄到上海，到苏州实际使用。",
+              "source": "买打印机给家里用，寄到上海，到苏州实际使用。",
+              "kind": "原始用途"
+            }
+          },
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "turns": [
+        {
+          "phase": "clarify",
+          "field": "",
+          "confirmed": {},
+          "proposed": {},
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        },
+        {
+          "phase": "unsupported",
+          "field": "",
+          "confirmed": {},
+          "proposed": {},
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 2
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "turns": [
+        {
+          "phase": "confirm",
+          "field": "",
+          "confirmed": {},
+          "proposed": {
+            "category": {
+              "value": "printer",
+              "source": "打印机",
+              "kind": "明确条件"
+            },
+            "usage": {
+              "value": "预算1000元，想研究一台打印机用来打作业。",
+              "source": "预算1000元，想研究一台打印机用来打作业。",
+              "kind": "原始用途"
+            },
+            "budget_max_cny": {
+              "value": 1000,
+              "source": "预算1000元",
+              "kind": "明确条件"
+            }
+          },
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        },
+        {
+          "phase": "confirm",
+          "field": "",
+          "confirmed": {},
+          "proposed": {
+            "category": {
+              "value": "printer",
+              "source": "打印机",
+              "kind": "明确条件"
+            },
+            "usage": {
+              "value": "预算1000元，想研究一台打印机用来打作业。",
+              "source": "预算1000元，想研究一台打印机用来打作业。",
+              "kind": "原始用途"
+            },
+            "budget_max_cny": {
+              "value": 1000,
+              "source": "预算1000元",
+              "kind": "明确条件"
+            }
+          },
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        },
+        {
+          "phase": "confirm",
+          "field": "",
+          "confirmed": {},
+          "proposed": {
+            "category": {
+              "value": "printer",
+              "source": "打印机",
+              "kind": "明确条件"
+            },
+            "usage": {
+              "value": "预算1000元，想研究一台打印机用来打作业。",
+              "source": "预算1000元，想研究一台打印机用来打作业。",
+              "kind": "原始用途"
+            },
+            "budget_max_cny": {
+              "value": 1000,
+              "source": "预算1000元",
+              "kind": "明确条件"
+            }
+          },
+          "conflicts": [],
+          "unknown": [],
+          "facts": 0,
+          "research": 0,
+          "eligible": false,
+          "version": 1
+        }
+      ]
+    }
+  ]
+}

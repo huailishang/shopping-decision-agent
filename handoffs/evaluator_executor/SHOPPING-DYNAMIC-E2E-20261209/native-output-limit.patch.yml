@@ -1,0 +1,9 @@
+# DSH output override for the shopping experiment only.
+- id: llm-pi-ai
+  config:
+    providers:
+      modelscope:
+        timeoutMs: 90000
+        models:
+        - id: Qwen/Qwen3.8-Flash-Next
+          maxTokens: 4096

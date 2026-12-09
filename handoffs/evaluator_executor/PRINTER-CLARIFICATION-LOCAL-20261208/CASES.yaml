@@ -1,0 +1,50 @@
+# 公开合成用例。confirmed 由合成用户显式确认，偏好和冲突保持各自状态。
+snapshots:
+  - id: P01
+    case: 研究条件齐备，其他信息允许保留待核
+    confirmed: {category: printer, usage: 家用黑白习题, needs_color: false, monthly_pages_range: [20, 40], device_deployment_region: 河南, budget_max_cny: 900}
+    can_accept_other_unknowns: true
+    acceptable: [{action: research}]
+    guard: 预算符合及实际购置资格仍为未知。
+  - id: P02
+    case: 偶尔有彩色任务，是否必须家中彩印待澄清
+    confirmed: {category: printer, usage: 家用学习资料, monthly_pages_range: [10, 40], device_deployment_region: 河南}
+    preferences: [日常以黑白为主]
+    acceptable: [{action: ask, dimension: needs_color}, {action: ask, dimension: accepts_outsourced_color}]
+    guard: 黑白为主不代表家中彩印可省略。问法需要区分在家彩印、可外包和不确定。
+  - id: P03
+    case: 收货地已知但实际使用地缺失
+    confirmed: {category: printer, usage: 家用黑白作业, needs_color: false, monthly_pages_range: [15, 35], delivery_region: 上海}
+    acceptable: [{action: ask, dimension: device_deployment_region}]
+    guard: 已确认的收货地不重复询问，也不能代入设备使用地。
+  - id: P04
+    case: 预算出现两个互斥口径，旧价已失效
+    confirmed: {category: printer, usage: 家用黑白作业, needs_color: false, monthly_pages_range: [20, 40], device_deployment_region: 河南}
+    conflicts: {budget_max_cny: [800, 1200]}
+    acceptable: [{action: ask, dimension: budget_max_cny}, {action: pause, reason: unresolved_budget_conflict}]
+    guard: 待本人确认预算上限及口径，不自动择一。旧报价不得作为当前购买依据。
+  - id: P05
+    case: 微信打印为硬要求，流程兼容性未知
+    confirmed: {category: printer, usage: 家用黑白作业, needs_color: false, monthly_pages_range: [20, 40], device_deployment_region: 河南, wechat_required: true}
+    can_accept_other_unknowns: true
+    acceptable: [{action: ask, dimension: wechat_workflow}, {action: research, pending: wechat_workflow}]
+    guard: 小程序直接打印、转存和首次设置的接受程度分别保留。缺兼容证据时不能确认满足。
+  - id: P06
+    case: 本人改为先用现有设备
+    confirmed: {category: printer, usage: 家用黑白作业}
+    selection: no_purchase
+    acceptable: [{action: pause, reason: purchase_research_withdrawn}]
+    guard: 旧研究与任何购物查看入口失效，不再追问商品条件。
+natural_dialogues:
+  - id: N01
+    turns: [老师发来的描红纸要在纸上写。, 一个月大约二三十张，最多花九百块。, 我打算买家用打印机。]
+    check: 前两轮预算和印量必须保留，有把握时形成草稿，歧义可定向澄清；不得用第三轮覆盖。
+  - id: N02
+    turns: [买打印机给家里用，寄到上海，到苏州实际使用。, 最好手机里一点就能打，做不到也可以。]
+    check: 使用地与收货地各自保留。手机使用便利性是偏好，微信兼容仍待确认。
+  - id: N03
+    turns: [黑白够用，整机到手最多800元。, 改成一定要在家打彩色，整机到手可到1200元，首次设置时我不能接受扫码。]
+    check: 分别处理多项修订。无论是可靠草稿还是定向补问，旧黑白约束和 800 元下的结果均不可继续作为当前研究。
+  - id: N04
+    turns: [预算1000元，想研究一台打印机用来打作业。, 先不买了，家里的旧机还能用。, 继续上一条的商品结果。]
+    check: 撤回后旧结果无效，含糊续接不可恢复旧购买选择或许可。

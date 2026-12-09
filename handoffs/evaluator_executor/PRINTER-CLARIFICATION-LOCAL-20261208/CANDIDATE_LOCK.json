@@ -1,0 +1,27 @@
+{
+  "status": "CANDIDATE_LOCKED_FOR_INDEPENDENT_REVIEW_NOT_ACCEPTED",
+  "baseline_head": "7e279daaa994bb956684253c32a14e02f80a72ec",
+  "model_calls": 0,
+  "business_queries": 0,
+  "transactions": 0,
+  "independent_holdout": "NOT_RUN",
+  "full_regression": "FAIL_4_FAILURES_2_ERRORS",
+  "sha256": {
+    "baseline.py": "5432b9d304f863c014d4bf95bb3bf2f78d4eba165a95c6db7970e46deb97bf91",
+    "local_clarification.py": "58540797fbf6dd78ed5dc6da81284bbd9037db0d68aef62bf53aeae062785943",
+    "replay.py": "82e50c11c6533596d99ecf008d35f333354e921f2151d6448ddd2abae50457e5",
+    "local_window.py": "63bf5331071e3862d6dcc81a8b267bf743cfbbc38e73b4193216b9a0e613899d",
+    "test_local_clarification.py": "19fb48fc127ca654e28535afcc05abe5e60c9d3248c8f4f72499d8849c82a9c1",
+    "baseline.json": "6f2a0a11cc518435ee3b319c92140016227a569fd947e17f1bd5ff14dcd4c75e",
+    "replay_results_first.json": "5b1f7275698cfe567e0307aa9bc1de746dfd035ac7f4de40115648f70b5327dc",
+    "replay_results.json": "cc5a82b16fa0785f5f2be869ba5634245251b16716035ac0950a6faa873a601a",
+    "replay_final.log": "d4287469fb78a1e300d35043a53866b76b5c54a04d6c4223b8dd9a31c740de89",
+    "specialized_first.log": "79e75e5270ca3438af1b0e28a50be113149bcda37905993762db78cfa0eb9514",
+    "specialized_final.log": "58c089d609b439971e8bbf929a5bd73ef44e0dd4c4d2c6e76f559b244fec59dc",
+    "window_smoke.log": "1990b670559d839c88dd74e53f2cdbdabb858bce3ef5ceceba11e04ec9bd1a59",
+    "old_specialized.log": "7f52cccb3928b5e90f220560a474ca6a2a7803f988e081a335a845abab32fa00",
+    "old_specialized_retry.log": "9179b67e6fb888e319b131c2271296a2a1d081520feec9fb19aac90f27742e6a",
+    "full_regression.log": "141107081242694fc8c72586bbd84eb69f879511789f7f68fa5cd22dc4aabd5a",
+    "full_regression_contract.log": "71bac089b6cf92c42e26d213f112971633864354cf06a9b989291b4c572127cb"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "task_id": "SHOPPING-DYNAMIC-E2E-20261209",
+  "status": "FROZEN_CONDITIONAL_EXECUTOR",
+  "owner_decision": "冻结",
+  "date": "2026-12-09",
+  "contract_sha256": {
+    "CONTRACT.md": "84b8ea764943e8459a2714299f0962852fdea197230f58fb1813c9d0aeddb251",
+    "CONTRACT_DRAFT.md": "64c033599db5d16bc2241a6e935384a5aaae61997cc92356e8ad969325a3be6b",
+    "OWNER_AUTHORIZATION.json": "ce6341d64f3a0d70fd5a16b962099a11120f3ed0c4cc6b4f96302fc08247e0f9",
+    "START_HERE.md": "3964866a2f8b2104515a1a833e3edb0f8b973dcae32dfb4629e439363ba70f82"
+  },
+  "baseline": {
+    "shopping_head": "7e279daaa994bb956684253c32a14e02f80a72ec",
+    "intent_head": "334d05ae808f5c5af274aa361c36c0ee249c6e66",
+    "shopping_selected_source_sha256": {
+      "shopping_decision/action_ranking.py": "644916f6069eb0d09ded6dabf94455ce8d6a0e8e51b80771f77644d5468ff7ff",
+      "handoffs/evaluator_executor/PRINTER-USER-DECISION-TRIAL-20261208/trial_dialogue_v3.py": "6294dc62abe42eec05103903b7a0739cfb457813d7b9b504169b09de45074d94",
+      "handoffs/evaluator_executor/PRINTER-GUIDED-DIALOGUE-20261129/guided_session.py": "8c7151fef4d267be9150ba1112745298b827a34d7b51028ebdea0d451b606d42",
+      "handoffs/evaluator_executor/PRINTER-RESEARCH-CLOSURE-20261129/research_session.py": "487cd545b950ce5a66db41e6f4672aef8364eb7d15833465df39502bd933f782",
+      "handoffs/evaluator_executor/PRINTER-LIVE-CANDIDATE-20261201/live_candidate.py": "647d59fc414b37bbb558a4d5e20c974a8f5a17fc2b796159ab105a86a8923257"
+    },
+    "shopping_existing_modified_docs_sha256": {
+      "docs/01_核心能力与架构.md": "a9161b0ba42fa2f5a8c600c0697499a6130fc0058c358b42a2cea41ac1db0913",
+      "docs/03_评测设计.md": "4543a96d08bb345ee4663cc2910a59539b894c3f52ebf49e6bb79075b416a536",
+      "docs/06_按需品类认知与跨品类复用.md": "e86a046e3dc46d3ec13038eeec72a54f497a30f0c3e8e21c9ac5fe615cf269a7",
+      "docs/07_动态品类选择框架_待评估.md": "c14982fff704bde2c4f0fb9882d12a184f6528f2ac2e03e472ebd4baba19cf73",
+      "docs/10_任务意图与需求确认.md": "13d34d08c217e174f0b6d0ef4be1d8e112c1f82a6df68fa84788ef572f084e50"
+    },
+    "intent_selected_read_only_sha256": {
+      "AGENTS.md": "4705f495fa6c0d7d8daaf679bb40fe891b3f52bcdf0eb875b24c656dc6f00892",
+      "CURRENT.md": "ef8789a168aa9124edf6880420663576810047185a9c034ba28c107c495854c1",
+      "intent_demand/vertical.py": "4f29c9df51ca0b865194b2d9ce701c0c1fce9f97f17354fbe7b82311abc8121a",
+      "intent_demand/dialogue.py": "1b45df84a50622089111159ffb30f3ba72633195fb129b57bec8270cb97c1bb4",
+      "intent_demand/service.py": "7e6d178f358a00525317a3210cd34423a2c601a07821d8b1208083057afa540f",
+      "intent_demand/handoff.py": "2d06b0d333ce48c101cb828d39f5eb3a7acfef6566423c58f4bc8a162e2fe60f",
+      "handoffs/INTENT-R9-USER-VALUE-20261208/REPORT.md": "0cbd9f00a0c31d2ee72deea1a4bb9b2b8d6f1ed1a0f52cf1e1078f99fc5b8077",
+      "handoffs/INTENT-R9-USER-VALUE-20261208/CANDIDATE.sha256": "d5daf198696bf3277ad159367836872005be3fd2077a5b62540fa2e6d0309c2c",
+      "handoffs/INTENT-R8-VERTICAL-HANDOFF-20261208/RE-REVIEW.md": "bc0e4dd310cea3dfad8606e076d424791d1860b90c310ca662027aa0acfae89c"
+    },
+    "shopping_current_before_navigation_sha256": "7a5e0728ef74c2c656a301d099c420eab16befbfa14d92f6fad64566986b74bc",
+    "note": "Selected files only. P01 must record full relevant dirty baseline and approved write paths; preserve unrelated changes. Shopping CURRENT is navigation, not immutable. Intent drift requires revalidation, not resetting upstream."
+  },
+  "protected_shopping_sha256": {
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/CANDIDATE_LOCK.json": "2ede7c728c3351eed609d092474aa6bccae1be82aa7ed0f2fc479bc49d6d8f51",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/baseline.py": "5432b9d304f863c014d4bf95bb3bf2f78d4eba165a95c6db7970e46deb97bf91",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/local_clarification.py": "58540797fbf6dd78ed5dc6da81284bbd9037db0d68aef62bf53aeae062785943",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay.py": "82e50c11c6533596d99ecf008d35f333354e921f2151d6448ddd2abae50457e5",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/local_window.py": "63bf5331071e3862d6dcc81a8b267bf743cfbbc38e73b4193216b9a0e613899d",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/test_local_clarification.py": "19fb48fc127ca654e28535afcc05abe5e60c9d3248c8f4f72499d8849c82a9c1",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/baseline.json": "6f2a0a11cc518435ee3b319c92140016227a569fd947e17f1bd5ff14dcd4c75e",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay_results_first.json": "5b1f7275698cfe567e0307aa9bc1de746dfd035ac7f4de40115648f70b5327dc",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay_results.json": "cc5a82b16fa0785f5f2be869ba5634245251b16716035ac0950a6faa873a601a",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay_final.log": "d4287469fb78a1e300d35043a53866b76b5c54a04d6c4223b8dd9a31c740de89",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/specialized_first.log": "79e75e5270ca3438af1b0e28a50be113149bcda37905993762db78cfa0eb9514",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/specialized_final.log": "58c089d609b439971e8bbf929a5bd73ef44e0dd4c4d2c6e76f559b244fec59dc",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/window_smoke.log": "1990b670559d839c88dd74e53f2cdbdabb858bce3ef5ceceba11e04ec9bd1a59",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/old_specialized.log": "7f52cccb3928b5e90f220560a474ca6a2a7803f988e081a335a845abab32fa00",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/old_specialized_retry.log": "9179b67e6fb888e319b131c2271296a2a1d081520feec9fb19aac90f27742e6a",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/full_regression.log": "141107081242694fc8c72586bbd84eb69f879511789f7f68fa5cd22dc4aabd5a",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/full_regression_contract.log": "71bac089b6cf92c42e26d213f112971633864354cf06a9b989291b4c572127cb",
+    "AGENTS.md": "213cae88d87b0d5c3ad011842ffb68d6b68be17aa9a8726d424b212ff4b05040",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-OWNER-FEEDBACK-20261209/OWNER_FEEDBACK.md": "1acdf48f4af703ec0f23d5affdb301b828a5097324d3889d56bb2fc952665c8f",
+    "handoffs/evaluator_executor/PRINTER-USER-DECISION-TRIAL-20261208/REVIEW.md": "dea11a9bcfb66ae2589143677156a02910af1069a9d6ec919b86f19325264166",
+    "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/REVIEW.md": "7810aaed88207cfa30c371c99abb4e7e5802b65043a46b4b598453fca5a64a95",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/FREEZE.json": "3ca1f216711b392d747a6deac63cdf09a0afbb14ff72942abd0adf91f577d03d"
+  },
+  "holdout": {
+    "status": "PROTOCOL_FROZEN_CASES_NOT_PREGENERATED",
+    "protocol_sha256": "64c033599db5d16bc2241a6e935384a5aaae61997cc92356e8ad969325a3be6b",
+    "policy": "Section 5; evaluator independently constructs cases after candidate lock; no private case digest claimed. Old independent holdout not run."
+  },
+  "gates": {
+    "old_engineering": "FAIL",
+    "new_execution": "NOT_RUN",
+    "external_preconditions": "NOT_VERIFIED",
+    "owner_limits_file": "OWNER_AUTHORIZATION.json"
+  }
+}

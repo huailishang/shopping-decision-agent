@@ -1,0 +1,33 @@
+task_id: PRINTER-CLARIFICATION-LOCAL-20261208
+mode: offline_capability_experiment
+working_directory: repository_root
+python: D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe
+acceptance:
+  - id: AC01
+    pass: 六条公开需求有旧流程、轻量规则和合成建议回放的逐例同快照对照，指标分母与可接受动作清楚。
+  - id: AC02
+    pass: 新入口走原 Session 和研究，窗口能在满足条件后给出待核研究，正确显示回答后的变化和失效；合法合成建议可消费，异常回落轻量规则。
+  - id: AC03
+    pass: 四段公开陌生多轮均有对照，明确提供的关键条件进入草稿或可核对的待确认状态。模型式回包的提取能力不计分。误写已确认硬条件、把偏好升格、继续使用已撤销结果均为 0。
+  - id: AC04
+    pass: P04 各负例无误写、误推和外部动作，冻结完整，新增代码全量以及相关专项通过。留存可复查的命令和逐例证据。
+  - id: AC05
+    pass: 独立留出至少 5/6 的下一问、研究或暂停合乎依据，关键硬条件漏失和偏好升格均为 0。相对旧流程至少减少一项无效提问或更早给出等质有依据研究。合成动态建议的通过只计合同和接线可行性。
+checks:
+  - id: V00
+    ac: [AC04]
+    method: START_HERE.md 原 PowerShell 命令，开工和交付各一次。
+  - id: V01
+    ac: [AC01, AC02, AC03]
+    method: 执行者交本包 replay.py 及运行命令，公开需求三路对照和原话分项回放。提供普通窗口离线检查入口。
+  - id: V02
+    ac: [AC04]
+    method: P04 专项逐例验证。复用 test_action_ranking.py、test_cognition_comparison.py、test_chat_requirement_authority.py、test_chat_context_admission.py 可覆盖的负例。新增接线的拒绝、失效和回退由包内专项补齐。
+  - id: V03
+    ac: [AC04]
+    argv: ["D:/SoftWare/Anaconda/install/python.exe", "-m", "unittest", "discover", "-s", "tests", "-q"]
+    expected_exit: 0
+    note: 新增可执行代码后运行。上一轮 692 项有 4 个失败和 2 个错误，保留结果及差异。相关文件单跑通过不能替代全量。
+  - id: V04
+    ac: [AC05]
+    method: 执行者锁定候选后，评估者独立构造六条陌生用例，在运行前冻结正确性判据，复查已知齐备、低频用途、冲突、缺证、明确不买、多项修订及陌生表达。记录规则是否已满足目标及需真实模型才能回答的剩余问题。评估时继续使用离线合成输入。
