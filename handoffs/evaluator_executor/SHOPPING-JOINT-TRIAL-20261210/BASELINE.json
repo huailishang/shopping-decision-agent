@@ -1,0 +1,79 @@
+{
+  "shopping_head": "21fe9d6bf2a3971d78bc474082e0844fdd0b890b",
+  "intent_head": "334d05ae808f5c5af274aa361c36c0ee249c6e66",
+  "head_7e279da_ancestor": true,
+  "freeze_sha": "129ccb90e85eef350189b1525ab62dc3647be89609e321062435eda99edc53a2",
+  "contract": {
+    "matches": 4,
+    "total": 4,
+    "changed": []
+  },
+  "protected": {
+    "matches": 22,
+    "total": 22,
+    "changed": []
+  },
+  "lock": {
+    "matches": 16,
+    "total": 16,
+    "changed": []
+  },
+  "intent": {
+    "matches": 8,
+    "total": 9,
+    "changed": [
+      "CURRENT.md"
+    ]
+  },
+  "source": {
+    "matches": 5,
+    "total": 5,
+    "changed": []
+  },
+  "docs": {
+    "matches": 5,
+    "total": 5,
+    "changed": []
+  },
+  "file_sha256": {
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/dsh_route.py": "dc56325ab00cd820e342760dbccac2f85718cebbbf9c115724a9b6658881a64d",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/dynamic_discovery.py": "7502b393d89347a37a0a3b0a23e3d4ea5a52715739a2173887f35137d24dee6a",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/live_search.py": "e61cbcc32a0fec36ef2d81e0e7e11b42fd0d9df0308081a9e02ef69a69e2f422",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/model_live.py": "b94550272021e549eea3d9acd095ecf5e0f84cc26dec1927d2a8ad58282f5c6a",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/model_proposal.py": "4029b7d247f37ad4cbb475018f3275a13cd92da2021e21547e9e77e8ad4a4fcd",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/model_session.py": "e3cabfb55a46b17c750392980b4f4287a96aefd3405bc81d3f8531026691062b",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_auto_window_smoke.py": "dcd47381dd211d19ace22504475da5416a5dae9bc2698268d269852d4f5cd6eb",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_business_provider.py": "1ed978f9e7450d13e6d7b0b06d5f8fadd6ef9bbbc25a8c803f40a5fb23c022e0",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_repair.py": "36ac20bdf6230cc7ac17c9db376f05abfdf91766cbc5e3f0be6f5cd2804f84d2",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_repair02.py": "ceaf24c3cbd2efde2b86af853990a1901edeedf9d6eaf31d929f9a05076f9d70",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_reply_replay.py": "3406fee4759a10ada9d35fb9df523786ff8c90a2c22bbf2b27bf0aa085e5d384",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_route_prepare.py": "405f2cd9242a95d145c34011773da251ea66e7dfe9d50b0e97667f46d3020379",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_transport_probe.py": "58f2d501ef276fd0a0f3bd842cf1a6b633460f542f45fbca7f13816e6137e4cc",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/owner_functional_pilot.py": "1c5f6de5c193ef3a0d40f168f2ded367e970099f4b8abc588bc6fcd3946372a0",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/owner_native_functional_pilot.py": "33dfb88d8b6e32ee3008fdcd85a54c0ee394eea2ff0550f93d65cb03e97ac616",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/owner_native_functional_pilot_final.py": "936fa2476c00219711702ea3a80b9d2aa5e23b462c19bfdb0d6408aa34a0a8fa",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/quota_probe.py": "10b1f94e9e817c4051e36a649bfa07e71654223951ab9ab7e6ec17f047e90eab",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/research_dynamic.py": "44a707f9620f9aa0d522c11bbdab8e737e2d2f50d9ccb54a2029a696f25dbaa3",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/search_binding.py": "f0a8e63075ff48c12f510ead18f876cad3b01a0d94c1c3be9e2c02dee602d8dc",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/test_business_chain.py": "ad45236c2abc3d9569994c2623893f7160a955dbad25ddc708196c18760041c7",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/test_business_semantic.py": "a417e47f7c401ff4a0fb13b13b070fc0e423bbb1b307a0f2cacf28f0b8d4e787",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/test_dynamic_discovery.py": "f1c6378c89d96808ca0cdf3d45de3eeb462c96ed0b1711eb04ab1c069e7004d8",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/test_model_session.py": "2fd9580d5b71498dc5689b02c5f5a98eebc5ac0b000aa1c1b5bebc5dce4d46e2",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/test_search_binding.py": "88dbe28f8e6d0a67b370a553a5802c8e8cbf44cecb8e87ef3da3999a0afb48d2",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/test_turn_dispatch.py": "1ea883cd116113215fafb292bcf4c93bd4e1a0c9d1da0e9f1bddf62c4757cf17",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/turn_dispatch.py": "c7b8be7506a04e00f1ed861da188f22e3a13a54aaf50fb7e08179b34aed55403",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/unified.py": "c51a3aa63ad7526a5cf6e8944febb7a2a7c522637219316b29f2f0dba383aeff",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/window.py": "cf25df4ba078bd4101d77c4f3d027583c426deed701d793461737a8ea0925f75",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/REPORT.md": "bbfb738472db7f379a38c3dd1bd3be57f66473900334c5e4b27e04d924875265",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/EVALUATOR_HANDOFF_20261210.md": "ba83afc2238a88aea8841a8a68db7ce59e19485556ae5539846853dec8fda987",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/REMAINING_WORK.md": "0a211e82cba0e278d22bc3465721fac48ce5d0b0ad2e717dff5dbb7d34b63e8a",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native-business-results.jsonl": "9e312200f50e454dae08e6ac09cee268fbe34375f3113ab7f49f4855fb317e6c",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/owner-native-functional-result.jsonl": "fb37696749d5e47d6d7bae3d6ce08814f142f83c09cf63e6d4dcdd320d8c7af5",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/owner-functional-query-results.jsonl": "5e24de78468ba4423cf27e7c721f1bb2ebc7c3ae519f94ce3481cafe07ebfb43",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/live-query-reservation-1.json": "1d08ab9bf9d51817bdab3e63a059d2fc228a19e5091f37dfc2a76564c9591c4a",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/live-query-reservation-2.json": "3086112ee8c7629da119f717da4f8469a3e3474a4a304a4e7e2977e08322318d",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native-request-gate.mjs": "e6bd26b4faaeaf0414a32fe0f3a738e7eaab13505d7797ea469c62451bca124b",
+    "docs/PROJECT_BOTTLENECK_MAP_CURRENT.md": "007902e42c838b62b90ff2f4e5f7955084a2b73c3f5c6547e324fc3d970ebf5c",
+    "knowledge/printer_selection_criteria.json": "9f41523c6b24285111750e239728a6b41ae4248c2ce394fadb1022f23a8ac52c"
+  }
+}

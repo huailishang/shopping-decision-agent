@@ -1,0 +1,29 @@
+schema: evaluator-executor-validation-plan/v1
+task_id: SHOPPING-JOINT-TRIAL-20261210
+# Frozen; local-only authorization. No command may trigger live calls or replay consumed reservations.
+checks:
+  - id: VP-01
+    ac: [AC-01]
+    cwd: .
+    command: ["D:/SoftWare/Anaconda/install/python.exe", "-m", "unittest", "discover", "-s", "tests", "-q"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-02
+    ac: [AC-02, AC-03, AC-04]
+    cwd: handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209
+    command: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "-B", "-m", "unittest", "-v", "test_business_chain", "test_business_semantic", "test_dynamic_discovery", "test_model_session", "test_search_binding", "test_turn_dispatch"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-03
+    ac: [AC-02, AC-03, AC-04, AC-05, AC-06]
+    cwd: handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210
+    command: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "-B", "-m", "unittest", "-v", "test_joint_trial"]
+    expected_exit_code: 0
+    mandatory: true
+  - id: VP-04
+    ac: [AC-01, AC-02, AC-03, AC-04, AC-05, AC-06, AC-07, AC-08]
+    cwd: handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210
+    command: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "-B", "verify_trial.py", "--offline", "--mode", "executor"]
+    evaluator_command: ["D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe", "-B", "verify_trial.py", "--offline", "--mode", "evaluator"]
+    expected_exit_code: 0
+    mandatory: true

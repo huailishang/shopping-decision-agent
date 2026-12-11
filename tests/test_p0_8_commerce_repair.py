@@ -6,6 +6,8 @@ import json
 import subprocess
 import sys
 import unittest
+from functools import partial
+from unittest.mock import patch
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import hashlib
@@ -103,6 +105,7 @@ class P08RepairTests(unittest.TestCase):
         self.assertEqual(a["budget_status"], "unverified_no_authorized_live_quote")
         self.assertIsNone(a["live_price_cny"])
 
+    @patch('shopping_decision.dialogue_flow.compare_products', new=partial(compare_products, today=datetime(2026, 12, 9, tzinfo=timezone.utc).date()))
     def test_normal_dialogue_replays_local_evidence_and_retracts(self):
         state = scenario()
         x = compare_dialogue(state)

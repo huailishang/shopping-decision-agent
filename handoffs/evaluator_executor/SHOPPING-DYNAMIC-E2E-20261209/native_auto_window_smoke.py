@@ -5,6 +5,7 @@ import json
 from native_transport_probe import probe
 from model_proposal import prompt
 from window import gui
+from turn_dispatch import LocalModelReply
 
 CASE='想买打印机，预算一千块以内。'
 ANSWER='黑白即可，彩色可外包'
@@ -28,11 +29,11 @@ def provider(req):
     response=r.pop('fixture_reply',None)
     receipts.append(r)
     if not r.get('passed') or response is None:raise RuntimeError('native_loopback_failed')
-    return response
+    return LocalModelReply(response,'native_dsh_loopback')
 
 if __name__=='__main__':
     try:
-        gui(smoke=True,provider=provider,dispatch_smoke=True)
+        gui(smoke=True,provider=provider,dispatch_smoke=True,expected_source='native_dsh_loopback')
         assert len(receipts)==2 and all(r['passed'] for r in receipts)
     finally:
         print(json.dumps({'native_runtime_receipts':receipts,'external_inferences':0,'real_user':False},ensure_ascii=True))

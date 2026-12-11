@@ -1,17 +1,25 @@
 """Blank interactive integration candidate; offline only, no network or user logs."""
 import argparse, tkinter as tk, json, sys, time
 from tkinter import ttk
+from copy import deepcopy
+from threading import Thread,Event
+from queue import SimpleQueue,Empty
 from model_session import ModelUnified
 from turn_dispatch import TurnDispatch
-from search_binding import prepare, is_current
+from search_binding import prepare, is_current, retire
 from guided_session import NAMES, display
 LABEL={**NAMES,'delivery_region':'收货地','budget_scope':'预算口径','wechat_workflow':'微信方式','accepts_initial_setup':'首次设置'}
 def name(k):return LABEL.get(k,k)
-def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False):
-    u=ModelUnified();
+def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_source='synthetic_fixture',search_permissions=None,session_task=None,offline_scan=None):
+    u=ModelUnified();u.query_mode='category_discovery'
     if replay is not None:u.task=replay["request"]["task_id"]
+    if session_task is not None:u.task=session_task
     replay_used=False
     search_envelope=None
+    search_result=None
+    search_inflight=None
+    search_cancel=None
+    search_results=SimpleQueue()
     dispatch=TurnDispatch(u,provider)
     root=tk.Tk();root.title('购物决策助手｜统一入口候选（离线）');root.geometry('960x720')
     frame=ttk.Frame(root,padding=12);frame.pack(fill='both',expand=True)
@@ -41,14 +49,18 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False):
         send.configure(state='normal');entry.configure(state='normal')
         render();entry.focus_set()
     def act(raw):
-        nonlocal replay_used
+        nonlocal replay_used,search_envelope,search_result
         if dispatch.pending is not None:
             if raw not in ('结束','撤回'):return
             dispatch.cancel();send.configure(state='normal');entry.configure(state='normal')
         elif dispatch.start(raw):
+            if search_cancel is not None:search_cancel.set()
+            retire(u);search_envelope=None;search_result=None
+            # Suspend all visible previous research/results during interpretation.
+            put(out,'需求正在重新理解；旧搜索与建议暂停。')
             val.set('');send.configure(state='disabled');entry.configure(state='disabled')
             for w in choices.winfo_children():w.configure(state='disabled')
-            stage.configure(text='正在获取模型建议（本地验证通道）；可撤回，本轮不查商品。')
+            stage.configure(text='正在获取模型建议；实际来源以调用回执为准。可撤回，本轮不查商品。')
             root.after(50,poll_model);return
         if replay is not None and not replay_used and not u.raw and not u.s.active and raw==replay['request']['text']:
             replay_used=True
@@ -68,14 +80,68 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False):
     def research(q):
         if dispatch.pending is not None:return
         u.notice=u.research(q);render()
+    def begin_search():
+        nonlocal search_inflight,search_result,search_cancel
+        if (search_permissions is None and offline_scan is None) or search_inflight is not None or dispatch.pending is not None or not is_current(u,search_envelope):
+            return
+        from live_search import execute
+        snapshot=deepcopy(u);envelope=deepcopy(search_envelope)
+        search_inflight=envelope['query_id'];search_result=None
+        search_cancel=Event();cancel=search_cancel
+        def work():
+            try:
+                if offline_scan is not None:
+                    result=offline_scan(snapshot,envelope)
+                    if (result.get('actual_queries')!=0 or result.get('source_attested') is not False
+                            or result.get('recommendation_allowed') is not False):
+                        raise ValueError('offline_scan_must_not_promote')
+                    result['status']='OFFLINE_FIXTURE_ONLY'
+                else:
+                    result=execute(snapshot,envelope,cancelled=cancel.is_set,**search_permissions)
+            except Exception as exc:
+                result={'status':'LIVE_OUTCOME_UNKNOWN','error_type':type(exc).__name__}
+            search_results.put((envelope,result))
+        Thread(target=work,daemon=True).start()
+        render();root.after(50,poll_search)
+    def poll_search():
+        nonlocal search_inflight,search_result,search_cancel
+        try:envelope,result=search_results.get_nowait()
+        except Empty:
+            root.after(50,poll_search);return
+        search_inflight=None;search_cancel=None
+        if is_current(u,envelope) and search_envelope and envelope['query_id']==search_envelope['query_id']:
+            search_result=result
+        if dispatch.pending is None:render()
+    def preview(lead):
+        if not is_current(u,search_envelope) or lead.get('query_id')!=search_envelope['query_id'] or lead.get('revision')!=u.s.version:
+            return
+        review=lead.get('constraint_review',{})
+        hard=review.get('hard_conditions',{})
+        lines='\n'.join(name(k)+'：待核' for k in hard)
+        hint=review.get('model_comparison_hint')
+        if hint:
+            lines+='\n厂商资料型号线索（不证明同一商品）：'+hint['model_id']
+            for k,label in (('required_met','历史资料符合'),('required_failed','资料冲突待核'),('required_unknown','资料未知')):
+                lines+='\n'+label+'：'+('、'.join(hint[k]) or '无')
+            if hint.get('detail_stale'):lines+='\n型号详情已过期，不能据此判断当前商品。'
+        quote=review.get('quote_assessment',{})
+        if quote.get('within_budget') is None:lines+='\n真实到手价及预算匹配未核实。'
+        put(out,'待核项目（未访问、非推荐）\n'+str(lead.get('title'))+'\n'+lines+'\n需另核原生SKU、配置、硬条件、地区总价及库存；当前无详情访问授权。')
     def render():
-        nonlocal search_envelope
+        nonlocal search_envelope,search_result
         v=u.s.view();q=u.suggestion()
         if not is_current(u,search_envelope):
+            if search_cancel is not None:search_cancel.set()
             search_envelope=prepare(u)
+            search_result=None
         label='已验证历史真实模型回复回放（本轮不发模型请求）' if u.route_status=='native_dsh_replay' else '离线规则模式（当前未开启真人模型请求）'
         if u.route_status=='synthetic_fixture':label='本地模型接缝试验（非真实推理）'
-        stage.configure(text=label+'｜商品搜索未执行\n'+u.notice)
+        if u.route_status=='native_dsh_loopback':label='DSH 原生回环接线试验（固定模拟回复，非真实推理）'
+        if u.route_status=='native_dsh_live':label='本次 DSH 真实推理（已核本地调用回执，仅获准合成测试）'
+        search_status='商品搜索未执行'
+        if search_inflight is not None:search_status='商品搜索处理中；改需求将使结果失效'
+        elif search_result is not None:search_status='商品搜索：'+str(search_result.get('status'))
+        stage.configure(text=label+'｜'+search_status+'\n'+u.notice)
         lines=['已确认']+[name(k)+'：'+display(x) for k,x in v['confirmed'].items()]
         lines+=['','待确认']+[name(k)+'：'+display(x['value']) for k,x in v['proposed'].items()]
         lines += ['待核：'+name(k) for k in v['unknown_fields']]+['冲突：'+name(k) for k in v['conflict_fields']]
@@ -87,6 +153,24 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False):
             question.configure(text='请描述你的购物需求（从空白开始）。' if not u.withdrawn else '研究已撤回；明确重新选择才可开始。')
         elif v['phase']=='result':
             question.configure(text='可补充或修改需求；旧研究结果会失效。')
+            if search_envelope and search_inflight is None and search_result is None:
+                if offline_scan is not None or search_permissions is not None:
+                    ttk.Button(choices,text='离线模拟搜索' if offline_scan is not None else '搜索本次需求的商品',command=begin_search).pack(side='left')
+                else:
+                    ttk.Label(choices,text='真实商品搜索未授权；当前只能研究。').pack(side='left')
+            if search_result and search_result.get('status') in ('OFFLINE_FIXTURE_ONLY','LIVE_SCAN_WITNESSED'):
+                for lead in search_result.get('transient_leads',[])[:5]:
+                    if lead.get('native_detail_route'):
+                        ttk.Button(choices,text='查看待核项目（不访问）',command=lambda x=deepcopy(lead):preview(x)).pack(side='left')
+        elif q['action']=='confirm_batch':
+            question.configure(text='请一次确认：'+'；'.join(name(k)+'：'+display(r['value']) for k,r in q['candidates'].items()))
+            ttk.Button(choices,text='确认多项需求',command=lambda:act('确认多项需求')).pack(side='left')
+            ttk.Button(choices,text='重新回答',command=lambda:act('重新回答')).pack(side='left')
+        elif q['action']=='confirm_semantic':
+            candidate=q['candidate']
+            question.configure(text='模型理解为：'+name(candidate['field'])+'：'+display(candidate['value'])+'。是否正确？')
+            ttk.Button(choices,text='确认模型理解',command=lambda:act('确认模型理解')).pack(side='left')
+            ttk.Button(choices,text='重新回答',command=lambda:act('重新回答')).pack(side='left')
         elif q['action']=='ask':
             question.configure(text=q['question']+('（请明确是否必须在家彩印）' if q.get('source')=='model_replay_validated' and q.get('dimension')=='needs_color' else ''))
             for o in q['options']:ttk.Button(choices,text=o['label'],command=lambda o=o,q=q:choose(q,o['id'])).pack(side='left')
@@ -101,10 +185,22 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False):
         p=u.plan()
         if p:
             rows=v['decision']['research']
+            research_lines='\n'.join(r['id']+' '+r['status']+'：'+r['why'] for r in p.get('research_dimensions',[]) if r['status'] in ('active','clarify_workflow','unknown'))
             binding_label='当次查询已生成，等待来源许可及免费额度核验' if search_envelope else '查询计划暂未满足交接条件'
-            put(out,'已有专业资料支持的型号（非在售商品）\n'+'\n'.join(r['model_id']+'：'+r['status'] for r in rows)+'\n\n本次搜索计划（未执行）\n'+p['query']+'\n预算/收货条件待核：'+('、'.join(name(k) for k in p['missing_sale_fields']) or '无显式缺项')+'\n\n'+binding_label+'。实时商品：未检索。不推荐、不下单。')
+            if search_result is not None:
+                binding_label='本次来源状态：'+str(search_result.get('status'))+'；调用次数：'+str(search_result.get('actual_queries','未知'))+'；审查条数：'+str(search_result.get('inspected_count',0))+'；待核线索：'+str(search_result.get('unverified_lead_count',0))
+            elif search_inflight is not None:binding_label='本次查询处理中，尚无可核结果'
+            if search_result and search_result.get('status') in ('LIVE_SCAN_WITNESSED','OFFLINE_FIXTURE_ONLY'):
+                leads=search_result.get('transient_leads',[])
+                if leads:
+                    binding_label+=('\n合成测试线索（非真实商品）：\n' if search_result.get('status')=='OFFLINE_FIXTURE_ONLY' else '\n本次实际检索待核线索（不是推荐）：\n')+'\n'.join(str(x['title'])+'｜'+('原生详情路径待核' if x['native_detail_route'] else '跳转路径待核') for x in leads[:5])
+                    if len(leads)>5:binding_label+='\n其余 '+str(len(leads)-5)+' 条亦已审查；待核。'
+                else:binding_label+='\n本次无合格检索线索；不使用旧商品填充。'
+
+            put(out,'已有专业资料支持的型号（非在售商品）\n'+'\n'.join(r['model_id']+'：'+r['status'] for r in rows)+'\n\n本次需求驱动的专业判断\n'+research_lines+'\n\n本次搜索计划\n'+p['query']+'\n预算/收货条件待核：'+('、'.join(name(k) for k in p['missing_sale_fields']) or '无显式缺项')+'\n\n'+binding_label+'。仅报告搜索状态和线索；未核验商品不推荐、不下单。')
         else:put(out,'暂无有效搜索计划或购买推荐。')
     def close():
+        if search_cancel is not None:search_cancel.set()
         dispatch.close();root.destroy()
     root.protocol('WM_DELETE_WINDOW',close)
     entry.bind('<Return>',lambda _:submit())
@@ -121,13 +217,33 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False):
                 act('想买打印机，预算一千块以内。')
                 assert dispatch.pending is not None
                 drain()
-                assert u.route_status=='synthetic_fixture' and u.s.view()['proposed']['budget_max_cny']['value']==1000
+                assert u.route_status==expected_source and u.s.view()['proposed']['budget_max_cny']['value']==1000
                 act('确认这些需求');q=u.question
                 option=next(o for o in q['options'] if o.get('value') is False)
                 choose(q,option['id']);assert dispatch.pending is not None
                 drain()
                 assert u.s.view()['confirmed']['needs_color'] is False
                 assert u.question['dimension']=='device_deployment_region' and u.question['source']=='model_replay_validated'
+                assert u.route_status==expected_source
+                if offline_scan is not None:
+                    act('河南');drain()
+                    assert u.s.view()['confirmed']['device_deployment_region']=='河南'
+                    act('每月20页');drain()
+                    assert u.s.view()['confirmed']['monthly_pages_range']==[20,20]
+                    q=u.question
+                    assert q and q['action']=='research',q
+                    research(q)
+                    assert is_current(u,search_envelope)
+                    search_button=next(w for w in choices.winfo_children() if w.cget('text')=='离线模拟搜索')
+                    search_button.invoke()
+                    deadline=time.monotonic()+60
+                    while search_inflight is not None and time.monotonic()<deadline:
+                        root.update();time.sleep(.02)
+                    assert search_inflight is None and search_result['status']=='OFFLINE_FIXTURE_ONLY'
+                    assert search_result['actual_queries']==0 and not search_result['recommendation_allowed']
+                    next(w for w in choices.winfo_children() if w.cget('text')=='查看待核项目（不访问）').invoke()
+                    assert '未访问、非推荐' in out.get('1.0','end')
+                    print('joint_window=True same_task=True simulated_search=True detail_preview=True external_actions=0')
                 act('结束');assert u.withdrawn and search_envelope is None
                 print('automatic_window_seam=True first_and_followup=True button_path=True withdrawal=True external_actions=0')
                 return
@@ -161,6 +277,21 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False):
     else:root.mainloop()
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--smoke',action='store_true');p.add_argument('--native-replay-smoke',action='store_true')
+    p.add_argument('--native-approved',action='store_true',help='Only exact synthetic requests with a trusted local approval; otherwise no external call')
     args=p.parse_args()
-    replay=json.loads(sys.stdin.buffer.read().decode('utf8')) if args.native_replay_smoke else None
-    gui(args.smoke or args.native_replay_smoke,replay)
+    if args.native_approved:
+        if args.smoke or args.native_replay_smoke:p.error('choose a single mode')
+        from native_business_provider import APPROVAL,native_call,check_authority
+        import re
+        try:
+            check_authority()
+            a=json.loads(APPROVAL.read_text(encoding='utf8'))
+            task=a['session_task']
+            if not isinstance(task,str) or not re.fullmatch(r'[0-9a-f]{32}',task) or a.get('scope')!='exact_synthetic_request':
+                raise ValueError('invalid synthetic session')
+        except (OSError,ValueError,TypeError,KeyError,PermissionError):
+            p.error('Native synthetic session approval missing or invalid; no external call')
+        gui(provider=native_call,session_task=task)
+    else:
+        replay=json.loads(sys.stdin.buffer.read().decode('utf8')) if args.native_replay_smoke else None
+        gui(args.smoke or args.native_replay_smoke,replay)

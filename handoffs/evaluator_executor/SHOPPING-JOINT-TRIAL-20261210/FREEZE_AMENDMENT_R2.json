@@ -1,0 +1,71 @@
+{
+  "revision": "R2",
+  "task_id": "SHOPPING-JOINT-TRIAL-20261210",
+  "date": "2026-12-11",
+  "owner_record_sha256": "5fdf24fb986c12c2991e8377ed61287fe736f8aba9d458434c27df48bd330e75",
+  "old_freeze_sha256": "50081ed12ddfd10741c1ed2d68481e0affa19edaab2329385892594bc031f4f0",
+  "historical_manifest_sha256": "1aff6672167e01bd13d8b845097d3834f66c3868806543e7429fb24744fb60b5",
+  "document_old_commit": "ce34764ab7d803b06abbdbcea0afe32048096c0a",
+  "document_new_commit": "21fe9d6bf2a3971d78bc474082e0844fdd0b890b",
+  "document_transitions": {
+    "docs/03_评测设计.md": {
+      "historical_sha256": "c951ab5dcf09c37026e4529fb9b82dbf0fe996c591f5a5df30bc4ea28ad4ed17",
+      "approved_sha256": "4543a96d08bb345ee4663cc2910a59539b894c3f52ebf49e6bb79075b416a536"
+    },
+    "docs/06_按需品类认知与跨品类复用.md": {
+      "historical_sha256": "0b9a67115e60a124764ae616abcbce7282e9fa94dfa83ed85285dda417876720",
+      "approved_sha256": "e86a046e3dc46d3ec13038eeec72a54f497a30f0c3e8e21c9ac5fe615cf269a7"
+    },
+    "docs/07_动态品类选择框架_待评估.md": {
+      "historical_sha256": "3fdfbf6896bcd408bb7f4525560833d85fc33cd8c373d6c1aad04ab8e056a591",
+      "approved_sha256": "c14982fff704bde2c4f0fb9882d12a184f6528f2ac2e03e472ebd4baba19cf73"
+    }
+  },
+  "date_test_transitions": {
+    "tests/test_dialogue_flow.py": {
+      "historical_sha256": "dbb88734b6e6295e0ef6970c921faf9b3ff14191520f6e25f83e291472dcc010",
+      "approved_sha256": "43baa1573fa161b8c52f0ac55a21ea8969ae10e47143ae5f71c1371fd851038a",
+      "historical_git_commit": "21fe9d6bf2a3971d78bc474082e0844fdd0b890b",
+      "historical_copy": "executor-originals/tests/test_dialogue_flow.py",
+      "approved_copy": "freeze-r2-originals/date-candidates/tests/test_dialogue_flow.py"
+    },
+    "tests/test_p0_7_official_details.py": {
+      "historical_sha256": "3f0218259ad54d2a7202bb3a0654d7dad5ebc640a06e2faf25dfcce7c62f5005",
+      "approved_sha256": "66e72b7c20f5d4623cea7c9389fceea7e33908d09a32f3889b1e73a36651965c",
+      "historical_git_commit": "21fe9d6bf2a3971d78bc474082e0844fdd0b890b",
+      "historical_copy": "executor-originals/tests/test_p0_7_official_details.py",
+      "approved_copy": "freeze-r2-originals/date-candidates/tests/test_p0_7_official_details.py"
+    },
+    "tests/test_p0_8_commerce_repair.py": {
+      "historical_sha256": "1f43c2bb224637a4427bffe6b152993a7750baaaa4f93e23657c7b20dab07915",
+      "approved_sha256": "f063e1d6eb04ab10169f6f645f82c56733804a5249612f081e9914315de792c2",
+      "historical_git_commit": "21fe9d6bf2a3971d78bc474082e0844fdd0b890b",
+      "historical_copy": "executor-originals/tests/test_p0_8_commerce_repair.py",
+      "approved_copy": "freeze-r2-originals/date-candidates/tests/test_p0_8_commerce_repair.py"
+    },
+    "tests/test_p0_9_r12_gate.py": {
+      "historical_sha256": "0ab25c2eef35a5612725cf664a177c6de847a577c25cbde44a5633761c866f4a",
+      "approved_sha256": "a56bc6ad406250d3d724337229c3aa9d7038735949e8e6712a740b5f6001ec4c",
+      "historical_git_commit": "21fe9d6bf2a3971d78bc474082e0844fdd0b890b",
+      "historical_copy": "executor-originals/tests/test_p0_9_r12_gate.py",
+      "approved_copy": "freeze-r2-originals/date-candidates/tests/test_p0_9_r12_gate.py"
+    }
+  },
+  "audit_original_sha256": {
+    "scripts/audit_model_history_readonly.py": "b73be7704ee97ed2840a7b0c0e07d1097191bb2feb991688f2997cd61e91d8b2",
+    "tests/test_history_audit_version_transition.py": "a657b2187ebbbd826378cfdcaadbe814ca73e3a092ca0a1071866b1d0025bc5a"
+  },
+  "proposal_sha256": {
+    "audit_model_history_readonly.py.proposed": "765b9d6e813b5c40228cec4aa74589492aeb4c82f912d1584a1d162be57ff063",
+    "test_history_audit_version_transition.py.proposed": "caa796de5670655b0d4c680ed15bae0996d30d7898fbfcc360a9e22cb8d2fdcd"
+  },
+  "previous_snapshot_sha256": {
+    "CONTRACT.md": "0096df7d53e465784426e806b513d94aa94959dfcf9a289f5fcd6ba1c7c60111",
+    "CURRENT.md": "9c94a923d0afde3291f34205a25eb9a216a0a422890d6a3e97b87493041569eb",
+    "FREEZE.json": "50081ed12ddfd10741c1ed2d68481e0affa19edaab2329385892594bc031f4f0",
+    "OWNER_AUTHORIZATION.json": "dde9b1dd6e80a25c0f2be3c6c598bbcf6bcc7b25ffc5b24bb1b9a19fce944470",
+    "START_HERE.md": "767a39a00b3a996b26ef4f8de5b1ba2a93efcea113e290adcfefa55cc9582973",
+    "VALIDATION_PLAN.yaml": "9bbf41b44a92f4ce4fe2a0ce1aac873708cc7ec15436b0a98689cb3f1788e6f8"
+  },
+  "scope": "仅七个具名路径的精确历史版本过渡；四日期候选现锁定；仅两个审计代码路径新增写权。旧冻结清单、历史结果、生产日期语义和 AC-01—08 不变。"
+}

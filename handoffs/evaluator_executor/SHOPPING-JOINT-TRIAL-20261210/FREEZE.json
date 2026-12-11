@@ -1,0 +1,90 @@
+{
+  "task_id": "SHOPPING-JOINT-TRIAL-20261210",
+  "status": "FROZEN_CONDITIONAL_EXECUTOR",
+  "state": "CONTRACT_FROZEN",
+  "owner_decision": {
+    "verbatim": "我是负责人，批准",
+    "date": "2026-12-11",
+    "source": "OWNER_DECISION_20261211_1648.md；本次负责人明确要求更新授权、四日期冲突和冻结交接",
+    "interpretation": "批准原合同规定零费额度与三文档精确过渡；四项既有日期修复仅作精确审计过渡，不扩大测试业务范围。"
+  },
+  "frozen_at": "2026-12-11T10:48:16+08:00",
+  "contract_sha256": {
+    "CONTRACT.md": "1f51af6928e0ce169c50646633bb6b176236a737ecd80d4bbdee18c8066ec7fe",
+    "VALIDATION_PLAN.yaml": "df5d3d51dbcdd75bb34777cc7556ba0609313d73c3c8f64c0e72f11264994577",
+    "BASELINE.json": "67e2f7b00796d27ce820624e45b686f9405e26a9c2001cf0c76a59b7cc727919",
+    "FREEZE_BASELINE.json": "24c123d00e7b149de8cfa290a3c19973aa1bdd95a940f9539ce1e6414cb18458",
+    "OWNER_AUTHORIZATION.json": "5760f75d79235d4c21f05a9488e1a4f9ac01cad5ca16540c978c308bbb46de16",
+    "START_HERE.md": "4832cf7f189eaf96a10703a52e609c3d65a164d74d12b6eed545ca55b5a7cad3",
+    "READINESS_REVIEW.md": "ec9a0aa127401495185ac2b076059c9d4e6c38e23256d993d8a9de4d6d792f39"
+  },
+  "baseline": {
+    "shopping_head": "21fe9d6bf2a3971d78bc474082e0844fdd0b890b",
+    "intent_head": "334d05ae808f5c5af274aa361c36c0ee249c6e66",
+    "old_freeze_sha256": "129ccb90e85eef350189b1525ab62dc3647be89609e321062435eda99edc53a2",
+    "old_candidate_lock_sha256": "2ede7c728c3351eed609d092474aa6bccae1be82aa7ed0f2fc479bc49d6d8f51"
+  },
+  "allowed_existing_write_paths": [
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/window.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/turn_dispatch.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/model_session.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/model_proposal.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/unified.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_business_provider.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_route_prepare.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/research_dynamic.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/search_binding.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/live_search.py",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/dynamic_discovery.py",
+    "scripts/audit_model_history_readonly.py",
+    "tests/test_history_audit_version_transition.py"
+  ],
+  "allowed_new_write_scope": "原本包执行证据、报告、受控装配及校验测试；冻结文件、R2副本、评估证据及四日期锁定候选不得覆盖；仅两个具名审计文件新增写权限。",
+  "protected_shopping_sha256": {
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/CANDIDATE_LOCK.json": "2ede7c728c3351eed609d092474aa6bccae1be82aa7ed0f2fc479bc49d6d8f51",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/baseline.py": "5432b9d304f863c014d4bf95bb3bf2f78d4eba165a95c6db7970e46deb97bf91",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/local_clarification.py": "58540797fbf6dd78ed5dc6da81284bbd9037db0d68aef62bf53aeae062785943",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay.py": "82e50c11c6533596d99ecf008d35f333354e921f2151d6448ddd2abae50457e5",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/local_window.py": "63bf5331071e3862d6dcc81a8b267bf743cfbbc38e73b4193216b9a0e613899d",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/test_local_clarification.py": "19fb48fc127ca654e28535afcc05abe5e60c9d3248c8f4f72499d8849c82a9c1",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/baseline.json": "6f2a0a11cc518435ee3b319c92140016227a569fd947e17f1bd5ff14dcd4c75e",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay_results_first.json": "5b1f7275698cfe567e0307aa9bc1de746dfd035ac7f4de40115648f70b5327dc",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay_results.json": "cc5a82b16fa0785f5f2be869ba5634245251b16716035ac0950a6faa873a601a",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/replay_final.log": "d4287469fb78a1e300d35043a53866b76b5c54a04d6c4223b8dd9a31c740de89",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/specialized_first.log": "79e75e5270ca3438af1b0e28a50be113149bcda37905993762db78cfa0eb9514",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/specialized_final.log": "58c089d609b439971e8bbf929a5bd73ef44e0dd4c4d2c6e76f559b244fec59dc",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/window_smoke.log": "1990b670559d839c88dd74e53f2cdbdabb858bce3ef5ceceba11e04ec9bd1a59",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/old_specialized.log": "7f52cccb3928b5e90f220560a474ca6a2a7803f988e081a335a845abab32fa00",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/old_specialized_retry.log": "9179b67e6fb888e319b131c2271296a2a1d081520feec9fb19aac90f27742e6a",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/full_regression.log": "141107081242694fc8c72586bbd84eb69f879511789f7f68fa5cd22dc4aabd5a",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/full_regression_contract.log": "71bac089b6cf92c42e26d213f112971633864354cf06a9b989291b4c572127cb",
+    "AGENTS.md": "213cae88d87b0d5c3ad011842ffb68d6b68be17aa9a8726d424b212ff4b05040",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-OWNER-FEEDBACK-20261209/OWNER_FEEDBACK.md": "1acdf48f4af703ec0f23d5affdb301b828a5097324d3889d56bb2fc952665c8f",
+    "handoffs/evaluator_executor/PRINTER-USER-DECISION-TRIAL-20261208/REVIEW.md": "dea11a9bcfb66ae2589143677156a02910af1069a9d6ec919b86f19325264166",
+    "handoffs/evaluator_executor/PRINTER-FULL-RESPONSE-TO-PURCHASE-20261206/REVIEW.md": "7810aaed88207cfa30c371c99abb4e7e5802b65043a46b4b598453fca5a64a95",
+    "handoffs/evaluator_executor/PRINTER-CLARIFICATION-LOCAL-20261208/FREEZE.json": "3ca1f216711b392d747a6deac63cdf09a0afbb14ff72942abd0adf91f577d03d",
+    "tests/test_dialogue_flow.py": "43baa1573fa161b8c52f0ac55a21ea8969ae10e47143ae5f71c1371fd851038a",
+    "tests/test_p0_7_official_details.py": "66e72b7c20f5d4623cea7c9389fceea7e33908d09a32f3889b1e73a36651965c",
+    "tests/test_p0_8_commerce_repair.py": "f063e1d6eb04ab10169f6f645f82c56733804a5249612f081e9914315de792c2",
+    "tests/test_p0_9_r12_gate.py": "a56bc6ad406250d3d724337229c3aa9d7038735949e8e6712a740b5f6001ec4c"
+  },
+  "holdout": {
+    "status": "PROTOCOL_FROZEN_CASES_NOT_PREGENERATED",
+    "protocol_sha256": "64c033599db5d16bc2241a6e935384a5aaae61997cc92356e8ad969325a3be6b",
+    "policy": "原合同第5节B–D及本合同AC-08；锁后独立生成6短+2完整，原评分与门禁不变。"
+  },
+  "gates": {
+    "old_engineering": "FAIL",
+    "new_execution": "PARTIAL_OFFLINE_R2_NOT_VERIFIED",
+    "external_preconditions": "NOT_VERIFIED",
+    "owner_limits_file": "OWNER_AUTHORIZATION.json"
+  },
+  "revision": "R2",
+  "previous_freeze_sha256": "50081ed12ddfd10741c1ed2d68481e0affa19edaab2329385892594bc031f4f0",
+  "revision_date": "2026-12-11",
+  "amendment_sha256": {
+    "FREEZE_AMENDMENT_R2.json": "7ade5ba93b04fbc2530dd11a5b482737d4d3e134ed50290615738a518436dcf6",
+    "REVIEW_R2.md": "73ac1e34a74e2076ad72721f3440e16d5e9036bc1086fb67f79ff3663336902b",
+    "OWNER_DECISION_20261211_1648.md": "5fdf24fb986c12c2991e8377ed61287fe736f8aba9d458434c27df48bd330e75"
+  }
+}

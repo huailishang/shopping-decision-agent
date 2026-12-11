@@ -2,7 +2,7 @@
 import unittest,time
 from threading import Event
 from model_session import ModelUnified
-from turn_dispatch import TurnDispatch
+from turn_dispatch import TurnDispatch,LocalModelReply
 from test_model_session import CASE,fixture,encode
 
 class Checks(unittest.TestCase):
@@ -42,6 +42,30 @@ class Checks(unittest.TestCase):
         d=TurnDispatch(u,lambda _:self.fail('must not dispatch'))
         for text in ('结束','先不买打印机','我不购买','下单','确认这些需求'):
             self.assertFalse(d.start(text),text)
+    def test_native_loopback_source_preserved(self):
+        u=ModelUnified();req,r=fixture(u)
+        d=TurnDispatch(u,lambda _:LocalModelReply(encode(r),'native_dsh_loopback'))
+        self.assertTrue(d.start(CASE))
+        self.assertEqual(self.drain(d),'pending_confirmation')
+        self.assertEqual(u.route_status,'native_dsh_loopback')
+        self.assertFalse(u.s.view()['confirmed'])
+    def test_unapproved_live_source_rejected(self):
+        u=ModelUnified();req,r=fixture(u)
+        with self.assertRaises(ValueError):
+            LocalModelReply(encode(r),'native_dsh_live')
+        self.assertEqual(u.offer(req,encode(r),source='native_dsh_live'),'rejected_source')
+        self.assertFalse(u.raw)
+    def test_forged_native_receipt_rejected(self):
+        from native_business_provider import NativeBusinessReply
+        u=ModelUnified();req,r=fixture(u)
+        self.assertEqual(u.offer(req,encode(r),source='native_dsh_live',receipt={}),
+                         'rejected_source')
+        d=TurnDispatch(u,lambda _:NativeBusinessReply(encode(r),{}))
+        self.assertTrue(d.start(CASE))
+        self.assertEqual(self.drain(d),'fallback:provider_error')
+        self.assertEqual(u.route_status,'offline_rule_fallback')
+        self.assertFalse(u.s.view()['confirmed'])
+
     def test_stale_question_rejected(self):
         u=ModelUnified();req,r=fixture(u)
         self.assertEqual(u.offer(req,encode(r),source='synthetic_fixture'),'pending_confirmation')

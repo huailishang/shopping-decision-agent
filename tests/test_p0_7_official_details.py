@@ -6,6 +6,8 @@ from datetime import date, datetime, timezone
 import json
 from pathlib import Path
 import unittest
+from functools import partial
+from unittest.mock import patch
 
 from shopping_decision.p0_7_official_details import (
     parse_detail, _detail_url, enrich_discovered_catalog, load_reviewed_local_replay,
@@ -138,6 +140,7 @@ class DetailEvidenceTests(unittest.TestCase):
         self.assertFalse(comparison["purchase_recommendation_approved"])
         self.assertFalse(comparison["transactions_enabled"])
 
+    @patch('shopping_decision.dialogue_flow.compare_products', new=partial(compare_products, today=datetime(2026, 12, 9, tzinfo=timezone.utc).date()))
     def test_changed_answers_use_fresh_catalog_facts(self):
         state = apply_turn(new_dialogue(), {
             "category":"printer", "usage":"家用黑白打印",

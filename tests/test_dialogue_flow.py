@@ -1,5 +1,9 @@
 """P0.6 文本对话状态、动态缺口和历史来源规格比较。"""
 import unittest
+from datetime import date
+from functools import partial
+from unittest.mock import patch
+from shopping_decision.product_compare import compare_products
 
 from shopping_decision.dialogue_flow import (
     new_dialogue, apply_turn, next_questions, compare_dialogue
@@ -36,6 +40,7 @@ class DialogueFlowTests(unittest.TestCase):
                        raw_text="必须微信小程序直接打印")
         self.assertNotIn("wechat_workflow", [q["field"] for q in next_questions(s, limit=3)])
 
+    @patch('shopping_decision.dialogue_flow.compare_products', new=partial(compare_products, today=date(2026, 12, 9)))
     def test_output_proves_known_vs_new_model_without_purchase(self):
         s = self.first_state()
         result = compare_dialogue(s)

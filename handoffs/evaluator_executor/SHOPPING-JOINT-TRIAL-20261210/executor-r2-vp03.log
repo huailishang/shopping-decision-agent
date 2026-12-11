@@ -1,0 +1,19 @@
+test_actual_pending_cannot_be_zeroed (test_joint_trial.JointChecks.test_actual_pending_cannot_be_zeroed) ... ok
+test_discovery_count_and_unknown (test_joint_trial.JointChecks.test_discovery_count_and_unknown) ... ok
+test_model_inflight_blocks_search (test_joint_trial.JointChecks.test_model_inflight_blocks_search) ... ok
+test_no_external_authority (test_joint_trial.JointChecks.test_no_external_authority) ... ok
+test_rehashed_four_counterexamples (test_joint_trial.JointChecks.test_rehashed_four_counterexamples) ... ok
+test_retired_query_id_cannot_reappear (test_joint_trial.JointChecks.test_retired_query_id_cannot_reappear) ... ok
+test_type_tamper_without_rehash (test_joint_trial.JointChecks.test_type_tamper_without_rehash) ... ok
+test_unrecognized_revision_disables_old_plan (test_joint_trial.JointChecks.test_unrecognized_revision_disables_old_plan) ... ok
+test_cross_task_rejected (test_search_binding.Checks.test_cross_task_rejected) ... ok
+test_current_query_derived_from_budget (test_search_binding.Checks.test_current_query_derived_from_budget) ... ok
+test_modified_digest_rejected (test_search_binding.Checks.test_modified_digest_rejected) ... ok
+test_no_plan_no_request (test_search_binding.Checks.test_no_plan_no_request) ... ok
+test_revision_invalidates (test_search_binding.Checks.test_revision_invalidates) ... ok
+test_withdrawal_invalidates (test_search_binding.Checks.test_withdrawal_invalidates) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 52.452s
+
+OK

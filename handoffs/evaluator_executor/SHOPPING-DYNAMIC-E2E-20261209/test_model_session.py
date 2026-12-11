@@ -60,6 +60,15 @@ class Checks(unittest.TestCase):
     def test_old_response_after_withdrawal(self):
         u=ModelUnified();req,r=fixture(u);u.submit('结束')
         self.assertEqual(u.offer(req,encode(r),source='synthetic_fixture'),'rejected_active_or_blocked')
+    def test_usage_paraphrase_does_not_block_confirmation(self):
+        u=ModelUnified();req,r=fixture(u)
+        r['units'][0]['candidates'].append({'field':'usage','value':'购买打印机','strength':'hard'})
+        self.assertEqual(u.offer(req,encode(r),source='synthetic_fixture'),'pending_confirmation')
+        self.assertFalse(u.s.view()['conflict_fields'])
+        u.submit('确认这些需求')
+        self.assertEqual(u.s.view()['confirmed']['usage'],req['text'])
+        self.assertEqual(u.s.view()['confirmed']['budget_max_cny'],1000)
+
     def test_no_auto_commit(self):
         u=ModelUnified();req,r=fixture(u)
         self.assertEqual(u.offer(req,encode(r),source='synthetic_fixture'),'pending_confirmation')

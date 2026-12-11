@@ -1,0 +1,32 @@
+{
+  "task_id": "SHOPPING-JOINT-TRIAL-20261210",
+  "owner_decision": {
+    "verbatim": "我是负责人，批准",
+    "date": "2026-12-11",
+    "source": "OWNER_DECISION_20261211_1648.md；本次负责人明确要求更新授权、四日期冲突和冻结交接",
+    "interpretation": "批准原合同规定零费额度与三文档精确过渡；四项既有日期修复仅作精确审计过渡，不扩大测试业务范围。"
+  },
+  "status": "FROZEN_CONDITIONAL_LIVE",
+  "local_execution": true,
+  "limits": {
+    "model_executor": 8,
+    "model_evaluator": 12,
+    "business_executor": 1,
+    "business_evaluator": 1,
+    "detail_executor": 2,
+    "detail_evaluator": 1,
+    "new_cost_cny": 0,
+    "repair_rounds": 2,
+    "effective_work_hours": 12
+  },
+  "historical_audit_transition": true,
+  "real_user_trial": false,
+  "personal_data_transfer": false,
+  "commit": false,
+  "push": false,
+  "history_rewrite": false,
+  "cross_repo_write": false,
+  "transactions": false,
+  "note": "额度授权非实际请求许可；保留免费、用途/展示/留存、同意与见证前置，失败计入，不复用历史预约。真人、个人内容外传、费用、交易、Git提交推送及跨仓写入未批准。",
+  "historical_audit_transition_scope": "FREEZE_AMENDMENT_R2.json 中三份文档及四项既有日期修复，严格逐文件字节核验"
+}

@@ -1,0 +1,30 @@
+{
+  "task_id": "SHOPPING-JOINT-TRIAL-20261210",
+  "owner_decision": {
+    "verbatim": "你是评估者，看下购物智能体，**完成冻结和角色交接**",
+    "date": "2026-12-11",
+    "interpretation": "批准冻结和本地交接；未明确批准独立提议的实时额度或历史审计过渡。"
+  },
+  "status": "FROZEN_LOCAL_ONLY",
+  "local_execution": true,
+  "limits": {
+    "model_executor": 0,
+    "model_evaluator": 0,
+    "business_executor": 0,
+    "business_evaluator": 0,
+    "detail_executor": 0,
+    "detail_evaluator": 0,
+    "new_cost_cny": 0,
+    "repair_rounds": 2,
+    "effective_work_hours": 12
+  },
+  "historical_audit_transition": false,
+  "real_user_trial": false,
+  "personal_data_transfer": false,
+  "commit": false,
+  "push": false,
+  "history_rewrite": false,
+  "cross_repo_write": false,
+  "transactions": false,
+  "note": "P01及其余获准离线工作可执行；未获准外部步骤标BLOCKED，保持AC原标准、不得伪造通过；新增授权须由负责人明确批准并评估者记录修订。"
+}

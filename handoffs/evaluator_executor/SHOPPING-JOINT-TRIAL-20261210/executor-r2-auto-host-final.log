@@ -1,0 +1,18 @@
+test_derives_deterministic_receipt_from_fixture (test_joint_model_host.HostGate.test_derives_deterministic_receipt_from_fixture) ... ok
+test_evidence_modified_rejected (test_joint_model_host.HostGate.test_evidence_modified_rejected) ... ok
+test_missing_facts_blocks (test_joint_model_host.HostGate.test_missing_facts_blocks) ... ok
+test_modified_request_rejected (test_joint_model_host.HostGate.test_modified_request_rejected) ... ok
+test_paid_fallback_blocks (test_joint_model_host.HostGate.test_paid_fallback_blocks) ... ok
+test_unknown_settlement_blocks (test_joint_model_host.HostGate.test_unknown_settlement_blocks) ... ok
+test_business_denied_before_key_or_witness (test_joint_live_gate.GateChecks.test_business_denied_before_key_or_witness) ... ok
+test_current_gate (test_joint_live_gate.GateChecks.test_current_gate) ... ok
+test_legacy_receipt_rejected (test_joint_live_gate.GateChecks.test_legacy_receipt_rejected) ... ok
+test_model_denied_before_ledger_or_quota (test_joint_live_gate.GateChecks.test_model_denied_before_ledger_or_quota) ... ok
+test_model_only_does_not_require_search_witness (test_joint_live_gate.GateChecks.test_model_only_does_not_require_search_witness) ... ok
+test_reused_comparison_not_sales_proof (test_joint_live_gate.GateChecks.test_reused_comparison_not_sales_proof) ... ok
+test_window_assembly_denied (test_joint_live_gate.GateChecks.test_window_assembly_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 5.621s
+
+OK

@@ -7,6 +7,7 @@ HERE=Path(__file__).resolve().parent
 sys.path.insert(0,str(HERE.parent/'PRINTER-CLARIFICATION-LOCAL-20261208'))
 from local_clarification import Local, answer_event, RULES, REQUIRED
 from shopping_decision.model_adapter import canonical
+from research_dynamic import assess,query_terms,discovery_query_terms
 
 DIGITS=dict(zip('零一二三四五六七八九',range(10)))
 DIGITS['两']=2
@@ -61,18 +62,11 @@ def search_plan(v):
     if not v['active'] or v['phase']!='result' or v['proposed'] or v['conflict_fields'] or c.get('category')!='printer':
         return None
     if any(k not in c or c[k] is None for k in REQUIRED):return None
-    terms=['家用打印机','彩色打印' if c['needs_color'] else '黑白打印']
-    # Color need does not itself justify a laser/ink choice; use existing research for tradeoffs.
-    if c.get('requires_scan') is True:terms.append('扫描复印')
-    if c.get('requires_auto_duplex') is True:terms.append('自动双面')
-    if c.get('wechat_required') is True:terms.append('微信打印')
-    if c.get('wechat_workflow')=='miniprogram':terms.append('微信小程序')
-    # Query hints are not verified offers or evidence of a budget match.
-    if type(c.get('budget_max_cny')) is int and c['budget_max_cny']>0:
-        terms.append('预算上限'+str(c['budget_max_cny'])+'元')
+    terms=query_terms(c)
+    research=assess(c)
     plan=dict(version=v['version'],query=' '.join(terms),confirmed=deepcopy(c),
         basis_ids=sorted({i for row in v['decision']['research'] for i in row.get('fact_ids',[])}),
-        unknown_fields=list(v['unknown_fields']),source='haina_discount_search_pro',
+        research_dimensions=research,unknown_fields=list(v['unknown_fields']),source='haina_discount_search_pro',
         stage='search_plan_only',actual_queries=0,reason='按当次已确认功能生成检索词；专业资料与实时报价分别核验',
         stop='授权、额度、同次见证或合法展示条件缺失则不查询；无合格项停止',
         missing_sale_fields=[k for k in ('budget_max_cny','budget_scope','delivery_region') if not c.get(k)])
@@ -82,6 +76,7 @@ def search_plan(v):
 class Unified(Local):
     def __init__(self):
         super().__init__(None)
+        self.query_mode='constraint_query'
         self.route_status='offline_rule_fallback; auto_model_blocked_preflight'
         self.notice='从空白需求开始；当前没有真实模型或商品查询。'
     def submit(self,raw):
@@ -103,7 +98,22 @@ class Unified(Local):
             self.pending.append({'turn':len(self.raw),'source':raw,'fields':[q['dimension']],'status':'pending_confirmation'})
             return result
         old_active=self.s.active
+        before=deepcopy(self.s.view()['proposed'])
+        confirming=raw in ('确认这些需求','确认以上需求','确认','对，这些需求正确','都对')
+        # Any new content after research must suspend the old decision before
+        # interpretation. Acknowledgement alone cannot reinstate old evidence.
+        if self.s.view()['phase']=='result' and not confirming:
+            self.s._invalidate_result()
+            self._issued_search=None
         self.natural(norm)
+        if confirming and before:
+            v=self.s.view()
+            if not v['proposed'] and not v['conflict_fields'] and all(
+                    v['confirmed'].get(k)==r['value'] for k,r in before.items()):
+                for note in self.pending:
+                    if (note['turn']==len(self.raw) and note['fields']==['usage_or_goal']
+                            and note['source']==raw and note['status']=='pending_confirmation'):
+                        note['status']='confirmed'
         if self.raw:self.raw[-1]=raw
         if not old_active and self.s.active:self.s.original=raw
         k='budget_max_cny'
@@ -130,6 +140,10 @@ class Unified(Local):
         p=search_plan(self.s.view())
         if p is not None:
             p.pop('digest')
+            if self.query_mode=='category_discovery':
+                p['query']=' '.join(discovery_query_terms(p['confirmed']))
+                p['query_mode']='category_discovery'
+                p['reason']='先按商品词发现线索，预算及功能硬约束保留供后续证据核查，不从标题或搜索词推断已满足。'
             p['pending_confirmation_count']=sum(x['status']=='pending_confirmation' for x in self.pending)
             p['digest']=digest(p)
         return p

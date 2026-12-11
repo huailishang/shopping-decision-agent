@@ -1,0 +1,47 @@
+test_default_live_search_no_transport (test_business_chain.Checks.test_default_live_search_no_transport) ... ok
+test_multiple_demands (test_business_chain.Checks.test_multiple_demands) ... ok
+test_research_changes_with_demands (test_business_chain.Checks.test_research_changes_with_demands) ... ok
+test_research_gap_affects_actual_question (test_business_chain.Checks.test_research_gap_affects_actual_question) ... ok
+test_revision_retires_plan_and_rebuilds (test_business_chain.Checks.test_revision_retires_plan_and_rebuilds) ... ok
+test_withdraw_batch (test_business_chain.Checks.test_withdraw_batch) ... ok
+test_business_consumption_via_dispatch (test_business_semantic.Checks.test_business_consumption_via_dispatch) ... ok
+test_decline_or_withdraw (test_business_semantic.Checks.test_decline_or_withdraw) ... ok
+test_uncertain_candidate_not_confirmable (test_business_semantic.Checks.test_uncertain_candidate_not_confirmable) ... ok
+test_cross_task_binding (test_dynamic_discovery.Checks.test_cross_task_binding) ... ok
+test_full_scan_unknown_model_and_denials (test_dynamic_discovery.Checks.test_full_scan_unknown_model_and_denials) ... ok
+test_limit_and_stale (test_dynamic_discovery.Checks.test_limit_and_stale) ... ok
+test_transient_leads_never_promoted (test_dynamic_discovery.Checks.test_transient_leads_never_promoted) ... ok
+test_withdrawal (test_dynamic_discovery.Checks.test_withdrawal) ... ok
+test_approximate_not_hard (test_model_session.Checks.test_approximate_not_hard) ... ok
+test_button_text_equivalence (test_model_session.Checks.test_button_text_equivalence) ... ok
+test_explicit_budget (test_model_session.Checks.test_explicit_budget) ... ok
+test_no_auto_commit (test_model_session.Checks.test_no_auto_commit) ... ok
+test_old_response_after_withdrawal (test_model_session.Checks.test_old_response_after_withdrawal) ... ok
+test_stale_binding (test_model_session.Checks.test_stale_binding) ... ok
+test_usage_paraphrase_does_not_block_confirmation (test_model_session.Checks.test_usage_paraphrase_does_not_block_confirmation) ... ok
+test_wrong_amount_rejected (test_model_session.Checks.test_wrong_amount_rejected) ... ok
+test_wrong_option_type (test_model_session.Checks.test_wrong_option_type) ... ok
+test_disagreement_preserves_answer (test_model_session.FollowupChecks.test_disagreement_preserves_answer) ... ok
+test_dynamic_followup (test_model_session.FollowupChecks.test_dynamic_followup) ... ok
+test_no_multi_field_auto_commit (test_model_session.FollowupChecks.test_no_multi_field_auto_commit) ... ok
+test_stale_question_same_revision (test_model_session.FollowupChecks.test_stale_question_same_revision) ... ok
+test_unknown_transport_source (test_model_session.FollowupChecks.test_unknown_transport_source) ... ok
+test_withdrawal_rejects_late_reply (test_model_session.FollowupChecks.test_withdrawal_rejects_late_reply) ... ok
+test_cross_task_rejected (test_search_binding.Checks.test_cross_task_rejected) ... ok
+test_current_query_derived_from_budget (test_search_binding.Checks.test_current_query_derived_from_budget) ... ok
+test_modified_digest_rejected (test_search_binding.Checks.test_modified_digest_rejected) ... ok
+test_no_plan_no_request (test_search_binding.Checks.test_no_plan_no_request) ... ok
+test_revision_invalidates (test_search_binding.Checks.test_revision_invalidates) ... ok
+test_withdrawal_invalidates (test_search_binding.Checks.test_withdrawal_invalidates) ... ok
+test_cancel_late_reply (test_turn_dispatch.Checks.test_cancel_late_reply) ... ok
+test_forged_native_receipt_rejected (test_turn_dispatch.Checks.test_forged_native_receipt_rejected) ... ok
+test_local_commands_and_unapproved_default (test_turn_dispatch.Checks.test_local_commands_and_unapproved_default) ... ok
+test_native_loopback_source_preserved (test_turn_dispatch.Checks.test_native_loopback_source_preserved) ... ok
+test_provider_error_fallback_once (test_turn_dispatch.Checks.test_provider_error_fallback_once) ... ok
+test_stale_question_rejected (test_turn_dispatch.Checks.test_stale_question_rejected) ... ok
+test_unapproved_live_source_rejected (test_turn_dispatch.Checks.test_unapproved_live_source_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 91.095s
+
+OK

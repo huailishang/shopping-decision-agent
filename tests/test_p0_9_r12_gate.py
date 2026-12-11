@@ -102,11 +102,19 @@ class P09SecondRepair(unittest.TestCase):
                     rows[model_id]["manufacturer_detail_evidence"]["admission"],
                     "frozen_p0_8_local_field_review")
         result = compare_products(catalog, category="printer",
-                                  required={"wireless": True}, today=datetime.now(timezone.utc).date())
+                                  required={"wireless": True}, today=datetime(2026, 12, 9, tzinfo=timezone.utc).date())
         for row in result["candidates"]:
             if row["model_id"] in rows and row["model_id"] in ("HL-10W", "HL-B2188DW", "HL-B2158W"):
                 self.assertIn("wireless", row["required_met"])
         self.assertFalse(result["purchase_recommendation_approved"])
+        # Same immutable evidence becomes unknown after day 30; do not relax expiry.
+        expired = compare_products(catalog, category="printer", required={"wireless": True},
+                                   today=datetime(2026, 12, 10, tzinfo=timezone.utc).date())
+        for row in expired["candidates"]:
+            if row["model_id"] in ("HL-10W", "HL-B2188DW", "HL-B2158W"):
+                self.assertIn("wireless", row["required_unknown"])
+                self.assertTrue(row["manufacturer_detail_is_stale"])
+        self.assertFalse(expired["purchase_recommendation_approved"])
 
     def test_forged_review_flag_or_changed_digest_cannot_approve(self):
         now = datetime.now(timezone.utc)

@@ -36,6 +36,20 @@ class Checks(unittest.TestCase):
         self.assertFalse(r['recommendation_allowed'])
         self.assertFalse(r['source_attested'])
         self.assertNotIn('items',r)
+    def test_transient_leads_never_promoted(self):
+        rows=[None]*5+[self.row('虚构品牌 ZX900 打印机'),self.row('打印机硒鼓',2)]
+        r=inspect(self.u,self.envelope,{'error_code':0,'data':{'rows':rows}},
+                  captured_at=self.now.isoformat(),now=self.now,transient=True)
+        self.assertEqual(r['inspected_count'],7)
+        self.assertEqual(len(r['transient_leads']),1)
+        lead=r['transient_leads'][0]
+        self.assertEqual(lead['query_id'],self.envelope['query_id'])
+        self.assertFalse(lead['identity_verified'])
+        self.assertFalse(lead['quote_verified'])
+        self.assertFalse(lead['recommendation_allowed'])
+        self.assertFalse(r['source_attested'])
+        self.assertNotIn('transient_leads',self.audit(rows))
+
     def test_limit_and_stale(self):
         self.assertEqual(self.audit([None]*(MAX_RECORDS+1))['status'],'BLOCKED_LIMIT')
         self.assertEqual(self.audit([],age=601)['status'],'BLOCKED_STALE')
