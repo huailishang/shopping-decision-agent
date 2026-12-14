@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "source_kind": "manufacturer_public_page_research_candidate",
+  "recorded_on": "2026-12-12",
+  "market_region": "CN",
+  "scope": "陌生型号定向研究候选；2026-12-12通过网页索引读取，源页面缓存可能较旧；独立审核待完成",
+  "products": [
+    {
+      "model_id": "P2206W",
+      "brand": "Pantum",
+      "name": "奔图 P2206W",
+      "category": "printer",
+      "official_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+      "facts": {
+        "monochrome_print": {
+          "value": true,
+          "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+          "note": "官方标明黑白激光"
+        },
+        "color_print": {
+          "value": false,
+          "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+          "note": "黑白单功能机"
+        },
+        "wireless": {
+          "value": true,
+          "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+          "note": "参数含USB与Wi-Fi"
+        },
+        "scan": {
+          "value": false,
+          "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+          "note": "单功能，仅打印"
+        },
+        "auto_duplex": {
+          "value": false,
+          "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+          "note": "厂商参数明确手动双面"
+        },
+        "wechat_miniprogram": {
+          "value": null,
+          "source_url": null,
+          "note": "现有页面未明确微信小程序"
+        }
+      },
+      "manufacturer_suggested_retail_cny": 1099,
+      "manufacturer_suggested_retail_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+      "independent_durability_test": false,
+      "consumables": [
+        {
+          "model": "PD-213",
+          "kind": "toner",
+          "claimed_yield_pages": 1600,
+          "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html"
+        }
+      ],
+      "manufacturer_service": {
+        "summary": "建议月印量250至2000页不是最低使用门槛；独立耐用性、实耗材成本与售后未核",
+        "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+        "captured_on": "2026-12-12"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "model": "P2206W",
+      "access": "manufacturer_page_text",
+      "source_url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+      "variant_warning": "另有P2206W青春版，不能自动认作同一SKU"
+    },
+    {
+      "model": "M126nw",
+      "access": "official_search_index_only",
+      "source_url": "https://support.hp.com/cn-zh/product/product-specs/hp-laserjet-pro-100-multifunction-printer-series/model/5303411",
+      "limitation": "正文访问失败，不录入技术事实"
+    },
+    {
+      "model": "DCP-L2648DW",
+      "access": "official_search_index_only",
+      "source_url": "https://www.brother.cn/printer/fb/dcp-l2648dw",
+      "limitation": "正文访问失败，商品仅后缀线索，不录入技术事实"
+    },
+    {
+      "model": "P3400DN",
+      "access": "not_reviewed",
+      "limitation": "仍需查官方完整产品资料"
+    }
+  ],
+  "quote_verified": false,
+  "recommendation_allowed": false
+}

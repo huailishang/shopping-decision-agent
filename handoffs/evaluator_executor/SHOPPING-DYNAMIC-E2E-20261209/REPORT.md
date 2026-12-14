@@ -40,3 +40,52 @@ Windows原生窗口程序化检查完成，不是自动模型真人/跨品类闭
 
 ## 公开仓检查点
 负责人另行授权本次统一 Git 提交及推送，原冻结记录不变。仅公开源码、脱敏文档及合成验证摘要；余额/预约详细台账、原生会话、真人原文、未核商品证据留本机。新提交不是候选锁、正式验收或新调用授权。
+
+## 2026-12-10 增量续办记录04｜检查点基线与模型来源区分
+- P01：上轮实测冻结SHA一致、合同4/4、保护22/22、购物选定源5/5和文档5/5；HEAD 21fe9d6 为历史7e279da后代，意图HEAD 334d05a、只读清单8/9（仅CURRENT变化）。未回滚、未写上游；正式跨仓接线仍待复核。
+- 新增 REMAINING_WORK.md 作为连续执行导航，不替换冻结合同。
+- P02：turn_dispatch.py 增加宿主LocalModelReply，字符串默认模拟；明确允许synthetic_fixture/native_dsh_loopback，不接纳native_dsh_live。model_session.py 同一Session接收回环来源；window.py明确显示原生回环非真实推理；native_auto_window_smoke.py 和 test_turn_dispatch.py 同步。真实模型回放路径保留。未将模型输出自行声明为真实来源，外部真实适配仍未实现。
+- 实际Windows Conda agent路径 D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe；test_turn_dispatch 6/6 exit0，provenance-specialized.log。首次WSL组合测试超时；误用Windows base因缺yaml导入失败；agent首次组合20秒超时，后续三个关联套件45秒仍超时（provenance-related-regression.log未产出通过证据）。原生窗口回环本轮未复跑，不能声称新窗口通过。旧692项4失败2错误不解除。
+- 再查魔搭公开公告 https://modelscope.cn/posts/435591 和社区整理 https://www.modelscope.cn/headlines/article/436665，支持积分及非商业试验说明，但具体当前API数据留存政策、实际计量和新预约仍未全部核实。不发真实推理、不新增查询或交易。下一步复用原生受控传输及现有额度门禁，条件齐备后才实际合成多轮；继续复验关联专项及Windows窗口。
+
+## 2026-12-10 增量续办记录05｜复用原生模型装配
+- P02：新增 native_route_prepare.py，提取已成功原生修复脚本 native_repair02.py 的装配、隔离临时目录、局部输出上限与请求门禁配置，不修改历史单次修复脚本或DSH全局配置。实际Windows agent预检 exit0：唯一指定供应商及模型、端点、4096输出上限、90000ms超时、44项禁用配置、凭证插件挂载及请求门禁路径绑定均检查通过；未签发permit、未claim、0外部推理。证据 native-route-prepare.log。它是可复用的准备函数，尚未接入实时多轮provider，不等于网络调用或端到端成功。
+- 上轮关联复验：Windows agent test_model_session 14/14 exit0（provenance-model-session-retest.log）；原生普通窗口首轮及续答实际回环SSE两轮、按钮路径与撤回通过（provenance-native-window-retest.log，每轮1次回环请求、零工具、固定回复、0真实推理）。上轮调度6/6保留。本轮组合搜索专项18秒超时，至少首个测试通过、其余无完整通过证据，日志 provenance-search-retest.log。
+- 再核官方魔粒公告与API介绍页：公告支持积分兑换；官方API文档正文及隐私页未获得可读条款，未解决具体供应商数据留存许可。保持外部门禁，不发模型推理或商品业务查询，不新增费用或交易；未提交推送。后续先落实具体服务条款、当期额度及每次预约，再将prepare接入受控真实provider；同时可推进P03本地合法研究/搜索适配，不增加无意义固定模拟。
+
+## 2026-12-10 增量续办记录06｜购物业务消费模型语义
+- 负责人要求优先完成业务侧使用，不重复DSH通道装配。实读 unified.py / model_session.py / Local.answer：旧续答必须被既有规则成功解析，模型即使正确理解自由措辞也只能回退。
+- P02/P03前置：在同一ModelUnified/Local Session增加单字段、单语义单元、确定型且领域类型可往返校验的续答候选。旧规则不能识别时，保留用户原话及当前问题绑定，显示“确认模型理解/重新回答”，确认前不写已确认需求；本人明确确认后仍通过原有AnswerEvent路径更新权威需求，保存原话来源，并在专业规则允许时采用下一问。撤回、拒绝、重复确认、过期绑定、含其他未解析语义单元均不借机确认。未建立第二套状态机。多字段/冲突归并和非固定问序仍待完善。
+- 实测合成例“彩页都交给楼下文印店”：规则拒绝，自由文本对应的模型候选needs_color=false进入待确认；本人程序化确认后状态接收，下一问为实际使用地区，不等于真实用户操作或新推理。修改 model_session.py、turn_dispatch.py、window.py，新增 test_business_semantic.py。Windows agent 最终 test_business_semantic/test_turn_dispatch/test_model_session 23/23 exit0（business-semantic-retest.log；其中3个新增，20旧专项）。保留初测20/20及9/9日志（后者包含6个导入的旧测试）。本轮新界面未人工或实际原生窗口复验。
+- 新查魔搭官方CDN介绍/限制页及隐私页无法获取可读原文；已有免费积分和开发者应用资料不等同于数据条款。尚未启用真实provider，0新外部推理、0业务查询/交易/付费；不将合成候选写成真实模型回复。后续重点：真实模型受控接入与实际业务消费、自然多项修订、已确认需求驱动专业研究及海纳实际搜索；旧全量FAIL及正式真人/独立评估保留。未提交推送。
+
+## 2026-12-10 增量续办记录07｜多需求、专业研究和商品搜索
+- P02/P03：ModelUnified新增多项候选确认、明确修订入口，单一Session通过原确认路径原子采用多字段；待确认期间立即废弃研究/搜索，拒绝混合冲突、未确定值及旧确认，撤回不生效。仅明确多语义单元或显式修订且类型往返校验的范围；不是任意文本、偏好/冲突全面理解。现有模型源限制不变，业务测试使用合成模型候选。
+- P03：research_dynamic.py读取已有打印机选择标准与来源登记，依据确认值激活、非必须或未知，微信硬需求缺工作流时在实际Session中追加专业澄清；搜索词由当前需求生成，黑白够用不构成排除彩色机的硬门槛。证据来源、检查日期及局限保留在research_dimensions；本次未新增互联网专业证据、未验证陌生品类或每项来源的当前有效性。
+- P03：新增live_search.py，复用历史好价Pro端点、无重定向策略、响应大小限制及dynamic_discovery全量审查；根据当次SearchPlan和query_id生成真实HTTP请求体，检查冻结哈希、当前版本、用途/展示条款、实际免费额度、具体授权及独立见证材料；执行者打印机2个独立预约槽，不复用旧预约；默认禁止，按次保存计数，不留原始商品内容/链接。窗口以受信宿主注入search_permissions启用搜索按钮，异步搜索、版本修改/撤回触发取消标志，迟到回包不显示；已经发出的网络请求不能保证撤销。当前仅显示搜索状态/计数，不提供正式商品或地区报价。授权/见证材料需独立核实，不能由调用者布尔值证明真实性，真实路径尚未实测。
+- 官方文档搜索索引https://ai.zhidemai.com/haina-platform/discount_search_pro 确认POST端点与请求参数；打开完整官方页面失败；用途/展示留存、当期额度和独立现场见证未齐。0实际新模型推理、0真实海纳请求、0详情访问、0新费用或交易。未伪造审批/预约或独立见证。
+- Windows Conda agent：初期编辑命令语法错误（该次旧测试23/23不算新代码通过）；修复后business-chain-specialized.log 4/4；business-chain-regression.log 27/27（23旧+4新增）；后续增加研究缺口、修订后重建搜索计划实测，business-chain-final-specialized.log 6/6。最终普通窗口离线smoke exit0（business-chain-window-final.log）；真人及已授权HTTP传输未运行。关联全量工程门禁仍FAIL未重跑，不锁候选、不签独立评估。此前通道/业务条件不变，未提交推送。
+
+## 2026-12-10 增量续办记录08｜原生实时provider与商品线索消费
+- P02：新增 native_business_provider.py，复用native_route_prepare.prepare、旧原生请求门禁和organization-os WorkflowBudget同一SQLite。实际读历史三条各used=1/BLOCKED；不重置、不借其他包额度，后续新业务阶段上限21且按次核实际聚合余量，预留评估12；先读取独立核实的当次审批（准确供应商/模型/端点、合成完整请求摘要、session_task、用途/留存、免费路由与计量证据、时效），不得由执行者生成虚假审批。每次预留后才签单请求许可、DSH stdout只在内存解析；仅完成原因、单请求claim、无工具、合法结构、原生临时目录清理和已完成预算回执一致才向同一会话提交实时回复。复用既有offer/offer_followup/offer_revision及窗口调度；裸实时标签、伪造回执拒绝。真实成功分支未实测，DSH临时目录清理及计量待真实核查，当前仅合成测试范围，不开放真人原文。窗口新增--native-approved显式模式，默认不变；需要受信审批，未创建。
+- 本轮实际只读魔搭额度GET HTTP200、balance_verified=true、按既有保守26单位门槛足够；0推理。公开公告https://modelscope.cn/posts/435591 与 https://ai.zhidemai.com/haina-platform/discount_search_pro 索引可证明积分试用、好价检索用途，全文/具体条款尚未取证；未把账户余额或第三方教程视为数据条款。真实调用启动检查退出2（native_business_approval_missing_or_invalid），没有新model reservation或live-query reservation。此次额度只读核查不代表后续额度仍有效，调用时重核。三条历史预算保持原样。
+- P03：dynamic_discovery.inspect新增可选transient模式，复用全量分类及安全链接审查，原始候选标题/URL只在会话内，不进计数日志；默认仍仅计数。live_search只在当次完整扫描与真实独立见证成立时返回待核线索，窗口展示前5条、其余计数（全量均审查），无候选明示无项；未核身份/报价不能推荐，不自动导航。该正向HTTP/见证及详情核验未实际运行；受信宿主审批/见证不是独立身份认证替代。
+- 实测Windows agent：native-business-regression.log 23/23；native-business-discovery-retest.log 12/12（含新伪造实时回执拒绝与会话内候选不升级，复用测试有重叠不可相加为35独立项）；native-business-window-smoke.log普通空白窗口离线复验exit0；--native-approved缺许可明确拒绝exit2，未触发任何新预约。0新外部推理/真实商品查询/详情访问/交易，未提交推送。全量历史FAIL、真实多轮、同次见证、地区有效价、真人及独立评估仍未关闭。
+
+## 2026-12-10 增量续办09｜负责人要求直接验证
+- 当前代码实跑：python3 native_reply_replay.py --window，使用已核历史原生真实模型回复进入Windows普通窗口，exit0；空白入口、动态选项、自由文本等价、撤回均通过（direct-verification-native-replay.log）。属于历史回复回放，0新推理，不算实时自动模型PASS。
+- Windows agent组合业务验证 test_business_chain/test_search_binding/test_dynamic_discovery：业务链6项、搜索绑定2项已明确ok；第9项运行中45秒超时，剩余未确认（direct-verification-business.log）。非全量通过，不重试扩大模拟测试。
+- 当前窗口 --native-approved 实际启动exit2，明确缺合成会话审批（direct-verification-native-start.log）。SQLite只读核查历史预约合计3；native-business-approval.json不存在，live-query-approval-*.json及live-query-reservation-*.json均0。重新查平台官方API/魔粒公开说明，确认开放测试及调用方式，未取得具体数据留存与当前海纳免费余量、实际计量和独立现场见证证据。0新真实推理、0真实海纳请求、0交易/费用。不能将负责人“直接验证”视为已核实外部条款或独立见证；保持冻结条件。
+- 本轮未改业务代码。下一实测节点是取得符合原合同的具体调用材料，执行一条当前会话真实模型请求及一条同次见证海纳查询；若负责人/评估者决定调整验收/授权条件，应显式修订冻结而非执行者自行放宽。仍PARTIAL，未提交推送。
+
+## 2026-12-10 续办10｜负责人调整为有限真实功能验证
+- 负责人03:13:15Z明确批准调整、尽快实际验证；按此前明确建议，只使用虚构购物需求及既有免费测试能力，独立见证和生产级治理/验收后置。原冻结及历史失败保留，不把本次有限功能测试标正式验收，不扩展支付/交易、真人数据、付费或其他包额度。不伪造独立见证或当前账单。海纳官网 https://ai.zhidemai.com/ 与好价Pro文档 https://ai.zhidemai.com/haina-platform/discount_search_pro 证实免费测试入口与商品词接口。历史12月6日免费余量29992、计费0；今日海纳实际结算未核，成本风险以负责人有限测试授权及已有试用账号约束，一次一个请求、总计2次，不自动重试。魔搭原生既有免费路由在实际推理前只读额度核验。
+- P03真实业务：新增owner_functional_pilot.py，ModelUnified确认虚构需求→专业研究→SearchPlan→request_body→已有海纳真实HTTP适配器→全量扫描。两个实际打印机预约均消耗，分别live-query-reservation-1.json/2.json，同批计数结果 owner-functional-query-results.jsonl。第一次“家用打印机 黑白打印需求 预算上限1000元”HTTP200/error_code0/0条；第二次“黑白打印机”HTTP200/error_code0/20条，20/20审查、8条京东待核原生详情路径、9条非批准平台、2条链接不合规、1条配件或商品状态不明；20条有价格字段。原始商品未落盘，无独立见证、无详情或地区成交价核验、无正式推荐。两次为各自独立请求与策略，不伪称同一响应；没有第三次真实查询。结算未核，不保证实际账单0元；未主动开通付费。
+- 依据实际对比，research_dynamic.py、unified.py新增category_discovery查询策略，预算及功能保留在确认需求中供后续本地证据核查；window.py默认用商品词发现策略（不是固定SKU）。Windows原生空白入口smoke exit0，owner-functional-window-smoke.log。原有约束拼接策略保留。尚未实际用真人窗口执行查询、尚未验证最终筛选/地区报价/真人点击。
+- P02：新增owner_native_functional_pilot.py，按负责人实际调整记录精确合成请求审批（未独立审核；完整数据条款未核）；既有native_business_provider原生headless实际调用魔搭Qwen/Qwen3.8-Flash-Next一次，单请求hook=1/claim=true/0工具，输入972、输出4096、合计5068 tokens，exit1，未完成结构化输出、未进入业务状态。native-business-results.jsonl与owner-native-functional-result.jsonl；同一预算库新预约1，历史3+本次1=4，失败保留，业务流程BLOCKED不重置、不自动重试。清理未确认，发现本轮生成的shopping-native-preflight-dm25g2jk目录含1个会话归档，仅合成输入，禁止提交/外传；需受控清理。后续应控制推理预算/结构化输出、原生临时归档清理后再按剩余额度新授权验证；不再以调用未发出作为阻塞理由。
+- 本轮真实商品请求2、真实模型推理1；实际商品检索能力已实测，模型业务成功、多轮联合、商品身份/报价、正式独立验收仍PARTIAL。未下单、未支付、未提交/推送。
+
+## 2026-12-10 续办11｜真实模型业务确认成功（16:21补记，核对原始计数回执）
+- 03:22:44Z负责人要求继续有限真实验证。直接关闭思考配置装配通过，但真实原生调用返回error、exit1、usage0，具体服务端原因未核；保留旧失败。恢复既有供应商参数并精简提示词，输出上限8192，系统临时目录；两次真实结构化回复成功（531/1414/1945与542/5716/6258 tokens，exit0、单请求claim、0工具、临时目录清理成功）。首次确认后状态空，原回复未留存，不能断言具体原因；修复用途原话与模型概括误冲突，专项通过。第二次合成输入真实提取6个字段，测试脚本确认后预算1000、月20页、河南、黑白、品类及用途入同一Session，无冲突；research生成“黑白打印机”计划且预算仍保留，functional_pass=true。不是同一会话连续多轮真实推理或真人确认。
+- 直接复核native-business-results.jsonl、owner-native-functional-result.jsonl、owner-native-final-regression.log和SQLite：历史预约7（含失败/未知），short-pilot两阶段COMPLETE，最终Windows专项25/25。两次海纳预约已用，上一轮同词返回20条/8待核京东线索，不可用不同query_id旧响应冒充本次实时搜索；本轮未新增海纳请求。当前海纳实际账单、同一会话搜索、详情/地区报价、普通窗口真实连续多轮、真人及独立验收仍待闭环。历史残留合成会话归档需受控清理；不得提交或外传。原冻结和历史工程FAIL保留。
+- 16:21负责人要求将下一步写入文档供评估者评估。新增 EVALUATOR_HANDOFF_20261210.md：统一真实入口→动态多轮研究→同任务真实搜索/筛选/核验→真人及陌生品类迁移。建议与待确认授权/验收边界独立列明，非新执行包/冻结或调用许可；本次交接只写文档，未新增模型/商品调用、未提交推送。

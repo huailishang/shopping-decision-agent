@@ -1,0 +1,47 @@
+{
+  "as_of": "2026-12-12",
+  "purpose": "manufacturer research clues only; no listing identity or purchase evidence; snippets verified by public search; independent review pending",
+  "candidates": [
+    {
+      "row": 12,
+      "brand": "pantum",
+      "token": "P2206W",
+      "candidate_model": "P2206W",
+      "source": "https://www.pantum.cn/product-center/1487013992685445121.html",
+      "source_kind": "manufacturer_document",
+      "fact": "黑白激光单功能打印机；支持Wi-Fi热点与手机直连",
+      "ambiguity": "另有青春版，需核具体销售配置",
+      "alternate_source": "https://www.pantum.cn/product-center/1487014216300568578.html"
+    },
+    {
+      "row": 9,
+      "brand": "hp",
+      "token": "M126NW",
+      "candidate_model": "M126nw",
+      "source": "https://support.hp.com/cn-zh/product/product-specs/hp-laserjet-pro-100-multifunction-printer-series/model/5303411",
+      "source_kind": "manufacturer_document",
+      "fact": "HP LaserJet Pro M126nw 多功能激光产品的官方规格页存在；印量建议不能当最低使用门槛",
+      "ambiguity": "具体SKU、配置与价格未核"
+    },
+    {
+      "row": 17,
+      "brand": "brother",
+      "token": "L2648DW",
+      "candidate_model": "DCP-L2648DW",
+      "source": "https://www.brother.cn/printer/fb/dcp-l2648dw",
+      "source_kind": "manufacturer_document",
+      "fact": "厂商该型号页面说明支持兄弟畅享印小程序远程打印",
+      "ambiguity": "原商品线索只有后缀；需确认完整型号及是否为该商品"
+    },
+    {
+      "row": 19,
+      "brand": "deli",
+      "token": "P3400DN",
+      "candidate_model": "P3400DN",
+      "source": "https://mall.icw.buaa.edu.cn/SzhtShop/detail/jd/100302502705",
+      "source_kind": "other_catalogue",
+      "fact": "公开采购平台有同型号黑白激光打印机线索",
+      "ambiguity": "尚未获得厂商规格，不能当官方事实"
+    }
+  ]
+}

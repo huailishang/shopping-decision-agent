@@ -7,10 +7,11 @@ from queue import SimpleQueue,Empty
 from model_session import ModelUnified
 from turn_dispatch import TurnDispatch
 from search_binding import prepare, is_current, retire
+from dynamic_discovery import research_priority, describe_research_task
 from guided_session import NAMES, display
 LABEL={**NAMES,'delivery_region':'收货地','budget_scope':'预算口径','wechat_workflow':'微信方式','accepts_initial_setup':'首次设置'}
 def name(k):return LABEL.get(k,k)
-def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_source='synthetic_fixture',search_permissions=None,session_task=None,offline_scan=None):
+def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_source='synthetic_fixture',search_permissions=None,session_task=None,offline_scan=None,research_consumer=None,detail_consumer=None):
     u=ModelUnified();u.query_mode='category_discovery'
     if replay is not None:u.task=replay["request"]["task_id"]
     if session_task is not None:u.task=session_task
@@ -98,6 +99,11 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_sour
                     result['status']='OFFLINE_FIXTURE_ONLY'
                 else:
                     result=execute(snapshot,envelope,cancelled=cancel.is_set,**search_permissions)
+                if research_consumer is not None and not cancel.is_set() and result.get('status') in ('OFFLINE_FIXTURE_ONLY','LIVE_SCAN_WITNESSED'):
+                    result['transient_leads']=research_consumer(snapshot,envelope,result.get('transient_leads',[]))
+                # Explicitly injected candidate observer; default production route is unchanged.
+                if detail_consumer is not None and not cancel.is_set() and result.get('status')=='OFFLINE_FIXTURE_ONLY':
+                    result['transient_leads']=detail_consumer(snapshot,envelope,result.get('transient_leads',[]))
             except Exception as exc:
                 result={'status':'LIVE_OUTCOME_UNKNOWN','error_type':type(exc).__name__}
             search_results.put((envelope,result))
@@ -124,6 +130,21 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_sour
             for k,label in (('required_met','历史资料符合'),('required_failed','资料冲突待核'),('required_unknown','资料未知')):
                 lines+='\n'+label+'：'+('、'.join(hint[k]) or '无')
             if hint.get('detail_stale'):lines+='\n型号详情已过期，不能据此判断当前商品。'
+        task=review.get('research_task',{})
+        if task:
+            lines+='\n下一步：'+describe_research_task(task)
+            if task.get('model_clues'):lines+='\n型号线索：'+'、'.join(task['model_clues'])
+            if task.get('research_topics'):lines+='\n待研究：'+'、'.join(task['research_topics'])
+        candidate=review.get('candidate_research')
+        if candidate:
+            lines+='\n新增型号研究候选（待审、非同SKU证明）：'+candidate['model_id']
+            lines+='\n资料符合：'+('、'.join(candidate['required_met']) or '无')
+            lines+='\n资料未知：'+('、'.join(candidate['required_unknown']) or '无')
+            lines+='\n资料冲突：'+('、'.join(candidate['required_failed']) or '无')
+            lines+='\n厂商来源：'+candidate['source_url']
+        sale=review.get('synthetic_sale_candidate')
+        if sale:
+            lines+='\n合成销售详情回放（非真实访问或价格）：'+sale['display']
         quote=review.get('quote_assessment',{})
         if quote.get('within_budget') is None:lines+='\n真实到手价及预算匹配未核实。'
         put(out,'待核项目（未访问、非推荐）\n'+str(lead.get('title'))+'\n'+lines+'\n需另核原生SKU、配置、硬条件、地区总价及库存；当前无详情访问授权。')
@@ -193,8 +214,9 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_sour
             if search_result and search_result.get('status') in ('LIVE_SCAN_WITNESSED','OFFLINE_FIXTURE_ONLY'):
                 leads=search_result.get('transient_leads',[])
                 if leads:
-                    binding_label+=('\n合成测试线索（非真实商品）：\n' if search_result.get('status')=='OFFLINE_FIXTURE_ONLY' else '\n本次实际检索待核线索（不是推荐）：\n')+'\n'.join(str(x['title'])+'｜'+('原生详情路径待核' if x['native_detail_route'] else '跳转路径待核') for x in leads[:5])
-                    if len(leads)>5:binding_label+='\n其余 '+str(len(leads)-5)+' 条亦已审查；待核。'
+                    ordered=sorted(leads,key=lambda x:research_priority(x.get('constraint_review',{}).get('research_task',{})))
+                    binding_label+='\n结论：暂不能推荐；以下是研究核验顺序，不是购买排名。'
+                    binding_label+=('\n合成测试线索（非真实商品）：\n' if search_result.get('status')=='OFFLINE_FIXTURE_ONLY' else '\n本次实际检索待核线索（不是推荐）：\n')+'\n'.join(str(x['title'])+'｜'+describe_research_task(x.get('constraint_review',{}).get('research_task',{})) for x in ordered)
                 else:binding_label+='\n本次无合格检索线索；不使用旧商品填充。'
 
             put(out,'已有专业资料支持的型号（非在售商品）\n'+'\n'.join(r['model_id']+'：'+r['status'] for r in rows)+'\n\n本次需求驱动的专业判断\n'+research_lines+'\n\n本次搜索计划\n'+p['query']+'\n预算/收货条件待核：'+('、'.join(name(k) for k in p['missing_sale_fields']) or '无显式缺项')+'\n\n'+binding_label+'。仅报告搜索状态和线索；未核验商品不推荐、不下单。')
@@ -243,6 +265,13 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_sour
                     assert search_result['actual_queries']==0 and not search_result['recommendation_allowed']
                     next(w for w in choices.winfo_children() if w.cget('text')=='查看待核项目（不访问）').invoke()
                     assert '未访问、非推荐' in out.get('1.0','end')
+                    if research_consumer is not None:
+                        assert '新增型号研究候选' in out.get('1.0','end')
+                        assert '厂商来源：' in out.get('1.0','end')
+                    if detail_consumer is not None:
+                        assert '合成销售详情回放' in out.get('1.0','end')
+                        assert '非到手价' in out.get('1.0','end')
+                        assert '暂不推荐购买' in out.get('1.0','end')
                     print('joint_window=True same_task=True simulated_search=True detail_preview=True external_actions=0')
                 act('结束');assert u.withdrawn and search_envelope is None
                 print('automatic_window_seam=True first_and_followup=True button_path=True withdrawal=True external_actions=0')
@@ -258,7 +287,28 @@ def gui(smoke=False,replay=None,provider=None,dispatch_smoke=False,expected_sour
                 assert selected['label'] in buttons
                 val.set(selected['label']);submit()
                 assert u.s.view()['confirmed']['needs_color'] is False
-                act('结束');assert u.withdrawn and u.plan() is None
+                if offline_scan is not None:
+                    act('河南');assert u.s.view()['confirmed']['device_deployment_region']=='河南'
+                    act('每月20页');assert u.s.view()['confirmed']['monthly_pages_range']==[20,20]
+                    q=u.question;assert q and q['action']=='research',q
+                    research(q);assert is_current(u,search_envelope)
+                    next(w for w in choices.winfo_children() if w.cget('text')=='离线模拟搜索').invoke()
+                    deadline=time.monotonic()+60
+                    while search_inflight is not None and time.monotonic()<deadline:
+                        root.update();time.sleep(.02)
+                    assert search_inflight is None and search_result['status']=='OFFLINE_FIXTURE_ONLY'
+                    assert search_result['actual_queries']==0 and not search_result['recommendation_allowed']
+                    next(w for w in choices.winfo_children() if w.cget('text')=='查看待核项目（不访问）').invoke()
+                    assert '未访问、非推荐' in out.get('1.0','end')
+                    if research_consumer is not None:
+                        assert '新增型号研究候选' in out.get('1.0','end')
+                        assert '厂商来源：' in out.get('1.0','end')
+                    if detail_consumer is not None:
+                        assert '合成销售详情回放' in out.get('1.0','end')
+                        assert '非到手价' in out.get('1.0','end')
+                        assert '暂不推荐购买' in out.get('1.0','end')
+                    print('historical_native_reply_window=True same_task=True research=True simulated_search=True detail_preview=True external_actions=0')
+                act('结束');assert u.withdrawn and u.plan() is None and search_envelope is None
                 print('native_reply_replay_window=True blank=True dynamic_options_visible=True free_text_equivalent=True withdrawal=True external_actions=0')
                 return
             act('想买家用黑白打印机，预算一千块以内，每月20页，实际在河南使用')

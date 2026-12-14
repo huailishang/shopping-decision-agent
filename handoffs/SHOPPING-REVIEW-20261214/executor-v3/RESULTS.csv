@@ -1,0 +1,5 @@
+阶段,仓库,版本,原P,AC,VP,证据类型,输入摘要,命令,预期,实测,退出码,请求数,扣账,交易数,首败与修复,产物路径,SHA256,状态,剩余阻塞
+"B","shopping","v3","原包B","增量","未执行","离线","review-v2","pytest test_research_v3.py","拒绝过期与替换","通过","0","0","0","0","原反例已复现后修复","test-run.json","85c70b19716461dd7267f07d91cdae5024812ff2b5d035708036c5bbf370debe","PASS","可信宿主接线"
+"C","shopping","v3","原包C","增量","未执行","离线","review-v2","pytest test_research_v3.py test_existing_gate.py","跨计划拒绝及末额唯一","通过","0","0","0","0","原门禁复用","test-run.json","85c70b19716461dd7267f07d91cdae5024812ff2b5d035708036c5bbf370debe","PASS","真实发送仍阻断"
+"D/E","shopping","v3","原包D/E","增量","未执行","合成","冻结目录","fixture result","澄清与偏好可溯源","通过","0","0","0","0","澄清与偏好证据补齐","fixture-result.json","5cad3a0e11fb92f6b9ef9e542cb28cf878e8a336e30ea26cfe97d0dc7a5e88ed","PASS","真实报价及评测未验证"
+"F","shopping","v3","原包F","正式准入","未执行","正式联合","原执行包","未执行","同宿主联合","未执行","","0","0","0","无授权","REPORT.md","0fb1ddbe271f69bb17ddad66cfc0d4dee56fcc481a4f381e289f4775ca3dd0f5","BLOCKED","N04禁装载/原生发送未准入"

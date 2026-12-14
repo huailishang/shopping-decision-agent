@@ -1,0 +1,38 @@
+{
+  "schema": "shopping-intent-candidate/1",
+  "status": "LOCAL_SYNTHETIC_CONSUMER_PASS_FORMAL_BLOCKED",
+  "head": "78aa38bc9c152a447c2f301adc628b6fdcc76e90",
+  "files": {
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/intent_research_consumer.py": "9d7df2e1150c8d7fc2600d7da2abbe6f2e9ed204118fff88afd739fd31b2d6bd",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/intent_research_joint_fixture.py": "1c9270d4c9cbbf479ff9fed592aae3741378d8e5125d486b1371d7fa91a4fd05",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/test_intent_research_consumer.py": "d439ffc45b1be43ef3ccfa005c2b00509ae8d2115a5170c7eb1f3be61a8bbdcf",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/intent-research-joint-receipt-20261214.json": "e805ee4567fc53f84d5fba30a955b44c0a5616499b665546fc3a4d447020d05c",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/manufacturer_candidate_20261214.json": "40399dbf44fe5a35e60b7e82fb78823d5f8d1aefb0840cf95114987695e41f67",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/multi_source_candidate.py": "163fbf853f37ad8ae4b33041a60dacbab06c09626a1af437a11c33ba684f9362",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/capability_registry.json": "282e9fed8d3144a50e9890f80c209b2b84420501a46d20a9dd9efaa57c808421",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/independent_product_research.py": "fb2084395f383b5a672dcbbc83452c364cc5ee31d5221ad6e9762ce365cf747c",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/independent_live_research.py": "21e4ec5a6473f344cc02d2e9668fea37911582a703b4e7ed1ff5c7e8454ea8e0",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/joint_live_capture.cjs": "5a0ae2984e7d5bbe96e75b80f8346106f7e1a6f0fa711fc1d19c9ef4b14b5901",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/joint_live_candidate.py": "e3185e75f4358a22340fca1cf265ee76e34f8935c25d3a20a0d0caa5269a9995",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/window.py": "2c4006220a8afee210fb891133111541d7e35418d1a4573b2d4d805ce21573bd",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/dynamic_discovery.py": "dbb1fcb530d68687eacab64eb41582d249e58a5cf367f974bf31b6a6c8df5c4a",
+    "handoffs/evaluator_executor/SHOPPING-DYNAMIC-E2E-20261209/native_business_provider.py": "1da663069c40fb852f6af0bfc19cd2847c91cdfae4c85b5bd1a017c77c4a0925",
+    "shopping_decision/contracts.py": "fe603a35acdae3b924aa13f7917eb6b62b45d4f0f836eb67bcdf2aeb5d90c8a7",
+    "shopping_decision/printer_conditions.py": "56d8601411b554167d247745a9b3dcc6923cf193b3550634c96dd9168f3ae220",
+    "shopping_decision/product_compare.py": "6470ea1a6c4b0b5b53ef306a79ba9e1177590b4bec7b2d73223ef93046044427",
+    "shopping_decision/research_router.py": "838ce6f42452d4a07d848f74c332d14c9ff295bf1b74d8654b3b50c03b576ac2",
+    "shopping_decision/retail.py": "ba97094acaf5c26c00fd123eb5bec271c5a3668ef31ebff418e7079ee18adf9a"
+  },
+  "upstream_readonly": {
+    "../intent-demand-lab/intent_demand/handoff.py": "2d06b0d333ce48c101cb828d39f5eb3a7acfef6566423c58f4bc8a162e2fe60f",
+    "../intent-demand-lab/intent_demand/vertical.py": "4f29c9df51ca0b865194b2d9ce701c0c1fce9f97f17354fbe7b82311abc8121a",
+    "../intent-demand-lab/intent_demand/context.py": "3cd8560b7490c2898f1a53fd6f71f410d33c3e1f6be5dd2a8eaab50926280dc3",
+    "../intent-demand-lab/intent_demand/priority.py": "d8cc1f28a46c2f2e6e8a909d8fb512bc15df9c048749da9e0553d6348eaa56a4"
+  },
+  "tests_passed": 127,
+  "production_enabled": false,
+  "model_calls": 0,
+  "api_calls": 0,
+  "payment_handoff_allowed": false,
+  "formal_freeze_changed": false
+}

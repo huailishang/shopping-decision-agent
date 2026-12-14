@@ -1,0 +1,316 @@
+{
+  "status": "PASS",
+  "snapshot_sha256": "eb9d790ea76fce4eb0f2967f4ed69e02c3c14f59633cda94ba39d2843fa546e4",
+  "new_haina_calls": 0,
+  "new_model_calls": 0,
+  "queue_size": 11,
+  "action_counts": {
+    "verify_listing_and_quote": 1,
+    "review_manufacturer_candidate_and_verify_listing": 3,
+    "extract_exact_model_from_listing": 6,
+    "research_model_identity_and_manufacturer": 1
+  },
+  "price_priority_counts": {
+    "price_needs_verification": 7,
+    "over_budget_hint_only": 4
+  },
+  "manufacturer_candidates": 3,
+  "existing_router_plan": {
+    "category": "printer",
+    "stage": "checkout",
+    "status": "live_verification",
+    "reusable_ids": [],
+    "missing_topics": [
+      "category_map",
+      "decision_factors",
+      "exceptions",
+      "model_specs",
+      "independent_comparison"
+    ],
+    "recheck_ids": [],
+    "live_check_topics": [
+      "live_price",
+      "availability",
+      "seller_terms"
+    ],
+    "source_routes": [
+      [
+        "category_map",
+        [
+          "standard_register",
+          "manufacturer_document",
+          "technical_reference"
+        ]
+      ],
+      [
+        "decision_factors",
+        [
+          "consumer_comparison",
+          "independent_laboratory",
+          "standard_register"
+        ]
+      ],
+      [
+        "exceptions",
+        [
+          "consumer_comparison",
+          "manufacturer_document",
+          "repair_and_user_feedback"
+        ]
+      ],
+      [
+        "model_specs",
+        [
+          "manufacturer_document",
+          "authorized_catalogue"
+        ]
+      ],
+      [
+        "independent_comparison",
+        [
+          "consumer_comparison",
+          "independent_laboratory"
+        ]
+      ],
+      [
+        "live_price",
+        [
+          "authorized_catalogue"
+        ]
+      ],
+      [
+        "availability",
+        [
+          "authorized_catalogue"
+        ]
+      ],
+      [
+        "seller_terms",
+        [
+          "authorized_catalogue",
+          "seller_official_policy"
+        ]
+      ]
+    ],
+    "limitations": [
+      "\u7f3a\u5c11\u53ef\u590d\u7528\u7684\u5df2\u6838\u67e5\u8bc1\u636e\uff1a\u53ea\u7ed9\u7814\u7a76\u65b9\u5411\uff0c\u4e0d\u7ed9\u54c1\u724c/\u6280\u672f\u8def\u7ebf\u7ed3\u8bba\u3002",
+      "\u5b9e\u65f6\u4ef7\u683c\u3001\u5e93\u5b58\u548c\u5546\u5bb6\u6761\u4ef6\u5fc5\u987b\u7531\u6388\u6743\u7684\u5f53\u524d\u6765\u6e90\u6838\u9a8c\uff1b\u672c\u89c4\u5212\u5668\u4e0d\u4f1a\u4e0b\u5355\u3002",
+      "\u5df2\u6807\u8bb0reviewed\u53ea\u662f\u8f93\u5165\u5143\u6570\u636e\uff0c\u5fc5\u987b\u7531\u72ec\u7acb\u8bc1\u636e\u5ba1\u67e5\u6d41\u7a0b\u4fdd\u8bc1\u5176\u771f\u5b9e\u6027\u3001\u8303\u56f4\u53ca\u6388\u6743\u3002"
+    ]
+  },
+  "queue": [
+    {
+      "row": 10,
+      "brand_hints": [
+        "brother"
+      ],
+      "known_model_hint": "HL-L1238W",
+      "model_token_hints": [
+        "L1238W"
+      ],
+      "research_candidate": null,
+      "next_action": "verify_listing_and_quote",
+      "price_priority": "price_needs_verification",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 12,
+      "brand_hints": [
+        "pantum"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [
+        "P2206W"
+      ],
+      "research_candidate": {
+        "row": 12,
+        "brand": "pantum",
+        "token": "P2206W",
+        "candidate_model": "P2206W",
+        "source": "https://www.pantum.cn/product-center/1487013992685445121.html",
+        "source_kind": "manufacturer_document",
+        "fact": "\u9ed1\u767d\u6fc0\u5149\u5355\u529f\u80fd\u6253\u5370\u673a\uff1b\u652f\u6301Wi-Fi\u70ed\u70b9\u4e0e\u624b\u673a\u76f4\u8fde",
+        "ambiguity": "\u53e6\u6709\u9752\u6625\u7248\uff0c\u9700\u6838\u5177\u4f53\u9500\u552e\u914d\u7f6e",
+        "alternate_source": "https://www.pantum.cn/product-center/1487014216300568578.html"
+      },
+      "next_action": "review_manufacturer_candidate_and_verify_listing",
+      "price_priority": "price_needs_verification",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 2,
+      "brand_hints": [
+        "pantum"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [],
+      "research_candidate": null,
+      "next_action": "extract_exact_model_from_listing",
+      "price_priority": "price_needs_verification",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 5,
+      "brand_hints": [
+        "pantum"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [],
+      "research_candidate": null,
+      "next_action": "extract_exact_model_from_listing",
+      "price_priority": "price_needs_verification",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 7,
+      "brand_hints": [
+        "hp"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [],
+      "research_candidate": null,
+      "next_action": "extract_exact_model_from_listing",
+      "price_priority": "price_needs_verification",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 8,
+      "brand_hints": [
+        "hp"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [],
+      "research_candidate": null,
+      "next_action": "extract_exact_model_from_listing",
+      "price_priority": "price_needs_verification",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 13,
+      "brand_hints": [
+        "lenovo"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [],
+      "research_candidate": null,
+      "next_action": "extract_exact_model_from_listing",
+      "price_priority": "price_needs_verification",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 9,
+      "brand_hints": [
+        "hp"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [
+        "M126NW"
+      ],
+      "research_candidate": {
+        "row": 9,
+        "brand": "hp",
+        "token": "M126NW",
+        "candidate_model": "M126nw",
+        "source": "https://support.hp.com/cn-zh/product/product-specs/hp-laserjet-pro-100-multifunction-printer-series/model/5303411",
+        "source_kind": "manufacturer_document",
+        "fact": "HP LaserJet Pro M126nw \u591a\u529f\u80fd\u6fc0\u5149\u4ea7\u54c1\u7684\u5b98\u65b9\u89c4\u683c\u9875\u5b58\u5728\uff1b\u5370\u91cf\u5efa\u8bae\u4e0d\u80fd\u5f53\u6700\u4f4e\u4f7f\u7528\u95e8\u69db",
+        "ambiguity": "\u5177\u4f53SKU\u3001\u914d\u7f6e\u4e0e\u4ef7\u683c\u672a\u6838"
+      },
+      "next_action": "review_manufacturer_candidate_and_verify_listing",
+      "price_priority": "over_budget_hint_only",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 17,
+      "brand_hints": [
+        "brother"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [
+        "L2648DW"
+      ],
+      "research_candidate": {
+        "row": 17,
+        "brand": "brother",
+        "token": "L2648DW",
+        "candidate_model": "DCP-L2648DW",
+        "source": "https://www.brother.cn/printer/fb/dcp-l2648dw",
+        "source_kind": "manufacturer_document",
+        "fact": "\u5382\u5546\u8be5\u578b\u53f7\u9875\u9762\u8bf4\u660e\u652f\u6301\u5144\u5f1f\u7545\u4eab\u5370\u5c0f\u7a0b\u5e8f\u8fdc\u7a0b\u6253\u5370",
+        "ambiguity": "\u539f\u5546\u54c1\u7ebf\u7d22\u53ea\u6709\u540e\u7f00\uff1b\u9700\u786e\u8ba4\u5b8c\u6574\u578b\u53f7\u53ca\u662f\u5426\u4e3a\u8be5\u5546\u54c1"
+      },
+      "next_action": "review_manufacturer_candidate_and_verify_listing",
+      "price_priority": "over_budget_hint_only",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 19,
+      "brand_hints": [
+        "deli"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [
+        "P3400DN"
+      ],
+      "research_candidate": {
+        "row": 19,
+        "brand": "deli",
+        "token": "P3400DN",
+        "candidate_model": "P3400DN",
+        "source": "https://mall.icw.buaa.edu.cn/SzhtShop/detail/jd/100302502705",
+        "source_kind": "other_catalogue",
+        "fact": "\u516c\u5f00\u91c7\u8d2d\u5e73\u53f0\u6709\u540c\u578b\u53f7\u9ed1\u767d\u6fc0\u5149\u6253\u5370\u673a\u7ebf\u7d22",
+        "ambiguity": "\u5c1a\u672a\u83b7\u5f97\u5382\u5546\u89c4\u683c\uff0c\u4e0d\u80fd\u5f53\u5b98\u65b9\u4e8b\u5b9e"
+      },
+      "next_action": "research_model_identity_and_manufacturer",
+      "price_priority": "over_budget_hint_only",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    },
+    {
+      "row": 18,
+      "brand_hints": [
+        "pantum"
+      ],
+      "known_model_hint": null,
+      "model_token_hints": [],
+      "research_candidate": null,
+      "next_action": "extract_exact_model_from_listing",
+      "price_priority": "over_budget_hint_only",
+      "quote_status": "unverified_no_authorized_live_quote",
+      "within_budget": null,
+      "identity_verified": false,
+      "recommendation_allowed": false
+    }
+  ],
+  "recommendation_allowed": false
+}

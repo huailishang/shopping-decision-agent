@@ -1,0 +1,183 @@
+{
+  "at": "2026-12-14T06:15:14.397806+00:00",
+  "status": "candidate_only",
+  "purchase_allowed": false,
+  "calls": [
+    {
+      "source": "haojingke",
+      "sample": "brother",
+      "at": "2026-12-14T06:15:14.852Z",
+      "business_attempted": true,
+      "endpoint": "pdd/goodslist",
+      "http": 200,
+      "response_sha256": "67d82b0a6ab9cda78d7cfdc499dd95060a1969fcf1bff3dd502ab0d1d98fc2c6",
+      "business_code": 200,
+      "rows": 10,
+      "status": "candidate_rows"
+    },
+    {
+      "source": "yuantoutao",
+      "sample": "brother",
+      "at": "2026-12-14T06:15:16.018Z",
+      "business_attempted": true,
+      "endpoint": "cps_smart_search",
+      "http": 200,
+      "response_sha256": "9bf1b5b7f5efec8338cc4f0909e6b2eec11d206e900bae2de28cedc886fe36af",
+      "coverage": {
+        "local": 600,
+        "tb": 20,
+        "pdd": 12,
+        "jd": 0
+      },
+      "business_code": null,
+      "rows": 10,
+      "status": "candidate_rows"
+    },
+    {
+      "source": "haojingke",
+      "sample": "hp",
+      "at": "2026-12-14T06:15:26.411Z",
+      "business_attempted": true,
+      "endpoint": "pdd/goodslist",
+      "http": 200,
+      "response_sha256": "e76a1dedc626bc0a59194cfe4e2aefe3aad311ef7e5286f31c519c983589236c",
+      "business_code": 200,
+      "rows": 3,
+      "status": "candidate_rows"
+    },
+    {
+      "source": "yuantoutao",
+      "sample": "hp",
+      "at": "2026-12-14T06:15:27.436Z",
+      "business_attempted": true,
+      "endpoint": "cps_smart_search",
+      "http": 200,
+      "response_sha256": "6143cbca9d851c97d06f8aa2b999b31a3de7953739548b36b96d252d3ef20cdf",
+      "coverage": {
+        "local": 600,
+        "tb": 18,
+        "pdd": 8,
+        "jd": 0
+      },
+      "business_code": null,
+      "rows": 10,
+      "status": "candidate_rows"
+    }
+  ],
+  "capture_error": null,
+  "summaries": [
+    {
+      "source": "haojingke",
+      "sample": "brother",
+      "normalized": 10,
+      "exact_whole_candidate": 3,
+      "accessory": 0,
+      "ambiguous_variant": 0,
+      "platform_item_claims": 10,
+      "price_hints": 10,
+      "platforms": [
+        "PDD"
+      ]
+    },
+    {
+      "source": "yuantoutao",
+      "sample": "brother",
+      "normalized": 10,
+      "exact_whole_candidate": 0,
+      "accessory": 0,
+      "ambiguous_variant": 0,
+      "platform_item_claims": 0,
+      "price_hints": 10,
+      "platforms": [
+        "TAOBAO"
+      ]
+    },
+    {
+      "source": "haojingke",
+      "sample": "hp",
+      "normalized": 3,
+      "exact_whole_candidate": 2,
+      "accessory": 0,
+      "ambiguous_variant": 0,
+      "platform_item_claims": 3,
+      "price_hints": 3,
+      "platforms": [
+        "PDD"
+      ]
+    },
+    {
+      "source": "yuantoutao",
+      "sample": "hp",
+      "normalized": 10,
+      "exact_whole_candidate": 2,
+      "accessory": 1,
+      "ambiguous_variant": 1,
+      "platform_item_claims": 8,
+      "price_hints": 10,
+      "platforms": [
+        "PDD",
+        "TAOBAO"
+      ]
+    }
+  ],
+  "rejected": {},
+  "pair_counts": {
+    "same_item_candidate_only": 2,
+    "different_item": 2
+  },
+  "same_item_candidate_refs": [
+    {
+      "sample": "hp",
+      "platform": "PDD",
+      "refs": [
+        "live:21",
+        "live:25"
+      ],
+      "status": "same_item_candidate_only",
+      "sale_sku_verified": false
+    },
+    {
+      "sample": "hp",
+      "platform": "PDD",
+      "refs": [
+        "live:22",
+        "live:26"
+      ],
+      "status": "same_item_candidate_only",
+      "sale_sku_verified": false
+    }
+  ],
+  "haina_parameter_history": [
+    {
+      "sample": "brother",
+      "observed_at": "2026-11-14T02:58:44.994058+00:00",
+      "http": 200,
+      "business_code": 0,
+      "exact_requested_model": true,
+      "receipt_sha256": "ae16a57baa2b30f6bd7b35d9ef7b8247c3e602a33c97d4b35d70982a148475cb",
+      "historical_only": true
+    },
+    {
+      "sample": "hp",
+      "observed_at": "2026-11-14T02:58:35.187364+00:00",
+      "http": 200,
+      "business_code": 0,
+      "exact_requested_model": true,
+      "receipt_sha256": "2d6d927dc4dffdb7a23c96f8834c3e567130dd16211e817ecd25bef38b81664b",
+      "historical_only": true
+    }
+  ],
+  "verified_sale_sku_count": 0,
+  "quote": {
+    "status": "unverified_no_authorized_live_quote",
+    "reasons": [
+      "missing_platform_quote"
+    ],
+    "delivered_total_minor": null,
+    "within_budget": null
+  },
+  "new_model_calls": 0,
+  "formal_acceptance": false,
+  "production_enabled": false,
+  "raw_retained": false
+}

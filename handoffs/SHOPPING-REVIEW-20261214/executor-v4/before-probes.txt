@@ -1,0 +1,14 @@
+Actual command: D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe -B -X utf8 handoffs/SHOPPING-REVIEW-20261214/review-v3/probes.py
+exit=0; durationMs=1670; stderr empty. Copied from tool stdout, not a new run.
+archive bundle/proposal/validation True True True
+questions ['wechat_workflow', 'budget_scope', 'delivery_region']
+exact cached replay accepted
+same result True same ID True changed evidence keys ['evaluated_at']
+recomputed with prior rejected PermissionError operation conflict
+clock +0,+20,+2,+1,+1 accepted
+new expiry rejected ValueError fresh evidence expired; recompute
+legacy expiry same trusted artifact accepted
+receipt schema shopping-research-receipt/2
+blank region decision defer_purchase []
+missing budget and currency [('wechat_workflow', '微信打印必须采用哪种方式：微信小程序直接打印，还是文件转存到厂商App后打印？'), ('delivery_region', '请确认收货地区（省市区即可，不需要详细地址），用于核对库存和运费'), ('budget_max_cny', '请确认预算上限及币种。')]
+cross cutoff then rollback, delivered stale flag False

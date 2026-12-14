@@ -1,0 +1,39 @@
+{
+  "mode": "historical_live_aggregate_replay",
+  "receipt_sha256": "a77aa83e3543ff66c8063e62f82d39a1b1cc6a0ae46e9390d4ebe7b3708ee342",
+  "real_search_rows": 33,
+  "catalog_recorded_on": "2026-11-04",
+  "catalog_age_days": 40,
+  "historical_model_research": [
+    {
+      "model": "HL-L1238W",
+      "historical_required_met": [
+        "monochrome_print",
+        "wechat_miniprogram"
+      ],
+      "current_required_unknown": [
+        "monochrome_print",
+        "wechat_miniprogram"
+      ],
+      "budget_status": "unverified_no_authorized_live_quote"
+    }
+  ],
+  "missing_catalog_models": [
+    "M232DW"
+  ],
+  "research_candidate_counts_by_sample": {
+    "brother": 3,
+    "hp": 4
+  },
+  "candidate_rows_kept": 7,
+  "optional_same_platform_pair_count": 2,
+  "relation_not_required": true,
+  "dedup_performed": false,
+  "real_row_research_replay_available": false,
+  "real_cross_platform_exact_trade_items": 0,
+  "real_functional_equivalent_pairs": 0,
+  "verified_quote_count": 0,
+  "purchase_allowed": false,
+  "new_api_calls": 0,
+  "new_model_calls": 0
+}

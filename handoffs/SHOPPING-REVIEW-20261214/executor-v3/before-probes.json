@@ -1,0 +1,15 @@
+{
+  "codexpro_tool": "bash",
+  "codexpro_title": "Bash",
+  "workspace_id": "ws_f4fc35cc6125da5edc7a788a",
+  "root": "D:\\SoftWare\\VScode\\install\\Project\\shopping-decision-agent",
+  "command": "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe -B -X utf8 handoffs/SHOPPING-REVIEW-20261214/review-v2/probes.py",
+  "cwd": ".",
+  "exitCode": 0,
+  "signal": null,
+  "durationMs": 2022,
+  "stdout": "archived bundle True summary True\r\nflag rejected receipt keys\r\nid rejected not trusted computed result\r\nrevoked rejected request no longer current\r\nexpired rejected expired\r\nalternate plan True result changed True same ID True\r\nprior conflict rejected operation conflict\r\nsummary from first plan on alternate accepted\r\nunresolved workflow ['微信打印必须采用哪种方式：微信小程序直接打印，还是文件转存到厂商App后打印？', '预算上限指主机含运费及必要支出，还是还要包括本次额外购买的耗材？', '请确认收货地区（省市区即可，不需要详细地址），用于核对库存和运费'] [(['wechat_workflow_unconfirmed'], 'verify_configuration_and_quote'), (['auto_duplex', 'wechat_workflow_unconfirmed'], 'exclude')]\r\npreferences missing evidence [('M232dw', {'wireless'}), ('HL-L1238W', {'wireless'})]\r\nday31 fresh computation stale True old stale False old delivery accepted\r\nsplit catalog read same result True different source hash True\r\n",
+  "stderr": "",
+  "truncated": false,
+  "bash_session_id": null
+}

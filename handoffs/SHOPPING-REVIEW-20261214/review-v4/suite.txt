@@ -1,0 +1,42 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.13, pytest-9.0.3, pluggy-1.6.0 -- D:\SoftWare\Anaconda\workspace\.conda\envs\agent\python.exe
+rootdir: D:\SoftWare\VScode\install\Project\shopping-decision-agent
+collecting ... collected 35 items
+
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_new_version_and_no_old_validator PASSED [  2%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_bad_registry[request] PASSED [  5%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_bad_registry[receipt] PASSED [  8%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_bad_registry[capability] PASSED [ 11%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_bad_registry[implementation_sha256] PASSED [ 14%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_downgrade_or_unknown[shopping-research-candidate/1] PASSED [ 17%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_downgrade_or_unknown[shopping-research-candidate/2] PASSED [ 20%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_downgrade_or_unknown[shopping-research-candidate/99] PASSED [ 22%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_old_receipt_and_forged_pin PASSED [ 25%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_wrong_model_binding PASSED [ 28%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_adjacent_and_cross_cutoff_rollback[seq0] PASSED [ 31%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_adjacent_and_cross_cutoff_rollback[seq1] PASSED [ 34%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_adjacent_and_cross_cutoff_rollback[seq2] PASSED [ 37%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_exact_source_cutoff_and_ticket_cutoff PASSED [ 40%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_restart_clock_high_water_and_unavailable PASSED [ 42%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_original_recover_no_recompute_or_new_claim PASSED [ 45%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_pending_missing_original_and_revocation PASSED [ 48%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_conflicting_request_or_prior PASSED [ 51%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[   ] PASSED [ 54%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[\u6cb3\u5357\n\u5468\u53e3] PASSED [ 57%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[\u6cb3\u5357\u200b\u5468\u53e3] PASSED [ 60%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[\u672a\u77e5] PASSED [ 62%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[\u5f85\u5b9a] PASSED [ 65%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[N/A] PASSED [ 68%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[---] PASSED [ 71%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[\u7701\u5e02\u533a] PASSED [ 74%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[\u4e2d\u56fd] PASSED [ 77%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_returns_intent[\u6cb3\u5357\u7701\u9e7f\u9091\u53bf12\u53f7] PASSED [ 80%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_unknown_region_and_valid_region PASSED [ 82%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_summary_binding_and_zero_send PASSED [ 85%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_registry_changes_mid_operation PASSED [ 88%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_revoked_during_recovery PASSED [ 91%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_revoked_is_not_clarification PASSED [ 94%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_expired_is_not_clarification PASSED [ 97%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v4/test_research_v4.py::test_invalid_region_only_returns_opaque_source_ref PASSED [100%]
+
+============================= 35 passed in 2.91s ==============================

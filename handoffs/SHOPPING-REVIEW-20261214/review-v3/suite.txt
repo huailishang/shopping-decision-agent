@@ -1,0 +1,37 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.13, pytest-9.0.3, pluggy-1.6.0 -- D:\SoftWare\Anaconda\workspace\.conda\envs\agent\python.exe
+rootdir: D:\SoftWare\VScode\install\Project\shopping-decision-agent
+collecting ... collected 30 items
+
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_single_pinned_read PASSED [  3%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_changed_catalog_rejected_before_parse PASSED [  6%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_midnight_expiry_and_recompute PASSED [ 10%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_cross_midnight_during_research_blocks_delivery PASSED [ 13%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_ticket_expiry_within_operation PASSED [ 16%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_revocation_at_each_read[1] PASSED [ 20%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_revocation_at_each_read[2] PASSED [ 23%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_revocation_at_each_read[3] PASSED [ 26%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_revocation_at_each_read[4] PASSED [ 30%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_revocation_at_each_read[5] PASSED [ 33%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_delivery_revocation_and_replay PASSED [ 36%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_clock_rollback_rejected PASSED [ 40%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_alternate_plan_blocks_old_summary PASSED [ 43%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round2_binding_tamper[round] PASSED [ 46%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round2_binding_tamper[authority_digest] PASSED [ 50%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round2_binding_tamper[request_digest] PASSED [ 53%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round2_binding_tamper[plan_digest] PASSED [ 56%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round2_binding_tamper[evidence_digest] PASSED [ 60%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round2_binding_tamper[result_digest] PASSED [ 63%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round2_binding_tamper[result_id] PASSED [ 66%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round1_binding_tamper[round] PASSED [ 70%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round1_binding_tamper[authority_digest] PASSED [ 73%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_round1_binding_tamper[request_digest] PASSED [ 76%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_clarification_preserved PASSED [ 80%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_preference_match_and_counterevidence[True] PASSED [ 83%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_preference_match_and_counterevidence[False] PASSED [ 86%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_zero_send_and_no_purchase PASSED [ 90%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_research_v3.py::test_second_round_rechecks_current PASSED [ 93%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_existing_gate.py::test_missing_native_hook_blocks PASSED [ 96%]
+handoffs/SHOPPING-REVIEW-20261214/executor-v3/test_existing_gate.py::test_last_slot_race_existing_ledger PASSED [100%]
+
+============================= 30 passed in 1.77s ==============================

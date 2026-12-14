@@ -1,0 +1,150 @@
+{
+  "mode": "historical_live_aggregate_replay",
+  "sources": [
+    "haina",
+    "haojingke",
+    "yuantoutao",
+    "tky",
+    "shopme",
+    "onebound"
+  ],
+  "evidence_sha256": {
+    "haina": "fa8a03b453b6233d1500520431a51837c3f6622890e7e45525014a619a2bcb7f",
+    "haojingke": "76e3cf6e72088ed3ec88c660b245f2780592766cea129e0ff36992f7d52eac09",
+    "yuantoutao": "76e3cf6e72088ed3ec88c660b245f2780592766cea129e0ff36992f7d52eac09",
+    "tky": "cd4b8fe025981e33d37ccb59e82b1f95be20f6bd9fe42dfaff4a73f7cdefdc8a",
+    "shopme": "76e3cf6e72088ed3ec88c660b245f2780592766cea129e0ff36992f7d52eac09",
+    "onebound": "cc157f7d720ab9d5c016194ae039b54ded39deb68604ad509a3194c6b2f9d629"
+  },
+  "haina_receipt_sha256": "6196cd5a8c4d655f8f3e7edc57955b2898d72a64a47684fb3e160d0cf1653d88",
+  "research_routes": {
+    "category_map": [
+      "standard_register",
+      "manufacturer_document",
+      "technical_reference"
+    ],
+    "decision_factors": [
+      "consumer_comparison",
+      "independent_laboratory",
+      "standard_register"
+    ],
+    "exceptions": [
+      "consumer_comparison",
+      "manufacturer_document",
+      "repair_and_user_feedback"
+    ],
+    "model_specs": [
+      "manufacturer_document",
+      "authorized_catalogue"
+    ],
+    "independent_comparison": [
+      "consumer_comparison",
+      "independent_laboratory"
+    ],
+    "live_price": [
+      "authorized_catalogue"
+    ],
+    "availability": [
+      "authorized_catalogue"
+    ],
+    "seller_terms": [
+      "authorized_catalogue",
+      "seller_official_policy"
+    ]
+  },
+  "required_live_topics": [
+    "live_price",
+    "availability",
+    "seller_terms"
+  ],
+  "candidate_routes": {
+    "model_specs": {
+      "eligible": [
+        "haina"
+      ],
+      "status": "candidate_plan",
+      "execution_allowed": false
+    },
+    "printer_discovery": {
+      "eligible": [
+        "haina",
+        "haojingke",
+        "yuantoutao"
+      ],
+      "status": "candidate_plan",
+      "execution_allowed": false
+    },
+    "item_detail": {
+      "eligible": [
+        "haojingke"
+      ],
+      "status": "candidate_plan",
+      "execution_allowed": false
+    },
+    "item_identity": {
+      "eligible": [
+        "haojingke"
+      ],
+      "status": "candidate_plan",
+      "execution_allowed": false
+    },
+    "sale_spec_hint": {
+      "eligible": [
+        "haina"
+      ],
+      "status": "candidate_plan",
+      "execution_allowed": false
+    },
+    "price_hint": {
+      "eligible": [
+        "haina",
+        "haojingke",
+        "yuantoutao"
+      ],
+      "status": "candidate_plan",
+      "execution_allowed": false
+    },
+    "live_price": {
+      "eligible": [],
+      "status": "unsupported_or_authoritative_source_required",
+      "execution_allowed": false
+    },
+    "availability": {
+      "eligible": [],
+      "status": "unsupported_or_authoritative_source_required",
+      "execution_allowed": false
+    }
+  },
+  "daily_goods_route": {
+    "eligible": [
+      "tky"
+    ],
+    "status": "candidate_plan",
+    "execution_allowed": false
+  },
+  "haina_parameter_agreements": [
+    "auto_duplex",
+    "color_print",
+    "monochrome_print",
+    "wireless"
+  ],
+  "haina_sale_candidate_count": 4,
+  "haina_native_sku_candidate_count": 0,
+  "other_provider_aggregate_only": true,
+  "cross_provider_item_pairs_verified": 0,
+  "verified_sale_sku_count": 0,
+  "quote": {
+    "status": "unverified_no_authorized_live_quote",
+    "reasons": [
+      "missing_platform_quote"
+    ],
+    "delivered_total_minor": null,
+    "within_budget": null
+  },
+  "decision": "暂不推荐购买：缺少平台选中SKU、地区库存及完整实时报价。",
+  "purchase_allowed": false,
+  "new_api_calls": 0,
+  "new_model_calls": 0,
+  "transactions": 0,
+  "formal_acceptance": false
+}

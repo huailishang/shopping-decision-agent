@@ -1,0 +1,13 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.13, pytest-9.0.3, pluggy-1.6.0 -- D:\SoftWare\Anaconda\workspace\.conda\envs\agent\python.exe
+rootdir: D:\SoftWare\VScode\install\Project\shopping-decision-agent
+collecting ... collected 6 items
+
+handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/test_joint_model_host.py::HostGate::test_derives_deterministic_receipt_from_fixture PASSED [ 16%]
+handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/test_joint_model_host.py::HostGate::test_evidence_modified_rejected PASSED [ 33%]
+handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/test_joint_model_host.py::HostGate::test_missing_facts_blocks PASSED [ 50%]
+handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/test_joint_model_host.py::HostGate::test_modified_request_rejected PASSED [ 66%]
+handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/test_joint_model_host.py::HostGate::test_paid_fallback_blocks PASSED [ 83%]
+handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/test_joint_model_host.py::HostGate::test_unknown_settlement_blocks PASSED [100%]
+
+============================== 6 passed in 1.58s ==============================

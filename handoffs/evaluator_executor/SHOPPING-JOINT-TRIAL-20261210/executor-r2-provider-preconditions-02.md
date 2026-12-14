@@ -1,0 +1,7 @@
+# R2 续办｜供应商前置核查（2026-12-11）
+- 重新读取 CURRENT / OWNER_AUTHORIZATION，R2 已生效：模型8/12、搜索1/1、详情2/1，0元，未批准真人及个人内容外传。不再申请额度。
+- ModelScope 官方公告 https://modelscope.cn/posts/435591 明确魔粒可用于 API-Inference，实际消耗以具体模型详情页规则为准。模型页 https://modelscope.cn/models/Qwen/Qwen3.8-Flash-Next/summary 搜索索引确认原生 API-Inference 路由；正文访问未成功，现时具体扣减规则及免费结算未完整核实。此前 R2 余额真实 GET 返回100魔粒；本轮不重复查询。旧 native-business-short-approval*.json 的条款字段明确完整留存条款未核，旧批准与旧任务不可重用。
+- 海纳公开文档 https://ai.zhidemai.com/haina-platform/discount_search_pro 说明好价检索Pro 接口与429额度错误；首页 https://ai.zhidemai.com/ 显示免费测试接入。适用开发者协议 https://ai.zhidemai.com/legal/developer 及计费页 https://ai.zhidemai.com/haina-platform/pricing 公共网页读取未成功。12月6日历史 account-terms-preflight-20261206.json 曾实际核账户：剩余29994、6次免费、0计费；有结算延迟；开发者协议2026-12-01支持消费信息与来源链接展示、品牌归属，未明确原始响应留存。历史数值不作当前证明，旧见证记录不存在。
+- 复用已安装 OpenCLI skill，Windows 路径 D:/SoftWare/GitHubSoft/OpenCLI/install/opencli.cmd；从 WSL 通过 Windows cmd 实际运行 doctor。OpenCLI 1.7.18，Node 22.23.2，Daemon port19825 正常，Extension not connected / Connectivity failed。未重启共享 daemon，未自动登录、未打开账户或商品页。恢复 Chrome Browser Bridge 后在独占会话只读工作台核当期余额、结算时间、最大计量、共享并发，核当前开发者协议；无原始响应留存，独立见证须实际在场。
+- 本轮目录只读枚举确认新包仍无 native-approval-turn-*.json、live-query-approval-1.json。native_business_provider.py 需要精确 request digest/session_task 的可信新回执，不能用旧许可或自填条款证据。模型与搜索分别验前置，不因海纳不可用而人为阻塞满足条件的模型路径；当前模型亦缺确切计量、条款与新请求回执。
+- 新推理0、搜索0、详情访问0、费用0、交易0。无凭证读取或输出、无原始账号数据保存、无代码/测试改动、无提交推送。状态 AC-03/04/05/06 BLOCKED_PRECONDITIONS，工程测试保持 R2 已验证结果。

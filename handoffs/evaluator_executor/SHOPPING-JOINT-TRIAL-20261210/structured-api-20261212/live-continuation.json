@@ -1,0 +1,600 @@
+{
+  "at": "2026-12-12T14:03:36.991646+00:00",
+  "calls": [
+    {
+      "tool": "product_parameter_search",
+      "at": "2026-12-12T14:03:38.089928+00:00",
+      "http": 200,
+      "response_bytes": 3975,
+      "response_sha256": "56df0492b3b757f5d476a3306055278c53cdbf87905e61b010f1b305d411e956",
+      "field_paths": [
+        "error_code",
+        "error_msg",
+        "requestid",
+        "domain",
+        "data",
+        "data[].entity_name",
+        "data[].entity_parameter",
+        "data[].entity_parameter[].key",
+        "data[].entity_parameter[].value",
+        "data[].entity_parameter[].parameter_description",
+        "data[].entity_parameter[].confidence"
+      ],
+      "summary": {
+        "status": "candidate_only",
+        "business_code": 0,
+        "rows": 2,
+        "matched_entities": 2,
+        "rejection_counts": {},
+        "entity_model_diagnostics": [
+          {
+            "entity_index": 1,
+            "target_model_present": true,
+            "model_token_count": 1,
+            "brand_match": true,
+            "variant_hint": false
+          },
+          {
+            "entity_index": 2,
+            "target_model_present": true,
+            "model_token_count": 1,
+            "brand_match": true,
+            "variant_hint": false
+          }
+        ],
+        "parameter_count": 14,
+        "normalized_parameter_claims": {
+          "monochrome_print": true,
+          "color_print": false,
+          "auto_duplex": false,
+          "wireless": true
+        },
+        "parameter_conflicts": [],
+        "sale_leads": []
+      }
+    },
+    {
+      "tool": "product_sku_search",
+      "at": "2026-12-12T14:03:38.414685+00:00",
+      "http": 200,
+      "response_bytes": 26924,
+      "response_sha256": "1a27c8dff4da6d8a44fe71448da3fa9a5b6d918cdee6ed1938f422ed38968e12",
+      "field_paths": [
+        "error_code",
+        "error_msg",
+        "requestid",
+        "domain",
+        "data",
+        "data[].entity_name",
+        "data[].sku_result",
+        "data[].sku_result.spu_id",
+        "data[].sku_result.spu_name",
+        "data[].sku_result.sku_count",
+        "data[].sku_result.sku_list",
+        "data[].sku_result.sku_list[].sku_id",
+        "data[].sku_result.sku_list[].sku_axes",
+        "data[].sku_result.sku_list[].sku_axes.\u7248\u672c\u578b\u53f7",
+        "data[].sku_result.sku_list[].sku_products_count",
+        "data[].sku_result.sku_list[].sku_products",
+        "data[].sku_result.sku_list[].sku_products[].index",
+        "data[].sku_result.sku_list[].sku_products[].id",
+        "data[].sku_result.sku_list[].sku_products[].url",
+        "data[].sku_result.sku_list[].sku_products[].title",
+        "data[].sku_result.sku_list[].sku_products[].image_url",
+        "data[].sku_result.sku_list[].sku_products[].mall_name",
+        "data[].sku_result.sku_list[].sku_products[].shop_name",
+        "data[].sku_result.sku_list[].sku_products[].shop_type",
+        "data[].sku_result.sku_list[].sku_products[].sku_prop",
+        "data[].sku_result.sku_list[].sku_products[].union_spec",
+        "data[].sku_result.sku_list[].sku_products[].spec_detail",
+        "data[].sku_result.sku_list[].sku_products[].good_review_rate",
+        "data[].sku_result.sku_list[].sku_products[].month_sale",
+        "data[].sku_result.sku_list[].sku_products[].final_price"
+      ],
+      "summary": {
+        "status": "candidate_only",
+        "business_code": 0,
+        "rows": 2,
+        "matched_entities": 2,
+        "rejection_counts": {
+          "sale_candidate_not_exact_whole_device": 11
+        },
+        "entity_model_diagnostics": [
+          {
+            "entity_index": 1,
+            "target_model_present": true,
+            "model_token_count": 1,
+            "brand_match": true,
+            "variant_hint": false
+          },
+          {
+            "entity_index": 2,
+            "target_model_present": true,
+            "model_token_count": 1,
+            "brand_match": true,
+            "variant_hint": false
+          }
+        ],
+        "parameter_count": 0,
+        "normalized_parameter_claims": {},
+        "parameter_conflicts": [],
+        "sale_leads": [
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [
+              "P2206W"
+            ],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [
+              "P2206W"
+            ],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": false,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": "500_to_1000",
+            "any_price_field_present": true,
+            "eligible_research_candidate": true,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W",
+              "P2210W"
+            ],
+            "spec_tokens": [
+              "P2206W"
+            ],
+            "identity_status": "model_or_brand_unresolved",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": false,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [
+              "P2206W"
+            ],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [
+              "P2206W"
+            ],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "likely_accessory_or_consumable",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": false,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": "500_to_1000",
+            "any_price_field_present": true,
+            "eligible_research_candidate": true,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": true,
+            "spec_present": false,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": false,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": "500_to_1000",
+            "any_price_field_present": true,
+            "eligible_research_candidate": true,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": true,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "exact_model_candidate_only",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": false,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": "500_to_1000",
+            "any_price_field_present": true,
+            "eligible_research_candidate": true,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "P2206W",
+              "P2210W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "model_or_brand_unresolved",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": false,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          },
+          {
+            "model_tokens": [
+              "BP2303W",
+              "P10",
+              "P2206NW",
+              "P2206W",
+              "P2210W"
+            ],
+            "spec_tokens": [],
+            "identity_status": "model_or_brand_unresolved",
+            "kind": "printer_host_candidate",
+            "variant_ambiguous": false,
+            "used_hint": false,
+            "axes_present": true,
+            "sale_property_present": false,
+            "spec_present": true,
+            "provider_id_present": true,
+            "native_platform_sku_hash": null,
+            "price_band": null,
+            "any_price_field_present": true,
+            "eligible_research_candidate": false,
+            "platform_identity_verified": false,
+            "quote_verified": false,
+            "stock_field_present": false,
+            "promotion_field_present": false,
+            "shipping_field_present": false
+          }
+        ]
+      }
+    }
+  ],
+  "business_attempts": 2,
+  "transport_attempts": 4,
+  "raw_retained": false,
+  "browser_calls": 0,
+  "transactions": 0,
+  "formal_acceptance": false,
+  "init_http": 200,
+  "notification_http": 202,
+  "decision": {
+    "historical_search_sha256": "9a4bba0ce9679c1f9312af4a1bcce752349740c868609a246e999dd09b994302",
+    "historical_search_rows": 20,
+    "historical_matching_model_rows": 2,
+    "model_fact_comparison": {
+      "model_id": "P2206W",
+      "required_met": [
+        "monochrome_print"
+      ],
+      "required_unknown": [],
+      "required_failed": [],
+      "budget_status": "unverified_no_authorized_live_quote",
+      "live_price_cny": null
+    },
+    "sku_candidate_count": 15,
+    "price_hint_bands": {
+      "500_to_1000": 4
+    },
+    "price_hint_source": "current_mcp_candidate",
+    "historical_discount_bands": {
+      "500_to_1000": 3
+    },
+    "research_route": {
+      "action": "verify_listing_and_quote",
+      "model_clues": [
+        "P2206W"
+      ],
+      "known_model": "P2206W",
+      "research_topics": [
+        "listing_identity",
+        "live_price",
+        "availability",
+        "seller_terms"
+      ],
+      "source_routes": {
+        "live_price": [
+          "authorized_catalogue"
+        ],
+        "availability": [
+          "authorized_catalogue"
+        ],
+        "seller_terms": [
+          "authorized_catalogue",
+          "seller_official_policy"
+        ],
+        "listing_identity": [
+          "authorized_catalogue",
+          "manufacturer_document"
+        ]
+      },
+      "price_hint_status": "numeric_fields_present",
+      "required_unknown": [],
+      "required_failed": [],
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false
+    },
+    "quote_assessment": {
+      "status": "unverified_no_authorized_live_quote",
+      "reasons": [
+        "missing_platform_quote"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    },
+    "same_platform_sku_bound": false,
+    "recommendation_allowed": false,
+    "browser_calls": 0,
+    "transactions": 0,
+    "missing": [
+      "verified_platform_sku",
+      "selected_configuration",
+      "delivery_region",
+      "stock",
+      "shipping",
+      "promotion_eligibility",
+      "budget_scope"
+    ],
+    "decision": "\u6682\u4e0d\u63a8\u8350\u8d2d\u4e70\uff1a\u578b\u53f7\u7814\u7a76\u6709\u4f9d\u636e\uff0c\u9500\u552eSKU\u548c\u5b8c\u6574\u5230\u624b\u4ef7\u672a\u6838",
+    "provider_claims": {
+      "monochrome_print": true,
+      "color_print": false,
+      "auto_duplex": false,
+      "wireless": true
+    },
+    "provider_agrees_with_manufacturer": [
+      "auto_duplex",
+      "color_print",
+      "monochrome_print",
+      "wireless"
+    ],
+    "provider_conflicts_with_manufacturer": [],
+    "provider_only_unverified_claims": [],
+    "eligible_research_sale_candidates": 4,
+    "native_sku_candidate_count": 0,
+    "sale_field_coverage": {
+      "axes_present": 15,
+      "sale_property_present": 1,
+      "spec_present": 14,
+      "any_price_field_present": 15,
+      "stock_field_present": 0,
+      "promotion_field_present": 0,
+      "shipping_field_present": 0
+    }
+  }
+}

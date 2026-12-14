@@ -6,6 +6,9 @@ recommendation. The caller must separately prove permission and witness the wire
 Unknown model titles are leads for research, not verified whole printers.
 """
 from collections import Counter
+from decimal import Decimal, InvalidOperation
+from shopping_decision.model_identifiers import extract_model_tokens
+from shopping_decision.research_router import plan_research
 from copy import deepcopy
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,6 +23,71 @@ from shopping_decision.retail import assess_quote
 
 ACCESSORY=re.compile(r'墨盒|硒鼓|碳粉|墨粉|色带|粉盒|耗材|配件|维修|租赁|二手|翻新|回收|拆机')
 PRINTER=re.compile(r'打印机|一体机|printer',re.I)
+
+# Model clues are not listing identity. Reuse the supported-family parser.
+_EXTRA_MODEL=re.compile(r'(?<![A-Z0-9])(?:P|M|L|G|LBP|MF|TS|MG|XP|ET|DCP[- ]L|HL[- ]L)[- ]?\d{2,5}[A-Z]{0,5}(?![A-Z0-9])',re.I)
+_PRICE_FIELDS=('digital_price','page_price','price')
+
+def model_clues(title):
+    if not isinstance(title,str) or len(title)>500:return []
+    tokens=set(extract_model_tokens(title))
+    tokens.update(re.sub(r'\s+','',m.group().upper()) for m in _EXTRA_MODEL.finditer(title))
+    # Unfamiliar families may yield only a candidate token, never a verified identity.
+    tokens.update(m.group().upper() for m in re.finditer(r'(?<![A-Z0-9])[A-Z]{2,5}-?\d{2,5}[A-Z]{0,5}(?![A-Z0-9])',title,re.I))
+    return sorted(t for t in tokens if not any(t!=x and x.endswith('-'+t) for x in tokens))[:12]
+
+def price_hint(row,budget):
+    """Unverified provider numbers; not an actual quote."""
+    fields={}
+    if type(budget) is not int or budget<=0:return {'status':'budget_unknown','fields':{},'within_budget':None}
+    for key in _PRICE_FIELDS:
+        raw=row.get(key)
+        if type(raw) not in (str,int,float) or not re.fullmatch(r'\s*\d+(?:\.\d{1,2})?\s*',str(raw)):continue
+        try:v=Decimal(str(raw))
+        except InvalidOperation:continue
+        if not 0<v<=1000000:continue
+        fields[key]='above_budget_number' if v>budget else 'at_or_below_budget_number'
+    status=('all_numbers_above_budget' if fields and set(fields.values())=={'above_budget_number'}
+        else 'numeric_fields_present' if fields else 'no_numeric_price_hint')
+    return {'status':status,'fields':fields,'within_budget':None,'budget_reference':budget,
+            'interpretation':'provider_numbers_only_currency_discount_and_delivered_total_unverified'}
+
+def route_product_research(*,known_model=None,tokens=(),price_status='no_numeric_price_hint',
+                           stale=False,required_unknown=(),required_failed=()):
+    """Search -> per-product research route. No external request or recommendation."""
+    plan=plan_research('printer',stage='checkout',region='CN')
+    tokens=sorted({t for t in tokens if isinstance(t,str) and 0<len(t)<=50})
+    if not known_model and not tokens:
+        action='identify_listing_model';topics=['listing_identity']
+    elif not known_model or stale or required_unknown:
+        action='research_model_facts';topics=[t for t in plan.missing_topics if t in ('model_specs','independent_comparison')]
+    elif required_failed:
+        action='check_model_conflict';topics=['listing_identity','model_specs']
+    else:
+        action='verify_listing_and_quote';topics=['listing_identity','live_price','availability','seller_terms']
+    routes={k:list(v) for k,v in plan.source_routes if k in topics}
+    if 'listing_identity' in topics:routes['listing_identity']=['authorized_catalogue','manufacturer_document']
+    return {'action':action,'model_clues':tokens,'known_model':known_model,
+        'research_topics':topics,'source_routes':routes,
+        'price_hint_status':price_status,'required_unknown':list(required_unknown),
+        'required_failed':list(required_failed),'identity_verified':False,
+        'quote_verified':False,'recommendation_allowed':False}
+
+def research_priority(task):
+    # Research priority only; unknown or expensive is not rejection.
+    return (task.get('price_hint_status')=='all_numbers_above_budget',
+            {'verify_listing_and_quote':0,'research_model_facts':1,'check_model_conflict':2,
+             'identify_listing_model':3}.get(task.get('action'),4))
+
+_RESEARCH_LABELS={'identify_listing_model':'先识别具体型号',
+    'research_model_facts':'补充型号专业资料','check_model_conflict':'复核型号及条件冲突',
+    'verify_listing_and_quote':'核验商品详情及地区报价'}
+_PRICE_LABELS={'all_numbers_above_budget':'来源数值均高于预算，优先级降低（非实际报价）',
+    'numeric_fields_present':'已有价格数值，实际到手价待核',
+    'no_numeric_price_hint':'没有可用价格线索','budget_unknown':'预算待确认'}
+
+def describe_research_task(task):
+    return _RESEARCH_LABELS.get(task.get('action'),'待研究')+'；'+_PRICE_LABELS.get(task.get('price_hint_status'),'价格待核')
 
 def research_comparison(confirmed):
     """Reuse the existing fact comparator once per response, at the actual date.
@@ -127,6 +195,14 @@ def inspect(u,envelope,payload,*,captured_at,now=None,transient=False):
             research_counts['model_hint_conflict' if hint and hint['required_failed'] else
                             'model_hint_other' if hint else 'model_unknown']+=1
             if transient:
+                price=price_hint(row,envelope['confirmed'].get('budget_max_cny'))
+                research_task=route_product_research(known_model=hint['model_id'] if hint else None,
+                    tokens=model_clues(row['title']),price_status=price['status'],
+                    stale=bool(hint and hint['detail_stale']),
+                    required_unknown=hint['required_unknown'] if hint else (),
+                    required_failed=hint['required_failed'] if hint else ())
+                review['price_hint']=price
+                review['research_task']=research_task
                 leads.append({'title':row['title'],'url':row['direct_link'],
                     'native_detail_route':detail(row['direct_link']),
                     'source':'haina_discount_search_pro','query_id':envelope['query_id'],

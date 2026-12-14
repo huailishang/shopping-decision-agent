@@ -1,0 +1,423 @@
+{
+  "pid": 32572,
+  "request": {
+    "schema": "shopping-research-candidate/2",
+    "mode": "synthetic_local_only",
+    "authority": {
+      "subject_ref": "fixture-user",
+      "ticket_id": "fixture-ticket",
+      "dispatch_id": "fixture-dispatch",
+      "delegation_id": "fixture-delegation",
+      "operation_id": "fixture-operation",
+      "policy_version": "v1",
+      "binding": [
+        "fixture-task",
+        1,
+        2,
+        "selection",
+        3
+      ],
+      "scope": "read_only_product_research",
+      "expires_at": "2026-12-14T09:18:35.622160+00:00"
+    },
+    "confirmed": {
+      "category": {
+        "value": "printer",
+        "source_ref": "fixture:category"
+      },
+      "budget_max_cny": {
+        "value": 1000,
+        "source_ref": "fixture:budget_max_cny"
+      },
+      "currency": {
+        "value": "CNY",
+        "source_ref": "fixture:currency"
+      },
+      "needs_color": {
+        "value": false,
+        "source_ref": "fixture:needs_color"
+      },
+      "wechat_required": {
+        "value": true,
+        "source_ref": "fixture:wechat_required"
+      },
+      "wechat_workflow": {
+        "value": "miniprogram",
+        "source_ref": "fixture:wechat_workflow"
+      },
+      "requires_scan": {
+        "value": true,
+        "source_ref": "fixture:requires_scan"
+      },
+      "requires_auto_duplex": {
+        "value": true,
+        "source_ref": "fixture:requires_auto_duplex"
+      },
+      "requires_wireless": {
+        "value": true,
+        "source_ref": "fixture:requires_wireless"
+      },
+      "monthly_pages_range": {
+        "value": [
+          0,
+          50
+        ],
+        "source_ref": "fixture:monthly_pages_range"
+      }
+    },
+    "unknown": [
+      "budget_scope",
+      "delivery_region"
+    ],
+    "preferences": {}
+  },
+  "bundle": {
+    "receipt": {
+      "schema": "shopping-research-receipt/2",
+      "mode": "synthetic_local_only",
+      "authority": {
+        "subject_ref": "fixture-user",
+        "ticket_id": "fixture-ticket",
+        "dispatch_id": "fixture-dispatch",
+        "delegation_id": "fixture-delegation",
+        "operation_id": "fixture-operation",
+        "policy_version": "v1",
+        "binding": [
+          "fixture-task",
+          1,
+          2,
+          "selection",
+          3
+        ],
+        "scope": "read_only_product_research",
+        "expires_at": "2026-12-14T09:18:35.622160+00:00"
+      },
+      "request_digest": "03474cde0ec802e32f9849913f2080596131b6fbc4aaa97dcea0be23f5e0bf41",
+      "plan_digest": "c5d69cc7cefd571cdc3c341988814484fc53a57fdd054c555087e2b19b913876",
+      "evidence_digest": "b79ecfa90864cfd04b3104553a74da17ebb41f854fac38c8368e4c7356cbfa0e",
+      "result_digest": "c8a7803ce4b0dc1ef99f5a0472ab91b7a046575b9f0f07159d2a3be6fa65dfeb",
+      "result_id": "result:8bfeea6e5e34f17c3a87da87a84533df77d3baee3236549eb27c3b1edd02f0df",
+      "status": "offline_candidate_only",
+      "source_index": [
+        "40399dbf44fe5a35e60b7e82fb78823d5f8d1aefb0840cf95114987695e41f67"
+      ],
+      "unknown": [
+        "budget_scope",
+        "delivery_region"
+      ]
+    },
+    "plan": {
+      "request_digest": "03474cde0ec802e32f9849913f2080596131b6fbc4aaa97dcea0be23f5e0bf41",
+      "topics": [
+        "printer_discovery",
+        "model_specs",
+        "independent_comparison",
+        "consumables_cost"
+      ],
+      "routes": {
+        "printer_discovery": [
+          "haina",
+          "haojingke",
+          "yuantoutao"
+        ],
+        "model_specs": [
+          "haina"
+        ],
+        "independent_comparison": [],
+        "consumables_cost": []
+      },
+      "execution_allowed": false,
+      "model_calls": 0,
+      "selected_sources": {
+        "printer_discovery": [
+          "haina"
+        ],
+        "model_specs": [
+          "haina"
+        ],
+        "independent_comparison": [],
+        "consumables_cost": []
+      }
+    },
+    "evidence": {
+      "kind": "local_manufacturer_catalog",
+      "sha256": "40399dbf44fe5a35e60b7e82fb78823d5f8d1aefb0840cf95114987695e41f67",
+      "recorded_on": "2026-12-14",
+      "candidates": [
+        {
+          "model_id": "M232dw",
+          "required_met": [
+            "monochrome_print",
+            "wireless",
+            "scan",
+            "auto_duplex",
+            "wechat_miniprogram"
+          ],
+          "required_failed": [],
+          "required_unknown": [],
+          "preferred_met": [],
+          "preferred_failed": [],
+          "preferred_unknown": [],
+          "feature_evidence": {
+            "monochrome_print": "https://www.hpstore.cn/hp-laserjet-m232dw-9yf97a.html",
+            "wireless": "https://www.hp.com/cn-zh/printers/laserjet-200-series/product-2.html",
+            "scan": "https://www.hp.com/cn-zh/printers/laserjet-200-series/product-2.html",
+            "auto_duplex": "https://www.hp.com/cn-zh/printers/home-laser-printers.html",
+            "wechat_miniprogram": "https://www.hp.com/cn-zh/printers/home-laser-printers.html"
+          },
+          "evidence_ids": {
+            "monochrome_print": "fact:f1196ec158344ae1492f52a22ec6d5f4d601929537c5d87f4d303f3fed1e79e7",
+            "wireless": "fact:6a07e1edeead1a98147f660a5a6a8dc9f5a2d3b14c703936605a43444e89ad72",
+            "scan": "fact:ec877765bd3586d92175d305b57b30c84aac3d51528198593d7814ebe77ae86d",
+            "auto_duplex": "fact:3bf79b2843bc99b68899d233bcc758f43844e3018eeb5be014261105f1cadc43",
+            "wechat_miniprogram": "fact:5d31cad415cbe5cd32c0348c5dd8c6f567dff1ed94857d1e4b216e3e0f220b84"
+          },
+          "quote": {
+            "status": "unverified_no_authorized_live_quote",
+            "reasons": [
+              "missing_platform_quote"
+            ],
+            "delivered_total_minor": null,
+            "within_budget": null
+          },
+          "source_date": "2026-12-14",
+          "source_stale": false,
+          "manufacturer_consumables_reference": [],
+          "independent_review": "unknown",
+          "consumables_cost": "unknown",
+          "next_action": "verify_configuration_and_quote",
+          "purchase_allowed": false
+        },
+        {
+          "model_id": "HL-L1238W",
+          "required_met": [
+            "monochrome_print",
+            "wireless",
+            "wechat_miniprogram"
+          ],
+          "required_failed": [
+            "scan"
+          ],
+          "required_unknown": [
+            "auto_duplex"
+          ],
+          "preferred_met": [],
+          "preferred_failed": [],
+          "preferred_unknown": [],
+          "feature_evidence": {
+            "monochrome_print": "https://www.brother.cn/printer/prt/hl-l1238w",
+            "wireless": "https://www.brother.cn/printer/prt/hl-l1238w",
+            "wechat_miniprogram": "https://www.brother.cn/printer/prt/hl-l1238w",
+            "scan": "https://www.brother.cn/printer/prt/hl-l1238w"
+          },
+          "evidence_ids": {
+            "monochrome_print": "fact:98c8b4c78abd9a010ae4f46e6a15abc0c6bfe44b7b833ba65b8fd318e885fad2",
+            "wireless": "fact:c60dba50a20de02fd9f032fd18d915b1d5ae6087843e10aa53af6faaa86441bc",
+            "wechat_miniprogram": "fact:753d9758ed5f3c0ba2985973c9a2fd818a77a6b1d8a46b4634972f10a5f0588d",
+            "scan": "fact:e4070c95381b0a9e9f4c16cc203dcdecbe5c6da7a7885f3a34c1fe555681648b"
+          },
+          "quote": {
+            "status": "unverified_no_authorized_live_quote",
+            "reasons": [
+              "missing_platform_quote"
+            ],
+            "delivered_total_minor": null,
+            "within_budget": null
+          },
+          "source_date": "2026-12-14",
+          "source_stale": false,
+          "manufacturer_consumables_reference": [
+            {
+              "model": "TN118",
+              "rated_pages": 1500,
+              "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+            },
+            {
+              "model": "DR118",
+              "rated_pages": 10000,
+              "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+            }
+          ],
+          "independent_review": "unknown",
+          "consumables_cost": "unknown",
+          "next_action": "exclude",
+          "purchase_allowed": false
+        }
+      ],
+      "independent_review": "not_verified",
+      "live_search": "not_run"
+    },
+    "result": {
+      "candidates": [
+        {
+          "model_id": "M232dw",
+          "required_met": [
+            "monochrome_print",
+            "wireless",
+            "scan",
+            "auto_duplex",
+            "wechat_miniprogram"
+          ],
+          "required_failed": [],
+          "required_unknown": [],
+          "preferred_met": [],
+          "preferred_failed": [],
+          "preferred_unknown": [],
+          "feature_evidence": {
+            "monochrome_print": "https://www.hpstore.cn/hp-laserjet-m232dw-9yf97a.html",
+            "wireless": "https://www.hp.com/cn-zh/printers/laserjet-200-series/product-2.html",
+            "scan": "https://www.hp.com/cn-zh/printers/laserjet-200-series/product-2.html",
+            "auto_duplex": "https://www.hp.com/cn-zh/printers/home-laser-printers.html",
+            "wechat_miniprogram": "https://www.hp.com/cn-zh/printers/home-laser-printers.html"
+          },
+          "evidence_ids": {
+            "monochrome_print": "fact:f1196ec158344ae1492f52a22ec6d5f4d601929537c5d87f4d303f3fed1e79e7",
+            "wireless": "fact:6a07e1edeead1a98147f660a5a6a8dc9f5a2d3b14c703936605a43444e89ad72",
+            "scan": "fact:ec877765bd3586d92175d305b57b30c84aac3d51528198593d7814ebe77ae86d",
+            "auto_duplex": "fact:3bf79b2843bc99b68899d233bcc758f43844e3018eeb5be014261105f1cadc43",
+            "wechat_miniprogram": "fact:5d31cad415cbe5cd32c0348c5dd8c6f567dff1ed94857d1e4b216e3e0f220b84"
+          },
+          "quote": {
+            "status": "unverified_no_authorized_live_quote",
+            "reasons": [
+              "missing_platform_quote"
+            ],
+            "delivered_total_minor": null,
+            "within_budget": null
+          },
+          "source_date": "2026-12-14",
+          "source_stale": false,
+          "manufacturer_consumables_reference": [],
+          "independent_review": "unknown",
+          "consumables_cost": "unknown",
+          "next_action": "verify_configuration_and_quote",
+          "purchase_allowed": false
+        },
+        {
+          "model_id": "HL-L1238W",
+          "required_met": [
+            "monochrome_print",
+            "wireless",
+            "wechat_miniprogram"
+          ],
+          "required_failed": [
+            "scan"
+          ],
+          "required_unknown": [
+            "auto_duplex"
+          ],
+          "preferred_met": [],
+          "preferred_failed": [],
+          "preferred_unknown": [],
+          "feature_evidence": {
+            "monochrome_print": "https://www.brother.cn/printer/prt/hl-l1238w",
+            "wireless": "https://www.brother.cn/printer/prt/hl-l1238w",
+            "wechat_miniprogram": "https://www.brother.cn/printer/prt/hl-l1238w",
+            "scan": "https://www.brother.cn/printer/prt/hl-l1238w"
+          },
+          "evidence_ids": {
+            "monochrome_print": "fact:98c8b4c78abd9a010ae4f46e6a15abc0c6bfe44b7b833ba65b8fd318e885fad2",
+            "wireless": "fact:c60dba50a20de02fd9f032fd18d915b1d5ae6087843e10aa53af6faaa86441bc",
+            "wechat_miniprogram": "fact:753d9758ed5f3c0ba2985973c9a2fd818a77a6b1d8a46b4634972f10a5f0588d",
+            "scan": "fact:e4070c95381b0a9e9f4c16cc203dcdecbe5c6da7a7885f3a34c1fe555681648b"
+          },
+          "quote": {
+            "status": "unverified_no_authorized_live_quote",
+            "reasons": [
+              "missing_platform_quote"
+            ],
+            "delivered_total_minor": null,
+            "within_budget": null
+          },
+          "source_date": "2026-12-14",
+          "source_stale": false,
+          "manufacturer_consumables_reference": [
+            {
+              "model": "TN118",
+              "rated_pages": 1500,
+              "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+            },
+            {
+              "model": "DR118",
+              "rated_pages": 10000,
+              "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+            }
+          ],
+          "independent_review": "unknown",
+          "consumables_cost": "unknown",
+          "next_action": "exclude",
+          "purchase_allowed": false
+        }
+      ],
+      "decision": "defer_purchase",
+      "ranking": null,
+      "verified_quotes": 0,
+      "purchase_allowed": false,
+      "payment_dispatches": 0,
+      "new_api_calls": 0,
+      "new_model_calls": 0,
+      "unknown": [
+        "budget_scope",
+        "delivery_region"
+      ],
+      "unexecuted_routes": {
+        "printer_discovery": [
+          "haina"
+        ],
+        "model_specs": [
+          "haina"
+        ],
+        "independent_comparison": [],
+        "consumables_cost": []
+      }
+    }
+  },
+  "summary_proposal": {
+    "request_digest": "03474cde0ec802e32f9849913f2080596131b6fbc4aaa97dcea0be23f5e0bf41",
+    "evidence_digest": "b79ecfa90864cfd04b3104553a74da17ebb41f854fac38c8368e4c7356cbfa0e",
+    "items": [
+      {
+        "model_id": "M232dw",
+        "supports": [
+          "fact:f1196ec158344ae1492f52a22ec6d5f4d601929537c5d87f4d303f3fed1e79e7",
+          "fact:6a07e1edeead1a98147f660a5a6a8dc9f5a2d3b14c703936605a43444e89ad72",
+          "fact:ec877765bd3586d92175d305b57b30c84aac3d51528198593d7814ebe77ae86d",
+          "fact:3bf79b2843bc99b68899d233bcc758f43844e3018eeb5be014261105f1cadc43",
+          "fact:5d31cad415cbe5cd32c0348c5dd8c6f567dff1ed94857d1e4b216e3e0f220b84"
+        ],
+        "counterevidence": [],
+        "unknown": [
+          "independent_review",
+          "consumables_cost",
+          "live_quote"
+        ],
+        "next_action": "verify_configuration_and_quote"
+      },
+      {
+        "model_id": "HL-L1238W",
+        "supports": [
+          "fact:98c8b4c78abd9a010ae4f46e6a15abc0c6bfe44b7b833ba65b8fd318e885fad2",
+          "fact:c60dba50a20de02fd9f032fd18d915b1d5ae6087843e10aa53af6faaa86441bc",
+          "fact:753d9758ed5f3c0ba2985973c9a2fd818a77a6b1d8a46b4634972f10a5f0588d"
+        ],
+        "counterevidence": [
+          "fact:e4070c95381b0a9e9f4c16cc203dcdecbe5c6da7a7885f3a34c1fe555681648b"
+        ],
+        "unknown": [
+          "auto_duplex",
+          "independent_review",
+          "consumables_cost",
+          "live_quote"
+        ],
+        "next_action": "exclude"
+      }
+    ]
+  },
+  "summary_validation": {
+    "status": "validated_offline_proposal_only",
+    "request_digest": "03474cde0ec802e32f9849913f2080596131b6fbc4aaa97dcea0be23f5e0bf41",
+    "summary_digest": "661a6ba1313ac13766952610dd036305fed5497d6ad251f29734698aa330fb4e",
+    "model_calls": 0,
+    "purchase_allowed": false
+  }
+}

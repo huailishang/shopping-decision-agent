@@ -1,0 +1,105 @@
+{
+  "status": "LOCAL_SYNTHETIC_CONSUMER_PASS",
+  "authority": "existing R8 SQLite Authority/Consumer",
+  "before_selection_denied": true,
+  "wrong_scope_denied": true,
+  "duplicate_receipt_idempotent": true,
+  "conflict_denied": true,
+  "withdrawal_and_late_result_denied": true,
+  "confirmed_features": {
+    "monochrome_print": true,
+    "wechat_miniprogram": true
+  },
+  "budget_max_cny": 1000,
+  "research_candidates": [
+    {
+      "model_id": "HL-L1238W",
+      "required_met": [
+        "monochrome_print",
+        "wechat_miniprogram"
+      ],
+      "required_failed": [],
+      "required_unknown": [],
+      "sources": {
+        "monochrome_print": "https://www.brother.cn/printer/prt/hl-l1238w",
+        "wechat_miniprogram": "https://www.brother.cn/printer/prt/hl-l1238w"
+      },
+      "quote": {
+        "status": "unverified_no_authorized_live_quote",
+        "reasons": [
+          "missing_platform_quote"
+        ],
+        "delivered_total_minor": null,
+        "within_budget": null
+      },
+      "purchase_allowed": false,
+      "consumables_reference": [
+        {
+          "model": "TN118",
+          "rated_pages": 1500,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        },
+        {
+          "model": "DR118",
+          "rated_pages": 10000,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        }
+      ],
+      "cost_status": "unknown_no_verified_consumables_price_and_included_yield",
+      "independent_review_status": "not_verified",
+      "catalog_recorded_on": "2026-12-14"
+    },
+    {
+      "model_id": "M232dw",
+      "required_met": [
+        "monochrome_print",
+        "wechat_miniprogram"
+      ],
+      "required_failed": [],
+      "required_unknown": [],
+      "sources": {
+        "monochrome_print": "https://www.hpstore.cn/hp-laserjet-m232dw-9yf97a.html",
+        "wechat_miniprogram": "https://www.hp.com/cn-zh/printers/home-laser-printers.html"
+      },
+      "quote": {
+        "status": "unverified_no_authorized_live_quote",
+        "reasons": [
+          "missing_platform_quote"
+        ],
+        "delivered_total_minor": null,
+        "within_budget": null
+      },
+      "purchase_allowed": false,
+      "consumables_reference": [],
+      "cost_status": "unknown_no_verified_consumables_price_and_included_yield",
+      "independent_review_status": "not_verified",
+      "catalog_recorded_on": "2026-12-14"
+    }
+  ],
+  "routes": {
+    "printer_discovery": [
+      "haina",
+      "haojingke",
+      "yuantoutao"
+    ],
+    "model_specs": [
+      "haina"
+    ],
+    "independent_comparison": [],
+    "consumables_cost": [],
+    "item_detail": [
+      "haojingke"
+    ],
+    "price_hint": [
+      "haina",
+      "haojingke",
+      "yuantoutao"
+    ]
+  },
+  "verified_quotes": 0,
+  "new_api_calls": 0,
+  "new_model_calls": 0,
+  "payment_handoff_allowed": false,
+  "formal_acceptance": false,
+  "production_enabled": false
+}

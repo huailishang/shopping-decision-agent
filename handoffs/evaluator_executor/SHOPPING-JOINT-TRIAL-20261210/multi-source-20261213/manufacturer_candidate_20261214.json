@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-14",
+  "market_region": "CN",
+  "source_kind": "manufacturer_public_web_research_candidate",
+  "products": [
+    {
+      "model_id": "HL-L1238W",
+      "brand": "Brother",
+      "category": "printer",
+      "name": "兄弟 HL-L1238W",
+      "official_url": "https://www.brother.cn/printer/prt/hl-l1238w",
+      "facts": {
+        "monochrome_print": {
+          "value": true,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        },
+        "color_print": {
+          "value": false,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        },
+        "wireless": {
+          "value": true,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        },
+        "wechat_miniprogram": {
+          "value": true,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        },
+        "scan": {
+          "value": false,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        },
+        "auto_duplex": {
+          "value": null,
+          "source_url": null
+        }
+      },
+      "consumables": [
+        {
+          "model": "TN118",
+          "rated_pages": 1500,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        },
+        {
+          "model": "DR118",
+          "rated_pages": 10000,
+          "source_url": "https://www.brother.cn/printer/prt/hl-l1238w"
+        }
+      ],
+      "included_consumables_reference": {
+        "summary": "标准替换耗材额定印量已核，随机耗材和实际价格仍待核",
+        "source_url": "https://www.brother.cn/printer/prt/hl-l1238w",
+        "captured_on": "2026-12-14"
+      }
+    },
+    {
+      "model_id": "M232dw",
+      "brand": "HP",
+      "category": "printer",
+      "name": "惠普 M232dw",
+      "official_url": "https://www.hp.com/cn-zh/printers/laserjet-200-series/product-2.html",
+      "facts": {
+        "monochrome_print": {
+          "value": true,
+          "source_url": "https://www.hpstore.cn/hp-laserjet-m232dw-9yf97a.html"
+        },
+        "color_print": {
+          "value": false,
+          "source_url": "https://www.hpstore.cn/hp-laserjet-m232dw-9yf97a.html"
+        },
+        "wireless": {
+          "value": true,
+          "source_url": "https://www.hp.com/cn-zh/printers/laserjet-200-series/product-2.html"
+        },
+        "wechat_miniprogram": {
+          "value": true,
+          "source_url": "https://www.hp.com/cn-zh/printers/home-laser-printers.html"
+        },
+        "scan": {
+          "value": true,
+          "source_url": "https://www.hp.com/cn-zh/printers/laserjet-200-series/product-2.html"
+        },
+        "auto_duplex": {
+          "value": true,
+          "source_url": "https://www.hp.com/cn-zh/printers/home-laser-printers.html"
+        }
+      },
+      "consumables": [],
+      "included_consumables_reference": {
+        "summary": "中国区替换耗材需核验确切编号与额定页数；不从其他地区型号迁移",
+        "source_url": "https://support.hp.com/cn-zh/document/ish_12078174-12476634-16",
+        "captured_on": "2026-12-14"
+      }
+    }
+  ]
+}

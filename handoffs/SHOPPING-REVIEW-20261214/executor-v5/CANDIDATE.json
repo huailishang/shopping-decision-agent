@@ -1,0 +1,31 @@
+{
+  "status": "OFFLINE_DELTA_PASS_FORMAL_BLOCKED",
+  "review_freeze_sha256": "1b4816a058b26cf10b21bd3d83fd23d9c6c99c9cde135d97eed5216be373a1b1",
+  "registration": {
+    "request": "shopping-research-candidate/3",
+    "receipt": "shopping-research-receipt/3",
+    "capability": "time-bound-original-operation/2",
+    "implementation_sha256": "96e1b5a7c1b7bf6c447c4381e178287a7b216ff8ef38ec319f13310262efdd5b"
+  },
+  "tests": 61,
+  "previous_ids": 35,
+  "new_ids": 26,
+  "files": {
+    "research_v5.py": "d66608406d7be7a146ba05fb7fffe99425684a5969c60f664f805931fb8c99fd",
+    "test_research_v5.py": "9350758d07219729315cd5f78782da76b88d81b23437cc384c97045ae44a9fda",
+    "before-audit.py.json": "83c910ac8228b5c539e1f882e0d9737b5a06f0e50d6cbab30bd3d4e8efc6ef41",
+    "before-probes.py.json": "5b6fbbb69c937da86acf12198f233920092a0d47cef9231a84ffb5a18590956d",
+    "test-run.json": "8eda67b979de25bf243c0d9ba1f214f1fca704053501a1ff4de548160975d4e5",
+    "run_frozen_suite.py": "c6513eaa77428ac86e2d9c7f80ad6e2e05ce9becc9f571a75560d69885628bdc",
+    "test-final.json": "2519856c588a4b70763f873ff76fabd5f9a11fb24651e0e1e0e09f797be23eb4",
+    "observe_imports.py": "31098bf5a6d711c50df64eed66a090afef9a75eb77218c056989e0d75a3c8e6d",
+    "import-observation.json": "a8b8a5369224998b5e1ec74aa1299d7025c595f722c23a862db2f6d429fed3f9",
+    "import-final.json": "54cf115f262a5d9ac0885e48424e08f7eac8ffa52771a5c6cc3a4af4dc8b6273",
+    "peer-current.json": "3c1c2c3a333f7dd7bb7fcad733559f0b80f1e6b02be03f16cee03cac5543dabf",
+    "REPORT.md": "48c83d04b6257782865767a5aa2c6d17f4dc86833a32d0e29a9faae6deada899",
+    "HANDOFF.json": "46693a99db333fe17bd38d4cb43c75b40e0a937c92b5fa5254acb094b6bc6d57",
+    "seal.py": "0bf5ea5edeb5fd06f1045f2ef09ff593091741c004e2d79acad90cf9788c9fa3"
+  },
+  "external_calls": 0,
+  "formal_acceptance": false
+}

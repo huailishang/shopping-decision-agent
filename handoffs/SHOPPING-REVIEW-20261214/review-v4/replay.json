@@ -1,0 +1,363 @@
+{
+  "pid": 24952,
+  "candidate_sha256": "81d8f9a595d343468ebefd0659e6697f0600c220b369bee854c333ac34c1f2d0",
+  "candidate_files_verified": 12,
+  "historical_batch_33": {
+    "mode": "historical_live_aggregate_replay",
+    "receipt_sha256": "a77aa83e3543ff66c8063e62f82d39a1b1cc6a0ae46e9390d4ebe7b3708ee342",
+    "real_search_rows": 33,
+    "catalog_recorded_on": "2026-11-04",
+    "catalog_age_days": 40,
+    "historical_model_research": [
+      {
+        "model": "HL-L1238W",
+        "historical_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "current_required_unknown": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "budget_status": "unverified_no_authorized_live_quote"
+      }
+    ],
+    "missing_catalog_models": [
+      "M232DW"
+    ],
+    "research_candidate_counts_by_sample": {
+      "brother": 3,
+      "hp": 4
+    },
+    "candidate_rows_kept": 7,
+    "optional_same_platform_pair_count": 2,
+    "relation_not_required": true,
+    "dedup_performed": false,
+    "real_row_research_replay_available": false,
+    "real_cross_platform_exact_trade_items": 0,
+    "real_functional_equivalent_pairs": 0,
+    "verified_quote_count": 0,
+    "purchase_allowed": false,
+    "new_api_calls": 0,
+    "new_model_calls": 0
+  },
+  "historical_batch_13": {
+    "sha256": "6b0510f284766248fff36c22f0bddfd10135b34cc1af468c405ee45a6457023f",
+    "observed_rows": 13,
+    "derived_rows": [
+      {
+        "source_ref": "live:2",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model": "HL-L1238W",
+        "historical_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "historical_required_failed": [],
+        "historical_required_unknown": [],
+        "current_quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "decision": "defer_purchase"
+      },
+      {
+        "source_ref": "live:4",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model": "HL-L1238W",
+        "historical_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "historical_required_failed": [],
+        "historical_required_unknown": [],
+        "current_quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "decision": "defer_purchase"
+      },
+      {
+        "source_ref": "live:5",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model": "HL-L1238W",
+        "historical_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "historical_required_failed": [],
+        "historical_required_unknown": [],
+        "current_quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "decision": "defer_purchase"
+      },
+      {
+        "source_ref": "live:11",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model": "M232DW",
+        "historical_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "historical_required_failed": [],
+        "historical_required_unknown": [],
+        "current_quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "decision": "defer_purchase"
+      },
+      {
+        "source_ref": "live:12",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model": "M232DW",
+        "historical_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "historical_required_failed": [],
+        "historical_required_unknown": [],
+        "current_quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "decision": "defer_purchase"
+      }
+    ],
+    "raw_retained": false,
+    "raw_replay": "NOT_POSSIBLE"
+  },
+  "historical_haina": {
+    "mode": "historical_live_aggregate_replay",
+    "sources": [
+      "haina",
+      "haojingke",
+      "yuantoutao",
+      "tky",
+      "shopme",
+      "onebound"
+    ],
+    "evidence_sha256": {
+      "haina": "fa8a03b453b6233d1500520431a51837c3f6622890e7e45525014a619a2bcb7f",
+      "haojingke": "76e3cf6e72088ed3ec88c660b245f2780592766cea129e0ff36992f7d52eac09",
+      "yuantoutao": "76e3cf6e72088ed3ec88c660b245f2780592766cea129e0ff36992f7d52eac09",
+      "tky": "cd4b8fe025981e33d37ccb59e82b1f95be20f6bd9fe42dfaff4a73f7cdefdc8a",
+      "shopme": "76e3cf6e72088ed3ec88c660b245f2780592766cea129e0ff36992f7d52eac09",
+      "onebound": "cc157f7d720ab9d5c016194ae039b54ded39deb68604ad509a3194c6b2f9d629"
+    },
+    "haina_receipt_sha256": "6196cd5a8c4d655f8f3e7edc57955b2898d72a64a47684fb3e160d0cf1653d88",
+    "research_routes": {
+      "category_map": [
+        "standard_register",
+        "manufacturer_document",
+        "technical_reference"
+      ],
+      "decision_factors": [
+        "consumer_comparison",
+        "independent_laboratory",
+        "standard_register"
+      ],
+      "exceptions": [
+        "consumer_comparison",
+        "manufacturer_document",
+        "repair_and_user_feedback"
+      ],
+      "model_specs": [
+        "manufacturer_document",
+        "authorized_catalogue"
+      ],
+      "independent_comparison": [
+        "consumer_comparison",
+        "independent_laboratory"
+      ],
+      "live_price": [
+        "authorized_catalogue"
+      ],
+      "availability": [
+        "authorized_catalogue"
+      ],
+      "seller_terms": [
+        "authorized_catalogue",
+        "seller_official_policy"
+      ]
+    },
+    "required_live_topics": [
+      "live_price",
+      "availability",
+      "seller_terms"
+    ],
+    "candidate_routes": {
+      "model_specs": {
+        "eligible": [
+          "haina"
+        ],
+        "status": "candidate_plan",
+        "execution_allowed": false
+      },
+      "printer_discovery": {
+        "eligible": [
+          "haina",
+          "haojingke",
+          "yuantoutao"
+        ],
+        "status": "candidate_plan",
+        "execution_allowed": false
+      },
+      "item_detail": {
+        "eligible": [
+          "haojingke"
+        ],
+        "status": "candidate_plan",
+        "execution_allowed": false
+      },
+      "item_identity": {
+        "eligible": [
+          "haojingke"
+        ],
+        "status": "candidate_plan",
+        "execution_allowed": false
+      },
+      "sale_spec_hint": {
+        "eligible": [
+          "haina"
+        ],
+        "status": "candidate_plan",
+        "execution_allowed": false
+      },
+      "price_hint": {
+        "eligible": [
+          "haina",
+          "haojingke",
+          "yuantoutao"
+        ],
+        "status": "candidate_plan",
+        "execution_allowed": false
+      },
+      "live_price": {
+        "eligible": [],
+        "status": "unsupported_or_authoritative_source_required",
+        "execution_allowed": false
+      },
+      "availability": {
+        "eligible": [],
+        "status": "unsupported_or_authoritative_source_required",
+        "execution_allowed": false
+      }
+    },
+    "daily_goods_route": {
+      "eligible": [
+        "tky"
+      ],
+      "status": "candidate_plan",
+      "execution_allowed": false
+    },
+    "haina_parameter_agreements": [
+      "auto_duplex",
+      "color_print",
+      "monochrome_print",
+      "wireless"
+    ],
+    "haina_sale_candidate_count": 4,
+    "haina_native_sku_candidate_count": 0,
+    "other_provider_aggregate_only": true,
+    "cross_provider_item_pairs_verified": 0,
+    "verified_sale_sku_count": 0,
+    "quote": {
+      "status": "unverified_no_authorized_live_quote",
+      "reasons": [
+        "missing_platform_quote"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    },
+    "decision": "暂不推荐购买：缺少平台选中SKU、地区库存及完整实时报价。",
+    "purchase_allowed": false,
+    "new_api_calls": 0,
+    "new_model_calls": 0,
+    "transactions": 0,
+    "formal_acceptance": false
+  },
+  "synthetic_quote_negative_checks": {
+    "expired_at_boundary": {
+      "status": "unverified_quote_rejected",
+      "reasons": [
+        "expired_future_or_excessive_validity"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    },
+    "wrong_region": {
+      "status": "unverified_quote_rejected",
+      "reasons": [
+        "delivery_region_unknown_or_mismatch"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    },
+    "accessory": {
+      "status": "unverified_quote_rejected",
+      "reasons": [
+        "wrong_model_or_accessory"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    },
+    "missing_stock": {
+      "status": "unverified_quote_rejected",
+      "reasons": [
+        "not_verified_in_stock"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    },
+    "conflicting_model": {
+      "status": "unverified_quote_rejected",
+      "reasons": [
+        "selected_configuration_model_or_package_mismatch"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    },
+    "missing_shipping": {
+      "status": "unverified_quote_rejected",
+      "reasons": [
+        "missing_or_invalid_shipping_minor"
+      ],
+      "delivered_total_minor": null,
+      "within_budget": null
+    }
+  },
+  "actual_new_model_calls": 0,
+  "actual_new_api_calls": 0,
+  "actual_transactions": 0,
+  "actual_quota_claims": 0,
+  "verified_live_quote_count": 0,
+  "production_loaded": false
+}

@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-12",
+  "purpose": "bounded source observations from actual public web retrieval, not local HTTP receipts; source facts awaiting independent review",
+  "observations": [
+    {
+      "model": "P2206W",
+      "brand": "Pantum",
+      "url": "https://www.pantum.cn/product-center/1487013992685445121.html",
+      "mode": "web_page_text",
+      "source_ref": "turn649614view0",
+      "facts": {
+        "monochrome_print": true,
+        "color_print": false,
+        "wireless": true,
+        "scan": false,
+        "auto_duplex": false
+      },
+      "limitations": "网页缓存；另有青春版，不能绑定销售SKU"
+    },
+    {
+      "model": "M126nw",
+      "brand": "HP",
+      "url": "https://support.hp.com/cn-zh/product/product-specs/hp-laserjet-pro-100-multifunction-printer-series/model/5303411",
+      "mode": "web_search_index",
+      "source_ref": "turn734073search0",
+      "facts": {
+        "monochrome_print": true,
+        "color_print": false,
+        "wireless": true,
+        "scan": true
+      },
+      "limitations": "官方规格索引：单黑色硒鼓；页面直开失败；双面和微信未知"
+    },
+    {
+      "model": "DCP-L2648DW",
+      "brand": "Brother",
+      "url": "https://www.brother.cn/printer/fb/dcp-l2648dw",
+      "mode": "web_search_index",
+      "source_ref": "turn734073search1",
+      "facts": {
+        "monochrome_print": true,
+        "color_print": false,
+        "wireless": true,
+        "scan": true,
+        "auto_duplex": true,
+        "wechat_miniprogram": true
+      },
+      "limitations": "官方索引；页面直开失败；商品仅后缀线索，不证明具体SKU"
+    }
+  ]
+}

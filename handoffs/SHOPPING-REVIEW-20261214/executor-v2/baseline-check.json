@@ -1,0 +1,15 @@
+{
+  "codexpro_tool": "bash",
+  "codexpro_title": "Bash",
+  "workspace_id": "ws_f4fc35cc6125da5edc7a788a",
+  "root": "D:\\SoftWare\\VScode\\install\\Project\\shopping-decision-agent",
+  "command": "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe -B handoffs/SHOPPING-REVIEW-20261214/check.py --offline",
+  "cwd": ".",
+  "exitCode": 0,
+  "signal": null,
+  "durationMs": 12322,
+  "stdout": "review 251 / 251 []\r\nshopping+intent 23 / 23 []\r\nN04 77 / 77 []\r\nobserve 3 / 3 []\r\nBASELINE 5 / 5 []\r\nCANDIDATE 33 / 33 []\r\njoint 4 33 metadata only\r\nindependent 2 13 metadata only\r\nstructured 4\r\nhistorical native tokens [0, 2374, 0, 0]\r\n127 passed, fixture JSON equal\r\nsynthetic extra flag stored accepted True\r\r\nnew ID same epoch accepted probe2\r\r\nwithdrawn replay rejected\r\nEvidence check only. Formal admission BLOCKED.\r\n",
+  "stderr": "",
+  "truncated": false,
+  "bash_session_id": null
+}

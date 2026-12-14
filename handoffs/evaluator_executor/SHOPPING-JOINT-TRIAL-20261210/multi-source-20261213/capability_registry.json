@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "reviewed_on": "2026-12-14",
+  "production_enabled": false,
+  "sources": {
+    "haina": {
+      "evidence": "../structured-api-20261212/CONTINUATION_REPORT.md",
+      "mode": "historical_live",
+      "platforms": [],
+      "capabilities": [
+        "model_specs",
+        "printer_discovery",
+        "sale_spec_hint",
+        "price_hint"
+      ],
+      "quota": "owner_confirmed_not_metered",
+      "enabled": true
+    },
+    "haojingke": {
+      "evidence": "CAPABILITY_RECHECK_20261214.md",
+      "mode": "live_sample",
+      "platforms": [
+        "PDD"
+      ],
+      "capabilities": [
+        "printer_discovery",
+        "item_detail",
+        "item_identity",
+        "price_hint",
+        "promotion_hint"
+      ],
+      "quota": "documented_free_account_unverified",
+      "enabled": true
+    },
+    "yuantoutao": {
+      "evidence": "CAPABILITY_RECHECK_20261214.md",
+      "mode": "live_sample",
+      "platforms": [
+        "TAOBAO",
+        "PDD"
+      ],
+      "capabilities": [
+        "printer_discovery",
+        "price_hint"
+      ],
+      "quota": "documented_free_account_unverified",
+      "enabled": true
+    },
+    "tky": {
+      "evidence": "TKY_AUTH_20261214.md",
+      "mode": "live_sample",
+      "platforms": [
+        "TAOBAO",
+        "TMALL"
+      ],
+      "capabilities": [
+        "daily_goods_discovery",
+        "item_detail",
+        "item_identity",
+        "price_hint",
+        "promotion_hint"
+      ],
+      "quota": "200000_per_day_trial_meter_verified",
+      "enabled": true
+    },
+    "shopme": {
+      "evidence": "CAPABILITY_RECHECK_20261214.md",
+      "mode": "inconclusive",
+      "platforms": [],
+      "capabilities": [],
+      "quota": "anonymous",
+      "enabled": false
+    },
+    "onebound": {
+      "evidence": "ONEBOUND_AUTH_20261214.md",
+      "mode": "failed",
+      "platforms": [],
+      "capabilities": [],
+      "quota": "limited_trial_unverified",
+      "enabled": false
+    }
+  }
+}

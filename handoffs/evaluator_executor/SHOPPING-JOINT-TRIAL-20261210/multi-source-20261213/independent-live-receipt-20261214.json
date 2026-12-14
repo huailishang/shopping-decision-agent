@@ -1,0 +1,266 @@
+{
+  "status": "candidate_only",
+  "purchase_allowed": false,
+  "calls": [
+    {
+      "source": "haojingke",
+      "sample": "brother",
+      "at": "2026-12-14T07:28:12.535Z",
+      "business_attempted": true,
+      "endpoint": "pdd/goodslist",
+      "http": 200,
+      "response_sha256": "c215d76b4b2cea96f67b78935938baa362d84eec9afe48409453206a38a22aa1",
+      "business_code": 200,
+      "rows": 10,
+      "status": "candidate_rows"
+    },
+    {
+      "source": "haojingke",
+      "sample": "hp",
+      "at": "2026-12-14T07:28:15.097Z",
+      "business_attempted": true,
+      "endpoint": "pdd/goodslist",
+      "http": 200,
+      "response_sha256": "8fe3acac645a19f9624ea7d5bee8727c3a705a98e3c401c64f75c63dfec9339d",
+      "business_code": 200,
+      "rows": 3,
+      "status": "candidate_rows"
+    }
+  ],
+  "received_rows": 13,
+  "rejected": {
+    "non_exact_or_non_whole": 8
+  },
+  "research": {
+    "mode": "independent_candidate_research",
+    "input_count": 5,
+    "output_count": 5,
+    "dedup_required": false,
+    "relations_optional": true,
+    "catalog_recorded_on": "2026-12-14",
+    "research_routes": {
+      "category_map": [
+        "standard_register",
+        "manufacturer_document",
+        "technical_reference"
+      ],
+      "decision_factors": [
+        "consumer_comparison",
+        "independent_laboratory",
+        "standard_register"
+      ],
+      "exceptions": [
+        "consumer_comparison",
+        "manufacturer_document",
+        "repair_and_user_feedback"
+      ],
+      "model_specs": [
+        "manufacturer_document",
+        "authorized_catalogue"
+      ],
+      "independent_comparison": [
+        "consumer_comparison",
+        "independent_laboratory"
+      ],
+      "live_price": [
+        "authorized_catalogue"
+      ],
+      "availability": [
+        "authorized_catalogue"
+      ],
+      "seller_terms": [
+        "authorized_catalogue",
+        "seller_official_policy"
+      ]
+    },
+    "discovery_sources": [
+      "haina",
+      "haojingke",
+      "yuantoutao"
+    ],
+    "candidates": [
+      {
+        "source_ref": "live:2",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model_candidate": "HL-L1238W",
+        "catalog_match_candidate": true,
+        "catalog_stale": false,
+        "historical_catalog_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_failed": [],
+        "required_unknown": [],
+        "state": "research_candidate",
+        "dedup_required": false,
+        "relation_required": false,
+        "quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "purchase_allowed": false,
+        "next_tasks": [
+          "live_price",
+          "availability",
+          "seller_terms"
+        ]
+      },
+      {
+        "source_ref": "live:4",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model_candidate": "HL-L1238W",
+        "catalog_match_candidate": true,
+        "catalog_stale": false,
+        "historical_catalog_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_failed": [],
+        "required_unknown": [],
+        "state": "research_candidate",
+        "dedup_required": false,
+        "relation_required": false,
+        "quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "purchase_allowed": false,
+        "next_tasks": [
+          "live_price",
+          "availability",
+          "seller_terms"
+        ]
+      },
+      {
+        "source_ref": "live:5",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model_candidate": "HL-L1238W",
+        "catalog_match_candidate": true,
+        "catalog_stale": false,
+        "historical_catalog_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_failed": [],
+        "required_unknown": [],
+        "state": "research_candidate",
+        "dedup_required": false,
+        "relation_required": false,
+        "quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "purchase_allowed": false,
+        "next_tasks": [
+          "live_price",
+          "availability",
+          "seller_terms"
+        ]
+      },
+      {
+        "source_ref": "live:11",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model_candidate": "M232DW",
+        "catalog_match_candidate": true,
+        "catalog_stale": false,
+        "historical_catalog_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_failed": [],
+        "required_unknown": [],
+        "state": "research_candidate",
+        "dedup_required": false,
+        "relation_required": false,
+        "quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "purchase_allowed": false,
+        "next_tasks": [
+          "live_price",
+          "availability",
+          "seller_terms"
+        ]
+      },
+      {
+        "source_ref": "live:12",
+        "source": "haojingke",
+        "platform": "PDD",
+        "model_candidate": "M232DW",
+        "catalog_match_candidate": true,
+        "catalog_stale": false,
+        "historical_catalog_required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_met": [
+          "monochrome_print",
+          "wechat_miniprogram"
+        ],
+        "required_failed": [],
+        "required_unknown": [],
+        "state": "research_candidate",
+        "dedup_required": false,
+        "relation_required": false,
+        "quote": {
+          "status": "unverified_no_authorized_live_quote",
+          "reasons": [
+            "missing_platform_quote"
+          ],
+          "delivered_total_minor": null,
+          "within_budget": null
+        },
+        "purchase_allowed": false,
+        "next_tasks": [
+          "live_price",
+          "availability",
+          "seller_terms"
+        ]
+      }
+    ],
+    "purchase_allowed": false,
+    "production_enabled": false
+  },
+  "catalog_sha256": "40399dbf44fe5a35e60b7e82fb78823d5f8d1aefb0840cf95114987695e41f67",
+  "raw_retained": false,
+  "new_model_calls": 0,
+  "verified_live_quote_count": 0,
+  "formal_acceptance": false
+}

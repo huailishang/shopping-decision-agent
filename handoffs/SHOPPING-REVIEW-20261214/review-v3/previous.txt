@@ -1,0 +1,20 @@
+v2 7 / 7 []
+old immutable 250 / 250 []
+original report prefix OK; extra bytes 1922
+shopping+intent 23 / 23 []
+N04 77 / 77 []
+observe 3 / 3 []
+BASELINE 5 / 5 []
+CANDIDATE 33 / 33 []
+joint 4 33 metadata only
+independent 2 13 metadata only
+structured 4
+suite 58
+original 127
+gate 6
+cold-initial-restart [0, 0] [7, 11]
+cold-partial-restart [0] [11]
+partial-ack-loss-n04b [0, 0] [6, 13]
+partial-ack-loss-n04c [73, 0] [6, 13]
+N04 readback metadata 18 + 7
+delta 23 / 23 []

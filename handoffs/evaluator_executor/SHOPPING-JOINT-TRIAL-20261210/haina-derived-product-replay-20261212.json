@@ -1,0 +1,754 @@
+{
+  "task": "SHOPPING-JOINT-TRIAL-20261210",
+  "slot": 2,
+  "session_task": "82e0c403fb94463cb75a7ea23b0be480",
+  "query_id": "2c82dcf7a7f64e67b98f2ce4600eb5d5",
+  "revision": 2,
+  "request_digest": "7751bf902e897ca23a6d3f10a275ad9d9446d15d5ae675832f1a0084a7c735db",
+  "at": "2026-12-12T09:25:05.654864+00:00",
+  "source": "haina_discount_search_pro",
+  "owner_decision_sha256": "19190405471e3b424f66820cb395ed09ec66b814b52153945355f5e2c1879aaf",
+  "formal_acceptance": false,
+  "max_transport_requests": 1,
+  "synthetic_only": true,
+  "captured_at": "2026-12-12T09:25:06.010272+00:00",
+  "source_scope": "historical_derived_observations_only",
+  "retention": "no_raw_payload_title_link_content_image_coupon_text",
+  "price_interpretation": "unverified numeric bands, not regional delivered quotes",
+  "confirmed_demand": {
+    "category": "printer",
+    "usage": "\u60f3\u4e70\u5bb6\u7528\u9ed1\u767d\u6253\u5370\u673a\uff0c\u9884\u7b971000\u5143\uff0c\u6bcf\u670820\u9875\uff0c\u5b9e\u9645\u5728\u6cb3\u5357\u4f7f\u7528",
+    "budget_max_cny": 1000,
+    "monthly_pages_range": [
+      20,
+      20
+    ],
+    "device_deployment_region": "\u6cb3\u5357",
+    "needs_color": false
+  },
+  "scan_counts": {
+    "outside_approved_platform": 8,
+    "unverified_printer_lead": 11,
+    "unapproved_link": 1
+  },
+  "rows": [
+    {
+      "row": 1,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "xiaomi"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "under_500",
+        "page_price": "under_500",
+        "price": "under_500"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 2,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "pantum"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "under_500",
+        "page_price": "500_to_1000",
+        "price": "under_500"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 3,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "hp"
+      ],
+      "model_token_hints": [
+        "M17W"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "over_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 4,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "lenovo"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "500_to_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 5,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "pantum"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "under_500",
+        "page_price": "500_to_1000",
+        "price": "under_500"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 6,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unapproved_link",
+      "brand_hints": [
+        "pantum"
+      ],
+      "model_token_hints": [
+        "P10"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "under_500",
+        "page_price": "500_to_1000",
+        "price": "under_500"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 7,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "hp"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "500_to_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 8,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "hp"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "500_to_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 9,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "hp"
+      ],
+      "model_token_hints": [
+        "M126NW"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "over_1000",
+        "page_price": "over_1000",
+        "price": "over_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 10,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "brother"
+      ],
+      "model_token_hints": [
+        "L1238W"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "500_to_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": "HL-L1238W",
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 11,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "pantum"
+      ],
+      "model_token_hints": [
+        "M6202W",
+        "P2206W"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "500_to_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 12,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "pantum"
+      ],
+      "model_token_hints": [
+        "P2206W"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "500_to_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 13,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "lenovo"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "500_to_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 14,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "hp"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "500_to_1000",
+        "page_price": "over_1000",
+        "price": "500_to_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 15,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "brother"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "over_1000",
+        "page_price": "over_1000",
+        "price": "over_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 16,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "hp"
+      ],
+      "model_token_hints": [
+        "M30W"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "over_1000",
+        "page_price": "over_1000",
+        "price": "over_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    },
+    {
+      "row": 17,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "brother"
+      ],
+      "model_token_hints": [
+        "L2648DW"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "over_1000",
+        "page_price": "over_1000",
+        "price": "over_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 18,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "pantum"
+      ],
+      "model_token_hints": [],
+      "numeric_price_bands": {
+        "digital_price": "over_1000",
+        "page_price": "over_1000",
+        "price": "over_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 19,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "unverified_printer_lead",
+      "brand_hints": [
+        "deli"
+      ],
+      "model_token_hints": [
+        "P3400DN"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "over_1000",
+        "page_price": "over_1000",
+        "price": "over_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": true,
+      "known_model_hint": null,
+      "known_model_conflict": false,
+      "research_only": true,
+      "hard_conditions": {
+        "budget_max_cny": "unknown",
+        "needs_color": "unknown"
+      },
+      "needs_verification": [
+        "native_sku",
+        "configuration",
+        "new_whole_device",
+        "seller",
+        "delivery_region",
+        "stock",
+        "shipping",
+        "eligible_discount",
+        "total_price"
+      ],
+      "quote_status": "unverified_no_authorized_live_quote"
+    },
+    {
+      "row": 20,
+      "identity_verified": false,
+      "quote_verified": false,
+      "recommendation_allowed": false,
+      "classification": "outside_approved_platform",
+      "brand_hints": [
+        "hp"
+      ],
+      "model_token_hints": [
+        "P1106",
+        "P1108"
+      ],
+      "numeric_price_bands": {
+        "digital_price": "over_1000",
+        "page_price": "over_1000",
+        "price": "over_1000"
+      },
+      "price_field_presence": [
+        "digital_price",
+        "page_price",
+        "price"
+      ],
+      "coupon_or_activity_present": false,
+      "approved_native_detail": false
+    }
+  ],
+  "diagnosis": {
+    "rows": 20,
+    "lead_count": 11,
+    "known_model_count": 1,
+    "unknown_model_count": 10,
+    "unknown_with_model_token_count": 4,
+    "with_price_field_count": 11,
+    "with_numeric_price_band_count": 11,
+    "all_identity_unverified": true,
+    "all_quote_unverified": true,
+    "triage_order_only": [
+      10,
+      2,
+      5,
+      7,
+      8,
+      9,
+      12,
+      13,
+      17,
+      18,
+      19
+    ],
+    "recommendation_allowed": false
+  },
+  "source_attested": false,
+  "recommendation_allowed": false
+}

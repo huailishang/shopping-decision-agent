@@ -66,3 +66,103 @@ R2 已冻结并交回执行者。先读 [本轮入口](handoffs/evaluator_execut
 ## 2026-12-13 多源只读实测｜等待免费Key
 
 负责人授权继续测试，注册登录由本人完成。见 [多源实测报告](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/REPORT.md)。源头淘、Shopme 初始化/list 均成功；源头淘匿名精选搜索33条取5项、智能搜索10项均为标题规则识别的耗材/配件或兼容商品、0明确销售SKU；Shopme 同型号0结果。香折联盟/淘客易文档可达，认证接口待凭证。下一动作：执行者在负责人取得源头淘免费Key并核实权限、额度、条款后验证实时整机搜索与详情，再决定其余渠道；未完成同SKU核验，不改变原R2 FAIL。不提交推送。
+
+
+## 2026-12-14 credential preflight
+
+Executor continuation: [CONTINUATION_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/CONTINUATION_20261214.md). Native credential reference NOT_CONFIGURED; enrollment readiness fixed, synthetic contract passed, structured API regression 13/13. Owner local enrollment and read-only/free-use prerequisites remain; R2 frozen FAIL unchanged. No real API/model/transaction, commit or push.
+
+
+## 2026-12-14 authenticated read-only probe
+
+Executor: [AUTH_PROBE_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/AUTH_PROBE_20261214.md). Key configured; fixed native-credential probe 5 assertions passed; live=1 search and conditional detail HTTP200. 10 rows, 1 possible machine, 9 accessories, 0 sale SKU; sample TB only. Detail business status and live platform coverage not verified. Haina remains primary. No production Worker access, transaction, commit or push; R2 FAIL unchanged.
+
+
+## 2026-12-14 Haojingke authenticated probe
+
+Executor: [HAOJINGKE_PROBE_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/HAOJINGKE_PROBE_20261214.md). Key configured; JD HTTP200/business1 twice, cause unknown. PDD search business200 twice, each 9/10 possible whole machines; detail business200, identity check not valid yet, no verified sale SKU/specs/stock. Five requests total; Haina remains primary; PDD candidate supplement. R2 FAIL unchanged; no commit/push or transactions.
+
+
+## 2026-12-14 free-source screening
+
+Executor: [FREE_SOURCE_SCREEN_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/FREE_SOURCE_SCREEN_20261214.md). OneBound limited trial, one authenticated request business4003; corrected script offline only. TKY official free trial default 200000/day, 10/s; anonymous HTTP401; native token enrollment prepared, NOT_CONFIGURED. Next: owner enrollment, verify quota, bounded search/detail. Haodanku and Jingpinku pending free-tier verification. No production access, transactions, commit or push; R2 FAIL unchanged.
+
+
+## 2026-12-14 TKY authenticated probe
+
+Executor: [TKY_AUTH_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/TKY_AUTH_20261214.md). Native token configured; 7 live read-only requests all HTTP200/code0. Actual quota 200000/day, 10/s; three printer queries 0 rows. Tissue control 10 rows TB/Tmall, detail goodsid/itemid/title matched, no sale SKU/specs/stock. Latest observed usage5, estimated7 after two further requests. TKY auxiliary daily promotion source; Haina remains primary. R2 FAIL unchanged; no production access, transaction, commit or push.
+
+
+## 2026-12-14 six-source capability recheck
+
+Executor: [CAPABILITY_RECHECK_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/CAPABILITY_RECHECK_20261214.md). PDD list/detail goods_id and goods_sign match, prices match, titles differ; Yuantoutao TB/PDD reported coverage, JD0, detail not passed; Shopme alternate-model response hit count unverified; Haina regression 13/13, TKY and OneBound prior evidence reused. Five new business calls, no OneBound calls. No verified cross-source sale SKU, regional stock or checkout quote. Next: reuse existing routing, capability registry and evidence-constrained matching. R2 FAIL unchanged; no commit/push.
+
+
+## 2026-12-14 multi-source candidate P01-P05
+
+Executor: [MULTI_SOURCE_CANDIDATE_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/MULTI_SOURCE_CANDIDATE_20261214.md). Six-source registry, candidate adapters, conservative identity matching and offline routing; 49/49 tests (36 new + 13 existing); historical Haina real aggregate replay four manufacturer agreements/four sale leads/zero native SKU/zero cross-provider pairs; no verified regional quote or purchase. Other providers aggregate evidence only. Production disabled, R2 FAIL unchanged. Next: authorized live minimal row binding and existing DSH window integration. No new external requests, transaction, commit or push.
+
+
+## 2026-12-14 joint live multi-source candidate
+
+Executor: [JOINT_LIVE_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/JOINT_LIVE_20261214.md). Existing route and native credential host: 4 actual searches Brother/HP, 33 normalized rows, 7 exact whole-device title candidates, 2 cross-provider PDD item-ID candidate pairs, 0 verified sale SKU. Haina historical parameter receipts only; 56/56 Python tests, 5 JS assertions. No new model calls, production window or quote verification; no transactions/commit/push. R2 FAIL unchanged. Next: minimal row-level identity evidence, detail and official specifications, existing DSH integration.
+
+
+## 2026-12-14 cross-platform product entity research
+
+Executor: [CROSS_PLATFORM_ENTITY_RESEARCH_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/CROSS_PLATFORM_ENTITY_RESEARCH_20261214.md). Public GS1/Google/HP/WDC evidence; separate manufacturer model, trade item, platform SKU and offer; distinguish exact identity, bundle, functional equivalence, related variant and unknown/conflict. Reuse existing identity and quote gates; no verified cross-platform exact match yet. Design only, no code or product API/model calls, commit/push; R2 FAIL unchanged.
+
+
+## 2026-12-14 independent product research, no mandatory deduplication
+
+Owner-approved direction: [INDEPENDENT_RESEARCH_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/INDEPENDENT_RESEARCH_20261214.md). Candidate research independent of optional entity relations; 95/95 targeted tests. Historical aggregate: 33 rows, 7 whole-device candidates retained, 2 optional same-platform pairs; catalogue 40 days old, M232dw missing. Real relation promotion and price comparison not authorized. Next: per-candidate evidence, manufacturer research and individual platform quote, DSH entry and independent review; no forced dedup prerequisite. No new API/model calls or commit/push. R2 FAIL unchanged.
+
+
+## 2026-12-14 live independent product research
+
+Executor: [INDEPENDENT_LIVE_RESEARCH_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/INDEPENDENT_LIVE_RESEARCH_20261214.md). Fresh separate manufacturer catalogue Brother/HP; two PDD read-only calls HTTP200/business200, 13 rows, 5 independent real row research candidates (3 Brother/2 HP), model-level required specs met, zero verified quotes. 103/103 targeted tests. Native DSH credential host reused; research-model contract and production window not connected, exact-request model gate unchanged. No forced deduplication, paid operation, transaction, commit or push; R2 FAIL unchanged.
+
+
+## 2026-12-14 intent-to-shopping research consumer candidate
+
+Owner-confirmed intent -> shopping -> payment responsibility boundary. Executor: [INTENT_RESEARCH_INTEGRATION_20261214](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/INTENT_RESEARCH_INTEGRATION_20261214.md); [candidate](handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/multi-source-20261213/INTENT_RESEARCH_CANDIDATE_20261214.json), SHA256 79a717415c66583fb5e0b78d9f49b849591324ae5511b409dc6a261ffb7a33b6. Actual existing R8 intent authority/consumer -> current local synthetic shopping research subprocess -> bound receipt; duplicate/conflict/withdrawal tests pass. 127/127 targeted tests, candidate/read-only source hashes 23/23. No model/API/transaction, no formal DSH/SA joint acceptance; P03 version coordination remains blocked in personal hub. Existing model gate and R2 FAIL unchanged; no commit/push or cross-repo writes.
+
+## 2026-12-14 三项目集中复核
+
+Evaluator [独立评估](handoffs/SHOPPING-REVIEW-20261214/REVIEW.md) 完成，下一角色 Executor 按 [冻结执行包](handoffs/SHOPPING-REVIEW-20261214/EXECUTE.md) 先做购物离线增量。[输入锁](handoffs/SHOPPING-REVIEW-20261214/FREEZE.json) SHA256 2d0ecc9286e743b165a7db40f8a6802753bb2ba787a7ee87d048c30dedaea37b。127/127、23/23、个人 N04 77/77 与观察 3/3、意图 R9 5/5 与 33/33，回执仅核本地元数据，已核报价 0。先修额外字段、换号覆盖及结果绑定。个人 N04 禁装载，真实模型研究、多源新请求、真人及正式准入仍阻断。原 R2 FAIL 不变。
+
+## 2026-12-14 购物联合隔离增量｜集中交付
+
+Executor [执行报告](handoffs/SHOPPING-REVIEW-20261214/executor-v2/REPORT.md) 与 [增量候选清单](handoffs/SHOPPING-REVIEW-20261214/executor-v2/CANDIDATE.json) 已归档，清单 SHA256 ec520e3feb4a6320d186b297616d9f89ebdbab20faaa4ef9b52a242059d75e2e。冻结251/251、原专项127/127及原反例复现；新增购物 /2 隔离边界58/58，严格请求、回执绑定、两阶段研究提案与历史回放。原 R8 越界仍待其责任方修复；真实 DSH、同宿主事务及多源新请求未执行，正式准入 BLOCKED，R2 FAIL 不变。交独立评估者集中复核，不启用生产、不推送。
+
+## 2026-12-14 /2 独立复核
+
+Evaluator [独立复核及增量验收](handoffs/SHOPPING-REVIEW-20261214/review-v2/REVIEW.md) 完成，下一角色 Executor。离线 127+58+6 通过，/2 局部通过。原锁 250/251，个人报告原文摘要一致、仅追加。[观察锁](handoffs/SHOPPING-REVIEW-20261214/review-v2/FREEZE.json) SHA256 0b1e3928c1cacdc14fb4a6b75b4ddb0796a127667dfcf49072f9fd7e2ef7c9e6。先补交付过期、目录一致性、跨计划绑定与澄清及偏好证据。原执行包继续，N04 禁装载，R2 FAIL 与正式 BLOCKED 不变。
+
+## 2026-12-14 /2 复核续办｜v3 集中交付
+
+Executor [执行报告](handoffs/SHOPPING-REVIEW-20261214/executor-v3/REPORT.md) 与 [增量清单](handoffs/SHOPPING-REVIEW-20261214/executor-v3/CANDIDATE.json) 已归档，清单 SHA256 720c7cfe52e939a16acf4e40cced4357441451a73fc1fe449e92a004cbe178eb。观察锁23/23通过；原反例复现；新增30/30通过，覆盖单次目录读取、跨日过期、跨计划拒绝、澄清/偏好证据、原生配置缺钩子及临时公共账本末额竞争。仅隔离增量，真实最后发送门禁、同宿主采纳事务、报价和独立评测仍待；N04禁装载、R2 FAIL、正式 BLOCKED 不变。交独立评估者集中验收，无模型/API外呼、交易、提交或推送。
+
+## 2026-12-14 v3 独立复核
+
+Evaluator [第三次独立评估及下一轮验收](handoffs/SHOPPING-REVIEW-20261214/review-v3/REVIEW.md) 完成。221 项离线复跑通过，v3 摘要 8/8，个人 N04 11 份记录与引用锁一致（含三次首败）。[观察锁](handoffs/SHOPPING-REVIEW-20261214/review-v3/FREEZE.json) SHA256 4c0b7d166921ebba9e57750b099f0e0233cbd57724d637001b08ad3a233a3eee。下一角色 Executor 先补版本防降级、时钟回退、原号恢复和空白地区。未重锁个人宿主，原 R2 FAIL、正式 BLOCKED 不变。
+
+## 2026-12-14 v4 四类反例修复｜执行者集中交付
+
+Executor [执行报告](handoffs/SHOPPING-REVIEW-20261214/executor-v4/REPORT.md)、[三方接口](handoffs/SHOPPING-REVIEW-20261214/executor-v4/INTERFACE.md) 与 [候选清单](handoffs/SHOPPING-REVIEW-20261214/executor-v4/CANDIDATE.json) 已归档；候选 SHA256 81d8f9a595d343468ebefd0659e6697f0600c220b369bee854c333ac34c1f2d0。观察锁39/39、原反例实跑、首次32/32及最终35/35；/3防降级、同操作时钟高水位、原号原包恢复、地区澄清离线通过。三方HEAD一致、个人已转N05且购物仅静态，真实宿主唯一注册、持久时钟/原号事务及最终发送待重锁。正式BLOCKED、原R2 FAIL不变；无真实外呼、交易、跨仓写或提交推送。下一角色独立评估者集中复核。
+
+## 2026-12-14 v4 执行包收口｜移交独立评估
+
+Executor [收口报告](handoffs/SHOPPING-REVIEW-20261214/executor-v4-closeout/REPORT.md) 与 [补充锁](handoffs/SHOPPING-REVIEW-20261214/executor-v4-closeout/CANDIDATE.json) SHA256 e0d85a12cf6d5920aced97e6d9e25180e0c4445a8d18d0cd39ff39b80988a54c。v4原候选12/12；新增历史33/13行聚合与派生回放、6项合成报价拒绝，exit0；已通过35项不重复测试。现授权内购物离线工作收口，完整真实联合合同尚未完成；个人N05仍拒绝业务重锁。下一角色独立评估者集中验收并协调准入；原R2 FAIL不变，VP未运行，外呼/扣账/交易/提交推送均0。
+
+## 2026-12-14 v4 独立复核
+
+Evaluator [第四次独立评估](handoffs/SHOPPING-REVIEW-20261214/review-v4/REVIEW.md) 完成。v4 35/35、收口回放除 PID 外一致。下一角色 Executor 仅补澄清撤权及模型轮次严格类型。[静态交接](handoffs/SHOPPING-REVIEW-20261214/review-v4/HANDOFF.json) 与 [观察锁](handoffs/SHOPPING-REVIEW-20261214/review-v4/FREEZE.json) SHA256 1b4816a058b26cf10b21bd3d83fd23d9c6c99c9cde135d97eed5216be373a1b1。个人 N05 共同路径暂停，原 R2 FAIL，正式 BLOCKED。
+
+## 2026-12-14 v5 两项边界修复｜执行者集中交付
+
+Executor [执行报告](handoffs/SHOPPING-REVIEW-20261214/executor-v5/REPORT.md)、[静态交接](handoffs/SHOPPING-REVIEW-20261214/executor-v5/HANDOFF.json)及[候选锁](handoffs/SHOPPING-REVIEW-20261214/executor-v5/CANDIDATE.json) SHA256 7056f3e870e0471bd62dd4a879747ff0842d3969671e2bccb4859b54e9b12a82。观察锁13/13，原反例复现；原35+新增26=61/61，禁插件复跑通过；澄清前完整校验及撤权/时限复核、两轮严格整数及键集。/3能力升级/2及新实现pin，旧票拒绝迁移；静态导入68文件，未证明生产完整依赖。个人N05共同动态路径暂停，正式BLOCKED及R2 FAIL不变。真实外呼/扣账/交易/跨仓写/提交推送0。下一角色独立评估者集中复核，不继续扩大隔离套件。
+
+## 2026-12-14 v5 复核与三仓归档
+
+Evaluator [第五次复核与三仓交接](handoffs/SHOPPING-REVIEW-20261214/review-v5/REVIEW.md) 完成。v5 两项修复离线通过，61/61，意图 1f8fce0、个人 468a938。购物停止单独扩测，等个人评估者裁定统一入口。原 R2 FAIL、N05 共同路径暂停，正式 BLOCKED。仅本次获准三仓分别提交推送。

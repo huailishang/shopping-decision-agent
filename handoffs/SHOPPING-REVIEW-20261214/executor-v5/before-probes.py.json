@@ -1,0 +1,15 @@
+{
+  "codexpro_tool": "bash",
+  "codexpro_title": "Bash",
+  "workspace_id": "ws_f4fc35cc6125da5edc7a788a",
+  "root": "D:\\SoftWare\\VScode\\install\\Project\\shopping-decision-agent",
+  "command": "D:/SoftWare/Anaconda/workspace/.conda/envs/agent/python.exe -B -X utf8 handoffs/SHOPPING-REVIEW-20261214/review-v4/probes.py",
+  "cwd": ".",
+  "exitCode": 0,
+  "signal": null,
+  "durationMs": 2503,
+  "stdout": "cached restore True claims 1 duplicate start refused: not new; recover original operation, never recompute\r\nlegacy refused: request keys\r\nrevoked restore refused: request no longer current\r\nclock rollback refused: clock rollback\r\nblank clarify 0\r\ninvalid mode + blank clarify 0\r\nrevoked during time observation + blank clarify 0\r\nfirst round boolean accepted 1\r\nsecond round float accepted\r\nregistration {'request': 'shopping-research-candidate/3', 'receipt': 'shopping-research-receipt/3', 'capability': 'time-bound-original-operation/1', 'implementation_sha256': '572bba2e4a105bfcc60642aef102d794a713f0523b5a62b425e4897a75bbca5d'}\r\nloaded local files 72\r\n",
+  "stderr": "",
+  "truncated": false,
+  "bash_session_id": null
+}

@@ -1,0 +1,35 @@
+{
+  "status": "OBSERVATION_ONLY_FORMAL_BLOCKED",
+  "heads": {
+    "shopping-decision-agent": "78aa38bc9c152a447c2f301adc628b6fdcc76e90",
+    "intent-demand-lab": "334d05ae808f5c5af274aa361c36c0ee249c6e66",
+    "personal-agent-hub": "dd55842be1341a14d780e5e8cf45ec9dba1706bf"
+  },
+  "original_report_bytes": 118532,
+  "observed_report_sha256": "4fc99e0978f525c92555c71d5b894b137ee7d5f2cccced04e1f7a6959fb79aa5",
+  "files": {
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/evidence/n04-20261214/cold-independent-readback.json": "58546d30c8427cdba21637d62d2f1ab2dfc88f1b6fd720f43cf47a41448ef752",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/evidence/n04-20261214/cold-initial-restart.json": "77b67c5d34d95e04d1f1779de1c8a8b9aaf10ced4111b52ef7dafb9f4f459762",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/evidence/n04-20261214/cold-partial-restart.json": "e573e26e4206295d807540a7cc52726d07769e96cc4c8b4231603b97c5e2ed49",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/evidence/n04-20261214/partial-ack-loss-n04b.json": "e232123efc220e1767479e72567579a4d64099bc06ac4f59d5d001794d7e1f25",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/evidence/n04-20261214/partial-ack-loss-n04c.json": "84a52306d7b5a1131e6b7a4c1449a3d6f71b463845f5220d8dc8076f34df7e82",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/work/n04-20261214/ACK_LOSS_LOCK_n04b.json": "5e6218dda7089ec630c8c414c845c0b598d9114b73530d346f879218e6dd315e",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/work/n04-20261214/ACK_LOSS_LOCK_n04c.json": "d3c4678233b2a5e024f1f2808e8807dfe8f7db137902b59d903ba6c4de63e454",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/work/n04-20261214/COLD-RECOVERY-PROGRESS.md": "8e5882809842dc1e2bb0508c6baee5bbd02dfc9e66d8b422e1ff7db44568a66c",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/work/n04-20261214/COLD_INITIAL_LOCK.json": "1fa15f0f0fa26abef698512e625717c2eb8c54d203fb872fb8b602df242ae116",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/work/n04-20261214/COLD_PARTIAL_LOCK.json": "165f580277aada0191a0af4279df1c7bae0d2873348c97354046b13b2d9a2d00",
+    "../personal-agent-hub/handoffs/evaluator_executor/P0-PERSONAL-JOINT-01/work/n04-20261214/run_partial_ack_loss.py": "4ec9f98e74fc2eae63f5df31e6a387ba131cb5f20f6a44a2ad2b44f2fb6cf947",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/joint_model_host.py": "19ed6bf386af30f070ec80aeced1dcae47410879c47cff8cbd9a8f794ff9c041",
+    "handoffs/evaluator_executor/SHOPPING-JOINT-TRIAL-20261210/test_joint_model_host.py": "b34312df72928cae8d08cbb129cbef7bdf0a70e8ea363e6557dedfa8df9a3827",
+    "handoffs/SHOPPING-REVIEW-20261214/executor-v2/CANDIDATE.json": "ec520e3feb4a6320d186b297616d9f89ebdbab20faaa4ef9b52a242059d75e2e",
+    "handoffs/SHOPPING-REVIEW-20261214/FREEZE.json": "2d0ecc9286e743b165a7db40f8a6802753bb2ba787a7ee87d048c30dedaea37b",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/base.txt": "c908380d36046d59c145ac53b471fbe85ddf302cd9ea6b9950750f57b54f2e34",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/gate.txt": "875036fa4bd7c6fb9457936ea4503a4e088dfacb31ee50f3f8e935cfffd5c42d",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/original.txt": "e94dfb76661ba5fac377c043ae96340d078ee8bec53af111e607f94ffa58fc4b",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/probes.py": "ce9dd13a24e5a7f64d8342b1e382d50567c9be4952435b7b48455e5969f244de",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/probes.txt": "0cac089b9e8f36fca25d3379273b898c0bd26f4062df03f090b75a917e37c643",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/REVIEW.md": "6a7dfb73d3d779a0dfb8fb3a965929c2e63975c0e9fd8af1ae1aad96b869413b",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/suite.txt": "d17737332feb9af818c9dacb781cddfe2e9f603ba0b741d0d5c04dfc6d3fa445",
+    "handoffs/SHOPPING-REVIEW-20261214/review-v2/verify.py": "d94790c7304271b7dbcc040c65a55fdfb7d6a3df0e438cd9d441fdebb0876551"
+  }
+}
